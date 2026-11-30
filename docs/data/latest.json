@@ -1,231 +1,250 @@
 {
- "date": "2026-11-29",
- "date_label": "Sunday, November 29, 2026",
- "genere_le": "2026-11-29T11:20:59+08:00",
+ "date": "2026-11-30",
+ "date_label": "Monday, November 30, 2026",
+ "genere_le": "2026-11-30T11:47:05+08:00",
  "mode": "ia",
- "modele": "gemini-flash-latest",
+ "modele": "gemini-3.6-flash",
  "accroche": [
-  "KMT holds Taipei as DPP flips key cities in Taiwan polls",
-  "Saab secures €450m Giraffe 1X air defence radar contract for Ukraine",
-  "Conservatives oust Labor in landslide Victoria state election victory"
+  "Kim Jong Un set to visit China for summit with Xi Jinping",
+  "Right-wing coalition wins Spanish general election defeating Pedro Sánchez",
+  "Pakistan deploys troops to Saudi Arabia following severe Houthi attacks"
  ],
  "essentiel": [
   {
-   "suite": true,
-   "remplace": "2026-11-28|Taiwan holds local elections under Chinese military pressure",
-   "emoji": "🗳️",
-   "titre": "Taiwan local elections: KMT retains Taipei while DPP flips key cities",
-   "resume": "The Kuomintang retained the Taipei mayoralty under Chiang Wan-an, but the ruling DPP flipped Taichung and made notable local gains. Beijing responded by asserting that the local election results will not stop eventual cross-strait reunification.",
+   "suite": false,
+   "remplace": null,
+   "emoji": "🤝",
+   "titre": "North Korea's Kim Jong Un to visit China for bilateral summit",
+   "resume": "North Korean leader Kim Jong Un will make a state visit to China shortly via train. The trip marks his second meeting with President Xi Jinping this year as Beijing seeks to reassert its regional influence.",
    "pourquoi": "",
    "pays": [
-    "Taiwan",
+    "North Korea",
     "China"
    ],
    "region": "North-East Asia",
-   "rubrique": "elections",
+   "rubrique": "asie",
    "liens": [
     {
-     "source": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUM3N0FGX3pYV3B3TUh2T0xFMU5vV1BRa2s5OFd0bVdMZEpVckxWYVdicDhsRURFS0dqLU9UU3hXbm1lYU9aZlAyQ0lFeXF0N3hfZG9ZRHY1QkE0MFU3Yl9vZ1RxeFhlQ3AwRGY2RlFodTFkNUFmYjF3OUJvRVVLRkkwaVdnYl94YkZuV3B6Rnp3aTJ6MTVBUmU2VjFBSVo1SkVlUTJNV2ZVVWhNMG5wWUtXakJYQUpPRVVtclEyOGt3QndqNU40ejBVakjSAcwBQVVfeXFMTzlpU21KS2lQSHZUeDlldnBPcndMTFRUWk1xOTBCWlZGN0owOTg1bWUzRTRqTVZpeGdMZUNlYnptY0JGT3BIdjA4TUpjMmNWcC1ZdHltUWJNWWJsVjg5UG9PVWE2cXZjMElNei15cWJ5ZTd0Q2pUQmJBb3laWkpGLUpQTzFTakR4N1licVdTRy1yaXpiVXgyVWhRVTAwdGZ1U0JTM3J4dmNpNExCY0FSVEVHTy1XNWVmWHUxZDVLYm1WM0h5b0F3WUZJZk5f?oc=5",
-     "titre": "Taiwan’s local election results won’t change cross-strait course, Beijing says"
-    },
-    {
      "source": "BBC Asia",
-     "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-     "titre": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty"
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "titre": "Kim Jong Un to visit China, says state media"
     },
     {
-     "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/east-asia/china-says-reunification-cannot-be-stopped-after-taiwan-election",
-     "titre": "China says ‘reunification’ cannot be stopped, after Taiwan election"
+     "source": "Yonhap (Corée du Nord)",
+     "url": "https://en.yna.co.kr/view/AEN20261130006800320",
+     "titre": "(URGENT) N. Korea's Kim set to head for China later Mon. via train: spy agency"
     },
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
-     "titre": "China responds to Taiwan local elections with new call for 'reunification'"
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
+     "titre": "North Korea’s Kim to visit China for possible summit with Xi"
     }
    ],
-   "visuel": null,
-   "id": "2026-11-29|Taiwan local elections: KMT retains Taipei while DPP flips key cities",
+   "visuel": {
+    "nom": "Kim Jong Un",
+    "description": "Leader of North Korea since 2011",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+    "type": "person"
+   },
+   "id": "2026-11-30|North Korea's Kim Jong Un to visit China for bilateral summit",
    "fr": {
-    "titre": "Élections locales à Taïwan : le KMT conserve Taipei, le DPP bascule des villes clés",
-    "resume": "Le Kuomintang a conservé la mairie de Taipei avec Chiang Wan-an, mais le DPP au pouvoir a fait basculer Taichung et enregistré des gains locaux notables. Pékin a réagi en affirmant que les résultats de ces élections locales n'empêcheraient pas une réunification à terme de part et d'autre du détroit.",
+    "titre": "Le dirigeant nord-coréen Kim Jong Un se rendra en Chine pour un sommet bilatéral",
+    "resume": "Le dirigeant nord-coréen Kim Jong Un effectuera prochainement une visite d'État en Chine par train. Ce déplacement marque sa deuxième rencontre avec le président Xi Jinping cette année, alors que Pékin cherche à réaffirmer son influence régionale.",
     "pays": [
-     "Taïwan",
+     "Corée du Nord",
      "Chine"
     ]
    }
   },
   {
-   "suite": false,
-   "remplace": null,
-   "emoji": "🛡️",
-   "titre": "Saab lands €450 million Giraffe 1X radar order for Ukraine",
-   "resume": "Sweden's Saab secured a €450 million contract to deliver Giraffe 1X air defence radars to Ukraine in 2027. The multi-mission 3D radar system will strengthen Kyiv's tactical low-altitude air defence and drone detection capabilities.",
+   "suite": true,
+   "remplace": "2026-11-29|Spain votes in snap election as conservative coalition eyes power",
+   "emoji": "🗳️",
+   "titre": "Right-wing parties win absolute majority in Spanish election",
+   "resume": "Spain's conservative People's Party and far-right Vox secured 184 combined seats, achieving an absolute parliamentary majority. The result ousts left-wing Prime Minister Pedro Sánchez and paves the way for Vox to enter government.",
    "pourquoi": "",
    "pays": [
-    "Sweden",
-    "Ukraine"
+    "Spain"
    ],
    "region": "Europe",
-   "rubrique": "defense_aerienne",
+   "rubrique": "elections",
    "liens": [
     {
-     "source": "Defence Industry Europe",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVAwTnRteVk1VlF4MjFHMUhKd1ZmUWkxSnNCNFlHUHpfYjVvSjJvNEdFeU5hZUw5eFlfRXh2X2tHbm1aS0dSR3QzaFN3c0NIaTBvdEh2SmRaYTZYaG1kcU9mRG04RFB4OXZmUDVXOHZlQ3JkV1BDYzJNZzk3ZmRmU19yeThZbEVIcjY1VHZ6Qk1Jc1dYaXV4Z19lSzdvbTA2TVZzU205TzBOWnMxVW9NT0tHSUVBTVdzOXV3?oc=5",
-     "titre": "Saab says it will deliver Giraffe 1X radars to Ukraine in 2027 under €450 million contract"
+     "source": "The Times of Israel",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1F5alVBYzRndnpMZTZuSHNMZlVKVWpRaE44VWxQSXlpblVXMl9ybldWZUhhQ2c3S1dhZU16Y2EtQ2NfdFp4c3I1R3VHbjd1TVdiVFpWU3Q5cmdwcWRjYVBmZ0xCby1vLUQ2d3BSazZkVkF2QVNJWG1WSThHaXJRZkFyc0ZSNHcwZHFsQnRaLXBaY0d4dTdCY0dZU0pqRzF0bmVuWDVINDhaVHZpeGYyNDZlMmTSAboBQVVfeXFMTVJnZEk4TTY1VGpWcGM3VlBXU0JMaFYyam5NV1Z5cEt3Z2hLZFRlVE94em9WUU9hN01vZ0w0OHA3WDNZRUlCVDVlR1dVRDJucG5QS1F5cWJ0bUpweTVKYTlqNFVuTXV3YW83aHp2SkpVU0dXbXNXNklIX05Fc2pmbmdkU0o1RU1EMkl5TlpfT1NGZEt3dEM2Mi14V2NlVzU2T1A1cmp0RHRXYjFDZF9IdzZ3X1NMZ09jdTJ3?oc=5",
+     "titre": "Conservative and far-right parties win Spain election, defeating Israel critic Sánchez"
     },
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWVwbWNBVW5IbjdYWkNfZzNjWEV5WTVKUHQ3bnI5SDl0QmRTTVNrNUdTLUY0dy1vTEZiSXFFMEt6ODBkeTV3MGZMb1dXZDhnT1MzQ1o3MGpKekgzRzRDdW9FVE8wQUtHV0U2V1lON1dfd21Ob3NRRnM4UUt5dkRSRURZX2o3UzRCdjNlZG13eTJqekFDdkVNcmdjWkJKRGQxOTY2LUdhdHdabU1EcDhmTDY5OA?oc=5",
-     "titre": "Sweden's Saab lands $492 million radar order from Ukraine"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+     "titre": "Watch: Questions remain as People's Party claims victory in Spain's election"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb29jM2Z1WUZKZXpFcHpibk5Zd3pQUEZVZVUzZmcwNEcxWTY5Q1VlTFIzNTBLTUdLT0tGRGx5VGVJWFZkS1NoWWtGR3NOeEVUcWRhY2dmWFZJVkphN0RGZ2FzWWxieE1ZT1E5V3Vvc0tnbnFQWHRITGYwM2xKLWFmb0tlRE5PMnBKREdRbmI1NG1DdFNQQ2o3RVhBRWl3el9DdVp0bVN2amxVM1R6SkpQaHRxMHVET1HSAbwBQVVfeXFMT3JnaVFPVXhkZ3E1QUpLVUFaeVJaY1NUcWVxWlR0cEtlbjc4eWFiSDUwUDQzTS1OMkFhdVFOOWx1dzhoWWIzSFBuYWtVSmdhc2ZCb0c1cUYwTmxmTlJLUnpVOXFxRlpDTGVzR2theWJtX0hKNUlCeFlycDd4T2FVWFVpc1pQZmY0NFFDWkd4eXBjc2NVUUl0TUV5dldfOGF0aWxzMVRISlpXNXVnaUJCdzExTFRpUW80NTFPVDE?oc=5",
+     "titre": "Spanish PM Sanchez concedes defeat as right-wing parties win election"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/spain-election-far-right-government-peoples-party-vox-6591391",
+     "titre": "Spain's PP wins election, may bring far right into government for first time since Franco"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-11-30|Right-wing parties win absolute majority in Spanish election",
+   "fr": {
+    "titre": "Les partis de droite remportent la majorité absolue aux élections espagnoles",
+    "resume": "Le Parti populaire (conservateur) et la formation d'extrême droite Vox ont obtenu 184 sièges à eux deux, décrochant ainsi la majorité absolue au Parlement espagnol. Ce résultat évince le premier ministre de gauche Pedro Sánchez et ouvre la voie à une entrée de Vox au gouvernement.",
+    "pays": [
+     "Espagne"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "⚖️",
+   "titre": "ICC trial of former Philippine President Duterte opens in The Hague",
+   "resume": "The International Criminal Court has opened the trial of former Philippine President Rodrigo Duterte over alleged crimes against humanity. Duterte faces charges connected to thousands of extrajudicial killings during his administration's anti-drug campaign.",
+   "pourquoi": "",
+   "pays": [
+    "Philippines",
+    "Netherlands"
+   ],
+   "region": "South-East Asia",
+   "rubrique": "monde",
+   "liens": [
+    {
+     "source": "CNA Asie",
+     "url": "https://www.channelnewsasia.com/asia/philippines-rodrigo-duterte-icc-murder-trial-6591471",
+     "titre": "Ex-Philippine leader Duterte faces ICC murder trial"
+    },
+    {
+     "source": "RFI Asie-Pacifique",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-philippines-ouverture-du-proc%C3%A8s-de-l-ex-pr%C3%A9sident-duterte-devant-la-cpi-pour-crimes-contre-l-humanit%C3%A9",
+     "titre": "Philippines: ouverture du procès de l'ex-président Duterte devant la CPI pour crimes contre l'humanité"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnNNN05RY3lMdjYxTXNxaVJnejdreUlQME5BVDh5ZW1nNkNFRnNlVzVRYzlxMFh4QngzdmJ3XzR0M1Y2Y1Y0S1RXQlpDSGd4dHM2NTMzS1FrZmVVNjdDdm5ISVpCd2ZNTV94Sk1XbS1VcXNhWUFrWC1vcDEyZFZsVXRyU2taUmZuaTZaYWtISnBkdU16MUE?oc=5",
+     "titre": "Duterte on ICC trial over Philippines drug war killings"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
+     "titre": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »"
     }
    ],
    "visuel": {
-    "nom": "Giraffe radar",
-    "description": "Swedish early warning radar system family",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Giraffe_AFB-radar.jpg/960px-Giraffe_AFB-radar.jpg",
-    "page": "https://en.wikipedia.org/wiki/Giraffe_radar",
-    "type": "platform"
+    "nom": "Rodrigo Duterte",
+    "description": "President of the Philippines from 2016 to 2022",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/President_Rodrigo_Duterte_portrait_%28cropped%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Rodrigo_Duterte",
+    "type": "person"
    },
-   "id": "2026-11-29|Saab lands €450 million Giraffe 1X radar order for Ukraine",
+   "id": "2026-11-30|ICC trial of former Philippine President Duterte opens in The Hague",
    "fr": {
-    "titre": "Saab décroche un contrat de 450 millions d'euros pour des radars Giraffe 1X destinés à l'Ukraine",
-    "resume": "Le suédois Saab a obtenu un contrat de 450 millions d'euros pour livrer des radars de défense antiaérienne Giraffe 1X à l'Ukraine en 2027. Ce système radar 3D multimission renforcera la défense antiaérienne tactique à très basse altitude et les capacités de détection de drones de Kiev.",
+    "titre": "Ouverture à La Haye du procès de l'ancien président philippin Duterte devant la CPI",
+    "resume": "La Cour pénale internationale a ouvert le procès de l'ancien président philippin Rodrigo Duterte pour des crimes contre l'humanité présumés. M. Duterte est visé par des accusations liées à des milliers d'exécutions extrajudiciaires commises durant la campagne antidrogue de son administration.",
     "pays": [
-     "Suède",
-     "Ukraine"
+     "Philippines",
+     "Pays-Bas"
     ]
    }
   },
   {
    "suite": true,
-   "remplace": "2026-11-28|Polls open for Victoria state election in Australia",
-   "emoji": "🗳️",
-   "titre": "Australia's conservatives oust Labor in Victoria landslide",
-   "resume": "The Liberal-National coalition won at least 49 seats in Victoria's 88-seat lower house, ending a decade of Labor rule. Opposition leader Jess Wilson will become premier, pledging strict fiscal discipline.",
+   "remplace": "2026-11-29|Saudi air defences intercept Houthi ballistic missiles targeting Al Shuqaiq",
+   "emoji": "🛡️",
+   "titre": "Pakistan deploys troops to Saudi Arabia following Houthi escalation",
+   "resume": "Pakistan has dispatched army troops to Saudi Arabia to reinforce air defence and protect strategic infrastructure. The deployment follows severe Houthi strikes targeting Saudi gas installations, Jeddah port, and Riyadh.",
    "pourquoi": "",
    "pays": [
-    "Australia"
+    "Pakistan",
+    "Saudi Arabia",
+    "Yemen"
    ],
-   "region": "Oceania",
-   "rubrique": "elections",
+   "region": "Middle East",
+   "rubrique": "moyen_orient",
    "liens": [
     {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemJrS0JLYW85VHMwMlhGcjBNd0NZcXRsdGlUUFRjT05CQ1hxTUVRaEMyLTBrQV9xVEp5Y3pZc3o1eUh5bkd1MTZubUxaVWtsSzQ1eE8zRThOYVJYUV95Vy1PdXRGcjc3b09BaFJyeEprWGptdm9Wd29DaHkyMkdBRHR3WklMUEN3VWJPaGtuWHQ5U3BvR2QwWHhPOE5NNG9wTllkR3RmdWhrQWRSeWpwdEpwb3dyX3hpZ3VqWmotMWdfNkJKOVd3SnByTnVBa0RKT2lDNDN4aGxMMXIyU1RteTNab2g3d091aHhwak4wVHlXMDVLOVRlVmgtZjBEMFBNN1FXZ0tNOA?oc=5",
-     "titre": "Confused about who to vote for in the Victoria election? A guide to each party’s key policy promises"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+     "titre": "Houthis say they targeted Saudi gas facilities and port of Jeddah"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
-     "titre": "Australia’s Labor suffers landslide defeat in Victoria state election"
+     "source": "読売新聞",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0cy00RGwtM0ZzcGNuVVh1bllYbVF1TWwxSjJVRVhtUG96ekZhN3owbGRhMWNfeUlCSTZRMUFJNG1HWVc1QmUzQ3BPLUpmY1FYU3RaeURCaTY5LTJTUGphZGZtQQ?oc=5",
+     "titre": "対フーシ サウジに派兵 パキスタン、防空を支援"
     },
     {
-     "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/australianz/australias-ruling-labor-suffers-crushing-defeat-in-key-victoria-state",
-     "titre": "Australia’s ruling Labor suffers crushing defeat in key Victoria state"
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDBaN2djS0tOSjVORktKbFZVMm12TkRzNFNmOEdWR0NQdjZ2UXdfOHFaOGdkLUhiQmxoUzkza2dzR1dUbVVoNHgxUXlJQ0FCVVM3MjVDTEV2TkJrNkNFUHZ2NVVrblA0Y002eXVrajdRZjYwd1B3SklwTGdULXFMSmFRVXF0cGpYWXozTkVVaVgza0pTWVZ1U1JjTlQ?oc=5",
+     "titre": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis"
+    },
+    {
+     "source": "NPR",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY3BtZUhORnB1YjN3QmNsVUZGbXI2ZGY4cU8yV3JNcjNMSkowU2swRVVIbXBsWnEtb1hobUJzMXlyT0JGYkFTeDVhWkdfRkZ5Y1BKcWt4NjNyV2VqS0ppN0QzMzhJR1NOLVZNN0xrdEdGT1BTUlhJWk5vYkRPLWFuak1iQi16X3pYVUZ2cGh1SVRhQmVMVkl1TGNwWTlqMFFRYWtpX0RKX2FiWmw1ajhRbnhULXl0Qko5X1hBRjFBUEdrbzYyWnNPbg?oc=5",
+     "titre": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks"
     }
    ],
    "visuel": null,
-   "id": "2026-11-29|Australia's conservatives oust Labor in Victoria landslide",
+   "id": "2026-11-30|Pakistan deploys troops to Saudi Arabia following Houthi escalation",
    "fr": {
-    "titre": "Les conservateurs australiens évincent le Parti travailliste lors d'un raz-de-marée électoral dans l'État de Victoria",
-    "resume": "La coalition Libérale-Nationale a remporté au moins 49 sièges sur les 88 de la chambre basse de l'État de Victoria, mettant fin à dix ans de pouvoir travailliste. La cheffe de l'opposition, Jess Wilson, deviendra Première ministre et s'est engagée à appliquer une stricte discipline budgétaire.",
+    "titre": "Le Pakistan déploie des troupes en Arabie saoudite après une escalade des Houthistes",
+    "resume": "Le Pakistan a dépêché des troupes terrestres en Arabie saoudite afin de renforcer la défense antiaérienne et de protéger les infrastructures stratégiques. Ce déploiement fait suite à de violentes frappes houthistes ciblant des installations gazières saoudiennes, le port de Djeddah et Riyad.",
     "pays": [
-     "Australie"
+     "Pakistan",
+     "Arabie saoudite",
+     "Yémen"
     ]
    }
   },
   {
    "suite": false,
    "remplace": null,
-   "emoji": "🚀",
-   "titre": "Russia claims downing 1,200 Ukrainian drones in overnight barrage",
-   "resume": "Moscow reported intercepting over 1,200 Ukrainian uncrewed aerial vehicles overnight amid widespread attacks on Russian rear areas. Meanwhile, Ukraine suffered civilian casualties from Russian strikes as Kyiv enacted decrees restricting reporting on infrastructure damage.",
+   "emoji": "⚠️",
+   "titre": "Israel approves pilot deployment of international force in Gaza",
+   "resume": "The Israeli cabinet authorized the initial deployment of a US-backed multinational stabilization force into Gaza. The unit is tasked with disarming Hamas and establishing security under a broader US peace framework.",
    "pourquoi": "",
    "pays": [
-    "Russia",
-    "Ukraine"
-   ],
-   "region": "Russia-Ukraine",
-   "rubrique": "ukraine",
-   "liens": [
-    {
-     "source": "CNA Monde",
-     "url": "https://www.channelnewsasia.com/world/least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-drones-6589491",
-     "titre": "At least 9 reported killed across Ukraine, while Russia downs near-record number of drones"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-     "titre": "Russia and Ukraine strike energy infrastructure, as attacks kill 10"
-    },
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/live/2026/11/28/en-direct-guerre-en-ukraine-les-dernieres-informations_6814183_3210.html",
-     "titre": "EN DIRECT, guerre en Ukraine : le gouvernement ukrainien veut restreindre les informations sur l’impact des frappes russes"
-    },
-    {
-     "source": "Libération",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMkx3dUI2XzhXcmNJTi1FZ2s5YlVSMEo0ZkJPZ2haWWdDM3lhMV9teXhON3ZVTmIyOTl2aHRoLW1WbUxXR1FvVGRMY0JNcHBzOFpYRlhzekxaeXowYUpPQ3pkd0pVVjBoY2xmeHltcm1lZFNLUi1JVlZEbWg2YU1lX21jbEszQ0tFY29aWmlndzllOF9xUm9QZHdhODNyLVpBeWpUT01fZ29wano2NHVxOHlPdGRuVC1nS3BWeUlpeFhJZHpTbHBMdjdDREhGc3JaZGdSbDExUUdvZWZNRWU2cWEwcTc?oc=5",
-     "titre": "La Russie annonce l’interception de plus de 1 200 drones ukrainiens"
-    }
-   ],
-   "visuel": null,
-   "id": "2026-11-29|Russia claims downing 1,200 Ukrainian drones in overnight barrage",
-   "fr": {
-    "titre": "La Russie affirme avoir abattu 1 200 drones ukrainiens lors d'une salve nocturne",
-    "resume": "Moscou a affirmé avoir intercepté plus de 1 200 drones ukrainiens dans la nuit, alors que de vastes attaques visaient les arrières russes. Parallèlement, l'Ukraine a déploré des victimes civiles dues à des frappes russes, tandis que Kiev adoptait des décrets restreignant la couverture médiatique des dégâts causés aux infrastructures.",
-    "pays": [
-     "Russie",
-     "Ukraine"
-    ]
-   }
-  },
-  {
-   "suite": false,
-   "remplace": null,
-   "emoji": "🛰️",
-   "titre": "Iran utilised Starlink satellite terminals in attacks against US forces",
-   "resume": "US reports revealed that Iranian forces exploited SpaceX's Starlink satellite internet services to facilitate drone and missile strikes against American military positions. Starlink CEO Elon Musk reportedly acted to cut unauthorised Iranian connections after learning of the misuse.",
-   "pourquoi": "",
-   "pays": [
-    "Iran",
+    "Israel",
+    "Palestine",
     "United States"
    ],
    "region": "Middle East",
    "rubrique": "moyen_orient",
    "liens": [
     {
-     "source": "The Washington Post",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
-     "titre": "Iran used Elon Musk’s Starlink to help wage attacks against U.S."
-    },
-    {
      "source": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/11/iran-used-starlink-attacks-us-forces-washington-post-reports",
-     "titre": "Iran used Starlink in attacks on US forces, Washington Post reports"
+     "url": "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza",
+     "titre": "Israel approves limited International Stabilization Force mission to enter Gaza"
     },
     {
      "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
-     "titre": "Iran used Starlink in attacks on U.S. forces, report says"
+     "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/israel-foreign-peacekeepers-gaza/",
+     "titre": "Israel to allow first foreign peacekeepers to deploy in Gaza"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+     "titre": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien"
+    },
+    {
+     "source": "Haaretz",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaHRNNHJNaFRhUFU0MjR2cVJlNU1VTmtmWXZlRmpFWTJNZlF0c0hFQ3hLYzNVRENLVEp2YVA1T2dSWFFONUZKQ0YzUnJlVjVJM0tsOTlfTDVpUnJ3Yl9QbDBpUGJlWFkyRF9BZFdTN0k4ZFMwamtJTUFuOThKdnA0TWE2UXUwTmc3cTFfUWVIZk9PU3BDX0M2QzVCdDhRTWh1V29EdDNzcHJua01vb1FCNGNnYWVSRXl6X3BTQS1OejFqSS0xcmxwOWhINWVXRDdhOUd3ZnlhYWZRaHRBdk5WNWVfWnJReWJhcnRDOVNTblB0VlY0b3lyaG9IOXlwQWhTX21aVDZPTDg?oc=5",
+     "titre": "Israel okays deployment of Trump-backed int'l Gaza force to disarm Hamas"
     }
    ],
-   "visuel": {
-    "nom": "Starlink",
-    "description": "SpaceX satellite Internet constellation",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Starlink_Logo_2024.svg/960px-Starlink_Logo_2024.svg.png",
-    "page": "https://en.wikipedia.org/wiki/Starlink",
-    "type": "platform"
-   },
-   "id": "2026-11-29|Iran utilised Starlink satellite terminals in attacks against US forces",
+   "visuel": null,
+   "id": "2026-11-30|Israel approves pilot deployment of international force in Gaza",
    "fr": {
-    "titre": "L'Iran a utilisé des terminaux satellites Starlink pour frapper les forces américaines",
-    "resume": "Des rapports américains révèlent que les forces iraniennes ont exploité les services d'internet par satellite Starlink de SpaceX pour mener des frappes de drones et de missiles contre des positions militaires américaines. Le PDG de Starlink, Elon Musk, aurait fait couper les connexions iraniennes non autorisées après avoir appris cet usage détourné.",
+    "titre": "Israël approuve le déploiement pilote d'une force internationale à Gaza",
+    "resume": "Le cabinet israélien a autorisé le déploiement initial d'une force multinationale de stabilisation soutenue par les États-Unis dans la bande de Gaza. Cette unité est chargée de désarmer le Hamas et de rétablir la sécurité dans le cadre d'un plan de paix américain plus large.",
     "pays": [
-     "Iran",
+     "Israël",
+     "Palestine",
      "États-Unis"
     ]
    }
@@ -235,7 +254,39 @@
   {
    "id": "airbus",
    "titre": "Airbus News",
-   "items": []
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "Airbus prepares supply chain for upcoming program launch plans",
+     "resume": "Airbus has begun structuring its industrial supply chain in anticipation of future program launches. The initiative aims to secure supplier commitments and ensure production capacity for upcoming developments.",
+     "pourquoi": "",
+     "pays": [
+      "France",
+      "Germany"
+     ],
+     "region": "Europe",
+     "rubrique": "airbus",
+     "liens": [
+      {
+       "source": "Aviation Week",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTDY3aDh3WTYwcUNGQ0liUGMtNjdJTS05ZkI2Z0Y5MEViTDNjaW83cXJLUmNZbUJYdWJJa3VfSml6ckF2QnFhLXd3U3oxeDJITjcxQmQxNDdoU05iS3lMQUcxU2RKdjhqTkxJTjZUdnkycUIzWE9hVllUSFJoMkh6NV9zbGdaRTNzUUU1cnMxLW93TnJLX3ctanRHUV9GX0dUOHNCd0F6a2xXR3hkTVA2RHdUU1ZjU2s?oc=5",
+       "titre": "Airbus Program Launch Plans Start Shaping Supply Chain"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-11-30|Airbus prepares supply chain for upcoming program launch plans",
+     "fr": {
+      "titre": "Airbus prépare sa chaîne d'approvisionnement dans la perspective de futurs lancements de programmes",
+      "resume": "Airbus a commencé à structurer sa chaîne d'approvisionnement industrielle en prévision du lancement de futurs programmes. Cette initiative vise à sécuriser les engagements des fournisseurs et à garantir les capacités de production pour les développements à venir.",
+      "pays": [
+       "France",
+       "Allemagne"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "monde",
@@ -244,41 +295,41 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "⚖️",
-     "titre": "ITLOS tribunal rejects Argentine bid to block Falklands oil drilling",
-     "resume": "The International Tribunal for the Law of the Sea rejected Argentina's request to halt British-authorised oil exploration off the Falkland Islands. Buenos Aires pledged to pursue further legal challenges against the UK-Israeli joint venture project.",
+     "emoji": "⚠️",
+     "titre": "Manila moves to rescue Filipinos recruited into Russian military",
+     "resume": "The Philippine government has located several citizens who were fraudulently recruited into the Russian army under the guise of civil employment. Manila is working with Moscow to secure their discharge and repatriation.",
      "pourquoi": "",
      "pays": [
-      "Argentina",
-      "United Kingdom"
+      "Philippines",
+      "Russia"
      ],
-     "region": "Americas",
+     "region": "South-East Asia",
      "rubrique": "monde",
      "liens": [
       {
-       "source": "BBC World",
-       "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-       "titre": "Argentina's bid to stop Falklands oil drilling rejected"
+       "source": "Inquirer.net",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT2puR2UwSGpiR1hUaUJZenRxZzV5NWcwb1JzTEpndGVneXgxVU0wQ0JoUktUUUx1b01GdS1UcGlfcFVtMElWVDE5YmxGQ3FFcHpTZzcwRlVBdWxwZF9wT0RONnZpM2tyZlNBejJkc0xneWVpZHdPdWQzcjBGZnVlMzdhWmljYTRQQkN6U3ZkenctMTlvSEJrTW9RWkVkbmZvWENSRUI3NlhOcFgza2fSAbMBQVVfeXFMTlAxUHd6NWlod0h6QzdEQXdhYXpCZkI3bENKeERCUEFiOXlDYjdVUFJ1bGI1WXdoSWI1LVZRb1doUGlJUC1lMFVxLXppNmhPRXRwTFdOUlBGUHpwRHl2cml4TzVmU0g2RFNZTFN6VU43cEVQWGNWTTY4WkJ4X0RWUnVuay1oWmdCYlh2RktUVHFsWFBKaERqZS02bEpYal9hNXFWRGxHWUQxNnlENkxJVHFXYWc?oc=5",
+       "titre": "Gov’t: Filipinos recruited into Russian military found; help on the way"
       },
       {
-       "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/11/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project-0",
-       "titre": "UN-backed court rejects Argentine bid to halt Falklands oil project"
+       "source": "South China Morning Post",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUndJQXBLSE13ZS1aN2M2UXZBWGhrMzdRS1hWMEtYOHJ6MDlzbTU5d0g0SWx3NW9zYjU3R01abmc4TDRnNkVwaVNyaFZzZGtaMUJfd1RJNUtGRWZOUjFSMXg5d1VEaWdkbF84QkZMZ1E5bnVtZEpwcE1fM2RfYWtTUXFmZ1BvektxUkRPeDdPZ192UkdyTVBFTEpCQURLamVGbGxYRl9ncU04WnF1V1ZVMHFhQXhad9IBtgFBVV95cUxNbF9SanBnYlFGTVk4VEN6Umg1M1lqY2FNeW1PTHRJa0dFUEhZMVVOaXJSb00wVjBETE9pOU50X3I2YWFsUnk2UEpLR2tRSzZfSDNqRXpRZG1DdzBvcG1NUmhLZFN5U3laZE5FVERCWDNGRHFoNVdZVHBQQmM3SVN6aFVJcHh2N3lnTnBRVUg4WUlNZEVmeEpqMHhEajZ0NkVLS1Exb0hFcHkxY0NNUHZySVJscURQZw?oc=5",
+       "titre": "Philippines urge caution as Russia sways foreigners into army"
       },
       {
-       "source": "Le Monde International",
-       "url": "https://www.lemonde.fr/international/article/2026/11/28/projet-petrolier-au-large-des-iles-malouines-le-tribunal-international-du-droit-de-la-mer-rejette-la-demande-de-blocage-de-l-argentine_6816110_3210.html",
-       "titre": "Projet pétrolier au large des îles Malouines : le Tribunal international du droit de la mer rejette la demande de blocage de l’Argentine"
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/se-asia/promised-cleaning-jobs-pushed-towards-war-philippines-seeks-to-rescue-filipinos-in-russia",
+       "titre": "Promised cleaning jobs, pushed towards war: Philippines seeks to rescue Filipinos in Russia"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|ITLOS tribunal rejects Argentine bid to block Falklands oil drilling",
+     "id": "2026-11-30|Manila moves to rescue Filipinos recruited into Russian military",
      "fr": {
-      "titre": "Le TIDM rejette la demande argentine de bloquer les forages pétroliers aux Malouines",
-      "resume": "Le Tribunal international du droit de la mer a rejeté la requête de l'Argentine visant à suspendre l'exploration pétrolière autorisée par le Royaume-Uni au large des îles Malouines. Buenos Aires a promis d'engager de nouveaux recours juridiques contre ce projet mené en coentreprise par le Royaume-Uni et Israël.",
+      "titre": "Manille s'active pour secourir des Philippins recrutés dans l'armée russe",
+      "resume": "Le gouvernement philippin a localisé plusieurs de ses ressortissants recrutés frauduleusement dans l'armée russe sous couvert d'emplois civils. Manille travaille avec Moscou pour obtenir leur démobilisation et leur rapatriement.",
       "pays": [
-       "Argentine",
-       "Royaume-Uni"
+       "Philippines",
+       "Russie"
       ]
      }
     }
@@ -291,9 +342,50 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "✈️",
-     "titre": "Myanmar military airstrikes kill dozens across schools and gatherings",
-     "resume": "Myanmar junta aircraft bombed multiple civilian sites, including a village school in Magway and a wedding gathering in Moe Bye, killing dozens of civilians. The strikes follow an International Court of Justice ruling affirming genocidal acts against the Rohingya.",
+     "emoji": "🛰️",
+     "titre": "Shenzhou-23 returns safely with first Pakistani astronaut",
+     "resume": "China's Shenzhou-23 spacecraft landed safely following its mission aboard the Tiangong space station. The flight carried Pakistani astronaut Muhammad Zeeshan Ali, China's first international crew member.",
+     "pourquoi": "",
+     "pays": [
+      "China",
+      "Pakistan"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816",
+       "titre": "China's Shenzhou-23 spacecraft with Pakistani astronaut returns safely"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+       "titre": "China’s Shenzhou-23 spacecraft carrying Pakistani astronaut lands"
+      },
+      {
+       "source": "Tempo.co English",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM1dpNjd0Wi1xTEVqQ3JWS0VKQzNhY2dtY1hRSHc3QTR6aGYyQVBMckYyOVRKcVJzX09SMkt3VTdrZ1ZuVm1SMktTZmJkTzFoeWlhNmdUaDg3TjJHM0hQNGVTa3NyeGU2cW9PalZTQjAtTmtRYlNibnR6RGNpYThrT18xZHFRYzJFZEFuODdqN2JiVXAyX1psc19rZFNMNUpI?oc=5",
+       "titre": "China's Shenzhou-23 and Shenzhou-24 Crews Complete Tiangong Handover"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-11-30|Shenzhou-23 returns safely with first Pakistani astronaut",
+     "fr": {
+      "titre": "Shenzhou-23 rentre sans encombre avec à son bord le premier astronaute pakistanais",
+      "resume": "Le vaisseau spatial chinois Shenzhou-23 a atterri sans encombre au terme de sa mission à bord de la station spatiale Tiangong. Le vol transportait l'astronaute pakistanais Muhammad Zeeshan Ali, premier membre d'équipage international de la Chine.",
+      "pays": [
+       "Chine",
+       "Pakistan"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-11-29|Myanmar military airstrikes kill dozens across schools and gatherings",
+     "emoji": "⚠️",
+     "titre": "Myanmar junta airstrikes death toll reaches 50",
+     "resume": "The death toll from weekend military airstrikes in Myanmar has risen to 50 civilians. The junta aircraft targeted a wedding venue and a market in Moe Bye and surrounding areas.",
      "pourquoi": "",
      "pays": [
       "Myanmar"
@@ -302,91 +394,71 @@
      "rubrique": "asie",
      "liens": [
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-       "titre": "Dozens reported killed in series of Myanmar air attacks"
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-birmanie-une-cinquantaine-de-morts-apr%C3%A8s-des-frappes-a%C3%A9riennes",
+       "titre": "Birmanie: une cinquantaine de morts après des frappes aériennes"
       },
       {
-       "source": "BBC Asia",
-       "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-       "titre": "Dozens killed in Myanmar military strikes on wedding venue and school"
+       "source": "France 24 Asie",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261129-cinquante-personnes-tu%C3%A9es-dans-des-frappes-de-la-junte-militaire-en-birmanie",
+       "titre": "En Birmanie, cinquante personnes tuées dans des frappes de la junte militaire"
       },
       {
        "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/myanmar-airstrike-3-days-scores-dead-6589506",
-       "titre": "Three Myanmar airstrikes in 3 days leave scores dead"
-      },
-      {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says",
-       "titre": "Myanmar military airstrike on village school kills at least 30 people, opposition says"
+       "url": "https://www.channelnewsasia.com/asia/myanmar-military-airstrikes-death-toll-6590861",
+       "titre": "Death toll from Myanmar weekend airstrikes rises to 50"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|Myanmar military airstrikes kill dozens across schools and gatherings",
+     "id": "2026-11-30|Myanmar junta airstrikes death toll reaches 50",
      "fr": {
-      "titre": "Les frappes aériennes de l'armée birmane font des dizaines de morts dans des écoles et des rassemblements",
-      "resume": "L'aviation de la junte birmane a bombardé plusieurs sites civils, dont une école de village à Magway et un mariage à Moe Bye, tuant des dizaines de civils. Ces frappes font suite à un arrêt de la Cour internationale de Justice confirmant des actes de génocide contre les Rohingyas.",
+      "titre": "Le bilan des frappes aériennes de la junte birmane s'élève à 50 morts",
+      "resume": "Le bilan des frappes aériennes menées ce week-end par l'armée en Birmanie s'élève désormais à 50 civils tués. Les appareils de la junte ont ciblé une salle de mariage et un marché à Moe Bye et dans les environs.",
       "pays": [
        "Birmanie"
       ]
      }
     },
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🛩️",
-     "titre": "North Korea resumes fighter operations at Bukchang Air Base",
-     "resume": "Satellite imagery revealed fighter jets operating at North Korea's Bukchang Air Base, indicating renewed flight activity after three years of inactivity. The airbase reactivations coincide with diplomatic preparations for a high-level summit with China.",
-     "pourquoi": "",
-     "pays": [
-      "North Korea"
-     ],
-     "region": "North-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "news.sbs.co.kr",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpbVQyREVGLUVIZEVQMFZsN29kU1dFQ2hJRG9PVzdlMmg5b3hhTVhUVmtrQ1BlTnpmb0M3MVE5RzZpR0JucnZWQzRnLWpWeW9Zcnd0UjdXb05uaVR6OW5MWGFCZlppOTZYdlBWakVR?oc=5",
-       "titre": "Fighter Jets Spotted at North Korea's Bukchang Air Base, Signaling Resumed Operations After 3 Years"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-11-29|North Korea resumes fighter operations at Bukchang Air Base",
-     "fr": {
-      "titre": "La Corée du Nord reprend les opérations d'avions de chasse sur la base aérienne de Bukchang",
-      "resume": "Des images satellites ont révélé la présence d'avions de chasse en activité sur la base aérienne nord-coréenne de Bukchang, signe d'une reprise des vols après trois ans d'inactivité. La réactivation de cette base coïncide avec les préparatifs diplomatiques d'un sommet de haut niveau avec la Chine.",
-      "pays": [
-       "Corée du Nord"
-      ]
-     }
-    },
-    {
      "suite": true,
-     "remplace": "2026-11-27|Malaysian air force officers charged in military aircraft drug trafficking",
-     "emoji": "⚠️",
-     "titre": "Malaysia takes zero-tolerance stance on military drug trafficking",
-     "resume": "Prime Minister Anwar Ibrahim declared that personnel using military assets for narcotics trafficking will face no leniency following drug seizures at Subang Air Base. The announcement follows charges against three Royal Malaysian Air Force officers.",
+     "remplace": "2026-11-29|China condemns Japanese radar and drone assistance to Manila",
+     "emoji": "🛡️",
+     "titre": "Philippines defends Japanese military aid against Chinese objections",
+     "resume": "The Philippine Department of National Defence rejected Beijing's criticism over Japanese military aid. Manila reaffirmed that Japanese coastal radars and surveillance drones enhance legitimate territorial defence and maritime domain awareness.",
      "pourquoi": "",
      "pays": [
-      "Malaysia"
+      "Philippines",
+      "Japan",
+      "China"
      ],
      "region": "South-East Asia",
      "rubrique": "asie",
      "liens": [
       {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/se-asia/no-mercy-for-those-using-malaysian-military-assets-for-drug-trafficking-pm-anwar",
-       "titre": "No mercy for those using Malaysian military assets for drug trafficking: PM Anwar"
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/east-asia/philippines-challenges-chinese-vessel-over-illegal-survey-northern-province-6590451",
+       "titre": "Philippines challenges Chinese vessel over 'illegal' survey off northern province"
+      },
+      {
+       "source": "The Star",
+       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMVpJUmVnNGI1a0FwYk5FX0NBeTdIeVZPZGh0ak5XakhHenJWY0dHR1N0N3EzNmIyWmREanM1UjBQRnhrVmdLakZxZEJScHVnSDBLNTAyelhWRU9ZSm1OVHk1V0FrYlVxN05yOGR3S18yR3VadDZHYzAwbzFkV3pybXdHSEoxanJqZEJlZWZmaEhubWJybUJxS09rME92elhoSDRLUmFpeTRWNTE4X0NJTWtCVnI1RzM4WnJSb0JYVVctaEVUSExtU2FHRW82UUEwYXRjWVcyYXhNZEd1cFRFTHJOT0lOTWZaejFXZTR6NGtQanlYOTVqTHB0SQ?oc=5",
+       "titre": "Philippines' Department of National Defence hits China over criticism of Japan’s military aid to nation"
+      },
+      {
+       "source": "Inquirer.net",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWg5c2lIb0ZIQ2lvRTl4NEFVNEpLbGoyNExrbnJHMlpxQXhraG9SXzFRQ0I0OFN2bkNndzg1c0FRb1pROFlvVWh6Sk1OdkI2QWhXU05idjN5YUFFemxHbzRaMklBVms4RzVvSlJVbTI5UVU5cENzdG5fd2I5a1lvVEhzOXFSUnU1Skt3STQtckNDdGZlNkc5YmhvTndTQXVPOU5nNEdaX3hPTzFr0gGyAUFVX3lxTFBudU1qOVFHREtVV0MyTGFaR1hGemVzRmdZNkRFX3RoWWswVkVqR0JyYklFM3hSVC0yRWZxZUJISGxUU21qOUQ3MGQtWVFaY2NWRHIwcDdGVHdEWENXQklDWEJNTjZlWjIwQnNMRFVCdTB6dm1YQl9QNHYwcnk1dVVCQ0JjWV8zLXV0blRaNm9fMGllU0E3Q012Q25nNEtxUnZYdFgtSkU0RzBLcTJmUGxjWHc?oc=5",
+       "titre": "DND hits China over criticism of Japan’s military aid to Philippines"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|Malaysia takes zero-tolerance stance on military drug trafficking",
+     "id": "2026-11-30|Philippines defends Japanese military aid against Chinese objections",
      "fr": {
-      "titre": "La Malaisie prône la tolérance zéro face au narcotrafic au sein de l'armée",
-      "resume": "Le Premier ministre Anwar Ibrahim a déclaré que le personnel utilisant des moyens militaires pour le trafic de stupéfiants ne bénéficierait d'aucune clémence, après des saisies de drogue sur la base aérienne de Subang. Cette annonce intervient alors que trois officiers de la Royal Malaysian Air Force ont été inculpés.",
+      "titre": "Les Philippines défendent l'aide militaire japonaise face aux objections chinoises",
+      "resume": "Le ministère philippin de la Défense nationale a rejeté les critiques de Pékin concernant l'aide militaire japonaise. Manille a réaffirmé que les radars côtiers et les drones de surveillance japonais renforcent une défense territoriale légitime et la connaissance du domaine maritime.",
       "pays": [
-       "Malaisie"
+       "Philippines",
+       "Japon",
+       "Chine"
       ]
      }
     }
@@ -398,85 +470,47 @@
    "items": [
     {
      "suite": true,
-     "remplace": "2026-11-26|Spanish PM Sanchez rejects defeat ahead of general election",
+     "remplace": "2026-11-29|Taiwan local elections: KMT retains Taipei while DPP flips key cities",
      "emoji": "🗳️",
-     "titre": "Spain votes in snap election as conservative coalition eyes power",
-     "resume": "Spanish voters cast ballots in snap general elections with polls showing Alberto Núñez Feijóo's People's Party poised to potentially form a government with Vox. Incumbent Socialist Prime Minister Pedro Sánchez faces defeat amid scandals and housing pressures.",
+     "titre": "DPP gains in Taiwanese local polls prompt KMT review",
+     "resume": "Official local election results in Taiwan confirmed notable gains for the ruling Democratic Progressive Party, despite the Kuomintang retaining Taipei. The setbacks led KMT leadership to cancel overseas travel and review strategic planning.",
      "pourquoi": "",
      "pays": [
-      "Spain"
+      "Taiwan",
+      "China"
      ],
-     "region": "Europe",
+     "region": "North-East Asia",
      "rubrique": "elections",
      "liens": [
       {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151",
-       "titre": "Spain heads to polls with far right in sight of power"
+       "source": "Nikkei Asia",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRmctbHQ4aWc2UUd3LWJUZmxLNkx4NWhhX24tSGdTOE1EWmVacnNpV3I5Uk1zaXBBT2F3dTNkZ3huWEs0cTcwbG5odUUxR2VVRGxPTkd1LWdvQVhFOTRjdXZ3QkhoVkl2UVJLcFhjcHZSSkE3TXV6RFFGd0RNYk5XSDFmTXdxODBwdVN5WkxpTlV2UQ?oc=5",
+       "titre": "Taiwan's party chairs are the big local election winners"
       },
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-       "titre": "Will Spain vote in the right wing for the first time in 50 years?"
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/11/29/a-taiwan-les-elections-locales-confirment-la-progression-du-dpp-oppose-a-pekin_6816355_3210.html",
+       "titre": "A Taïwan, les élections locales confirment la progression du DPP, opposé à Pekin"
       },
       {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
-       "titre": "Live results: Spain 2026 General Election"
+       "source": "South China Morning Post",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHg3T25EYkE0REJQZ0xPZmpyNnlCd0Y5VWY1c2NZc0pLX3g3cUlzMDJjNWtLZWdDTHFPcHNpS085NXQ3QlM0Q3I5cXl0dEdMcWFoRkdUZUhxOTNjTWtsOXhRWXRFNDRtQ1ZNVFlpeXRKZ2FxWFk1UG9xUmFoWVVLSzY0dWw3YkNhR2RzbTZmd2RuLU1VZGZWdFQ0bGJ4X2FKaGNMN3p4Y3NpZE11Rmxkd2E2cXRRN3NEZWRXMWRFMDjSAcABQVVfeXFMUDFPZ3R3NDdzbl9rYTJvZ1lUUHJJdmlNYmtXOVBJT3JrcVd0ZEFrNzBVZ2dPVDNoZHVENF83NnFIZjBpbDB2bDF5QkZpUi15TndnVVd6XzBZcWxrWHUzVTBOUlV1WjVWQTdtcVd3WGM2MFJjaDhvbU1DQnlldTN6NkJRZ2w3OGlBek5UTnJucmJZdEVjS1ZrUzNZcDNwT3pKUEhLQnhPdEtJMW5uTlZKUlNoanROS25nTnhRVEZYUlY3?oc=5",
+       "titre": "Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid"
       },
       {
-       "source": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGd4X25LdDVmMnJDa2JaVW5SUzJ0MENBNHRlcXNSWlR6bEdFMGRhVUl0WWJhOXl6QVVfTFhJenI1NFJsaldZbnRGUWtyOE44bDlEdjdZNkdaS1VGOUNhbV9FVVpESExjSlRvMGJ4aVlfcU94NUlyRUpUZnRuMTFOVHFLZHRmYjJEYjV0aHkzMk1YSHBReW1r?oc=5",
-       "titre": "Could Housing Decide Spain’s General Election?"
-      }
-     ],
-     "visuel": {
-      "nom": "Pedro Sánchez",
-      "description": "Prime Minister of Spain since 2018",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Pedro_S%C3%A1nchez_2026_Portrait_%283x4_cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
-      "type": "person"
-     },
-     "id": "2026-11-29|Spain votes in snap election as conservative coalition eyes power",
-     "fr": {
-      "titre": "L'Espagne vote lors d'élections anticipées, une coalition de droite vise le pouvoir",
-      "resume": "Les électeurs espagnols se rendent aux urnes pour des législatives anticipées, les sondages plaçant le Parti populaire d'Alberto Núñez Feijóo en mesure de former un gouvernement avec Vox. Le Premier ministre socialiste sortant, Pedro Sánchez, risque la défaite dans un climat marqué par des scandales et la crise du logement.",
-      "pays": [
-       "Espagne"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🗳️",
-     "titre": "Sarawak state election sees GPS win 29 seats unopposed",
-     "resume": "Sarawak's ruling Gabungan Parti Sarawak secured an unprecedented 29 seats uncontested on nomination day as major peninsular opposition parties opted out of the polls. GPS needs only 13 of the remaining 53 seats to retain its majority.",
-     "pourquoi": "",
-     "pays": [
-      "Malaysia"
-     ],
-     "region": "South-East Asia",
-     "rubrique": "elections",
-     "liens": [
-      {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-state-election-gps-abang-johari-openg-uncontested-6586651",
-       "titre": "Sarawak state election: GPS wins record 29 seats uncontested on nomination day, as major Peninsular Malaysia parties sit out polls"
-      },
-      {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/se-asia/sarawak-polls-gps-wins-29-seats-unopposed-at-close-of-nominations",
-       "titre": "Sarawak polls: GPS wins 29 seats unopposed at close of nominations"
+       "source": "The Economist",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcERnb0JmWmdLZVRIOGJ2Uk55ZnZCRVllZnhSSmpIY0hMaUFmX000aldzMU9CV0RqSmdiMUpKZ25VV2l1SGFQVzZaYXlpWDYtcEhBUHNielFTQkFyc3UyU243c0ZYbzZNNWpKWWtlNW1xLTUwYVBzRnhzLUtGMzQ1RHNSQmlLSTE3c0tFUVBDVkRsTFRDcmt1ay1R?oc=5",
+       "titre": "Taiwan’s ruling party gains ground in local elections"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|Sarawak state election sees GPS win 29 seats unopposed",
+     "id": "2026-11-30|DPP gains in Taiwanese local polls prompt KMT review",
      "fr": {
-      "titre": "Élections au Sarawak : le GPS remporte 29 sièges sans opposition",
-      "resume": "Le Gabungan Parti Sarawak au pouvoir a remporté un nombre inédit de 29 sièges sans opposition le jour du dépôt des candidatures, les principaux partis d'opposition de la péninsule ayant renoncé à se présenter. Le GPS n'a plus besoin que de 13 des 53 sièges restants pour conserver sa majorité.",
+      "titre": "Les avancées du DPP aux élections locales taïwanaises poussent le KMT à se remettre en question",
+      "resume": "Les résultats officiels des élections locales à Taïwan ont confirmé des gains notables pour le Parti démocrate progressiste (DPP) au pouvoir, bien que le Kuomintang (KMT) ait conservé Taipei. Ces revers ont poussé la direction du KMT à annuler des déplacements à l'étranger et à revoir sa planification stratégique.",
       "pays": [
-       "Malaisie"
+       "Taïwan",
+       "Chine"
       ]
      }
     }
@@ -489,83 +523,40 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛡️",
-     "titre": "US forces repel drone swarm targeting RAF Lakenheath in Britain",
-     "resume": "US military personnel repelled half a dozen uncrewed aerial vehicles swarming Britain's RAF Lakenheath airbase earlier this month. Intelligence officials suspect Iranian links to the drone incursions over the strategic air facility.",
+     "emoji": "🚀",
+     "titre": "Japan evaluates transport aircraft for long-range missile launches",
+     "resume": "Japan's Ministry of Defence is advancing plans to deploy long-range stand-off missiles launched from C-2 transport aircraft by 2029. The initiative aims to complement ground-based air defences and expand counterstrike capabilities.",
      "pourquoi": "",
      "pays": [
-      "United Kingdom",
-      "United States",
-      "Iran"
+      "Japan"
      ],
-     "region": "Europe",
+     "region": "North-East Asia",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTE1rWGd6M1JoNTVCLU45a28zMkRQQWJJMkpWeVZCQ0ZMNm9WdHByWXpVNXVydjVzMFRuaTVBem9OVmREQ3puZXE2LUpMRmJQaXJVRVAwLUhuYjhJallMVlJDVHo0cm5GVHlvWllQdTM3T18wazhHQkZ6M1M2VV84YkRybVJRRlRQVmFndHA4Yk1mZlU3WGp6bG5fbV9VS25oaWljcFdZZ2VaZEFMcDNDVDR3aHFrZS1pTW1ycGxmSzdYcjdM?oc=5",
-       "titre": "U.S. forces reportedly repelled six drones at Britain’s RAF Lakenheath, with a possible link to Iran"
+       "source": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90NWh3T3dlMkxkSHkxb2x3cTdYZjZ2ZXNRUkQ0akZTdEQ1UGs2MUFGcERnc2dwdU1EZU0wYmdIVzROdVI2TDNmN0pTekJNVUMzMm5DTVFMc0EwTTFkcnc?oc=5",
+       "titre": "\"日, 수송기서도 장거리 미사일 발사 추진…2029년 도입 검토\""
       },
       {
-       "source": "The Times of Israel",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS1Nwc0lDSktwRGhfOXNwLUpxWndadW0zQ2Nid2htMnF5R1JCNVZEY1RXcHdfS0ZyamJ3d3dnS0lKbHljS0JMNFZTa2VFN1QySU1JNGo3cnhrUlo3cldUNDBFTThqa2VGMnJIcXVJYlBqWEJrMFJYLTFmQWhuZ1J0V1o2cUR2SWc2TTNYUndBaG9PSFA2a1M5V0ZENjhIb19hcGJoVG1SQXVPdkpZTEHSAa4BQVVfeXFMTUtTcHNJQ0pLcERoXzlzcC1KcVp3WnVtM0NjYndobTJxeUdSQjVWRGNUV3B3X0tGcmpid3d3Z0tJSmx5Y0tCTDRWU2tlRTdUMklNSTRqN3J4a1JaN3JXVDQwRU04amtlRjJySHF1SWJQalhCazBSWC0xZkFobmdSdFdaNnFEdklnNk0zWFJ3QWhvT0hQNmtTOVdGRDY4SG9fYXBiaFRtUkF1T3ZKWUxB?oc=5",
-       "titre": "Report: US military repelled drones at UK airbase this month; Iran suspected"
-      },
-      {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/us-military-repelled-drones-uk-airbase-6589176",
-       "titre": "US military repelled drones at UK airbase this month: Report"
-      },
-      {
-       "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
-       "titre": "US military repelled drones at UK airbase this month, FT reports"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-11-29|US forces repel drone swarm targeting RAF Lakenheath in Britain",
-     "fr": {
-      "titre": "Les forces américaines repoussent un essaim de drones visant la base de RAF Lakenheath en Grande-Bretagne",
-      "resume": "Des militaires américains ont repoussé une demi-douzaine de drones opérant en essaim au-dessus de la base aérienne britannique de RAF Lakenheath au début du mois. Les services de renseignement soupçonnent des liens avec l'Iran dans ces incursions au-dessus de cette installation stratégique.",
-      "pays": [
-       "Royaume-Uni",
-       "États-Unis",
-       "Iran"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🛩️",
-     "titre": "France considers foreign drone suppliers for Rafale F5 loyal wingman",
-     "resume": "French Air and Space Force Chief General Jérôme Bellanger stated France may consider foreign-built Collaborative Combat Aircraft rather than exclusively domestic designs to accompany the Rafale F5. The platform was originally planned around the Dassault nEUROn demonstrator.",
-     "pourquoi": "",
-     "pays": [
-      "France"
-     ],
-     "region": "Europe",
-     "rubrique": "defense_aerienne",
-     "liens": [
-      {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/11/28/le-general-bellanger-nexclut-pas-lachat-de-drones-de-combat-collaboratif-aupres-dindustriels-etrangers/",
-       "titre": "Le général Bellanger n’exclut pas l’achat de drones de combat collaboratif auprès d’un industriel étranger"
+       "source": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKM2ZleHlLdmJFdWFndmRQN1hMUm5fbk4zWWREV0NTVFpQQURtX2ZIOVNjTXNFLVNrRkJFbl9VZ3RWWGdZb2ZheFdxM1phUE44ODRuVU1NYkMtczjSAWBBVV95cUxOaFJuLUtfaUFYdzk3NXJ4RUNybVBtZm4tbXdTS2toX0poLV96ODhmN0ZTTC1WNGFsOHFzYTNXWlQ2dmc3Y05HSU9mbnZWRHkxQjZVaGIxNEtzNE9MVEFMRkg?oc=5",
+       "titre": "'반격능력' 키우는 日, 공중 투하 미사일 도입 검토"
       }
      ],
      "visuel": {
-      "nom": "Dassault Rafale",
-      "description": "Multi-role combat aircraft family by Dassault",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rafale_-_RIAT_2009_%283751416421%29.jpg/960px-Rafale_-_RIAT_2009_%283751416421%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+      "nom": "Kawasaki C-2",
+      "description": "Japanese military transport aircraft",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/JASDF_C-2_fly_over_at_Miho_Air_Base.jpg/960px-JASDF_C-2_fly_over_at_Miho_Air_Base.jpg",
+      "page": "https://en.wikipedia.org/wiki/Kawasaki_C-2",
       "type": "platform"
      },
-     "id": "2026-11-29|France considers foreign drone suppliers for Rafale F5 loyal wingman",
+     "id": "2026-11-30|Japan evaluates transport aircraft for long-range missile launches",
      "fr": {
-      "titre": "La France envisage des drones étrangers pour accompagner le Rafale F5 en « loyal wingman »",
-      "resume": "Le chef d'état-major de l'armée de l'Air et de l'Espace, le général Jérôme Bellanger, a indiqué que la France pourrait envisager des drones de combat collaboratifs conçus à l'étranger plutôt qu'exclusivement nationaux pour accompagner le Rafale F5. La plateforme était initialement prévue autour du démonstrateur nEUROn de Dassault.",
+      "titre": "Le Japon évalue l'utilisation d'avions de transport pour le tir de missiles à longue portée",
+      "resume": "Le ministère japonais de la Défense fait progresser ses projets visant à déployer, d'ici 2029, des missiles tirés à distance de sécurité depuis des avions de transport C-2. Cette initiative vise à compléter les défenses antiaériennes terrestres et à étendre les capacités de riposte.",
       "pays": [
-       "France"
+       "Japon"
       ]
      }
     },
@@ -573,37 +564,28 @@
      "suite": false,
      "remplace": null,
      "emoji": "📡",
-     "titre": "China condemns Japanese radar and drone assistance to Manila",
-     "resume": "Beijing accused Tokyo of stoking South China Sea tensions by supplying coastal radar systems and maritime surveillance drones to the Armed Forces of the Philippines. China warned third-party security pacts should not undermine regional stability.",
+     "titre": "Japan to automate radio frequencies for large-scale drone ops",
+     "resume": "The Japan Self-Defense Forces will introduce automated spectrum allocation to manage simultaneous multi-drone operations. The capability prevents signal interference during coordinated airborne reconnaissance and counter-drone missions.",
      "pourquoi": "",
      "pays": [
-      "China",
-      "Japan",
-      "Philippines"
+      "Japan"
      ],
-     "region": "South-East Asia",
+     "region": "North-East Asia",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLSlRJT1R4ZUowVEFrWXl3RlFXVzN3c1JHUVNHZlZydU9PcnU1anlsdW53cDJuVUR3a25OaTRHcVpFb3BTVWFFUlB5cEp3bHMzOEpkUnZmMU9uQlhrUmRUdC1JMng4bTNMdGhpdHRKVXJqeEhKaF9xY3BUT0TSAXxBVV95cUxQS0pUSU9UeGVKMFRBa1l5d0ZRV1czd3NSR1FTR2ZWcnVPT3J1NWp5bHVud3AyblVEd2tuTmk0R3FaRW9wU1VhRVJQeXBKd2xzMzhKZFJ2ZjFPbkJYa1JkVHQtSTJ4OG0zTHRoaXR0SlVyanhISmhfcWNwVE9E?oc=5",
-       "titre": "China Accuses Japan of Fueling South China Sea Tensions Over Philippine Radar, Drones"
-      },
-      {
-       "source": "Philstar.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaW40NnRxV25taU1xdWtKMF9CZzAxTWl4MVZZSlNNTDRsMjJNZ1VXR3p4eDdtMkxuc2ZBS3hwMi1KYnpKei13UU9DSVBxM05ORUtFeDBNVWJtczF0TWUzWmtuaVVxb2tnQ0dSamd3Y25PMmo3aFp1VllvSkh4X1FKNWhoV1luV0R5cGRUQldVNkFyTVpLdzFfaGVDV2s3TU8wSUdSdktpbDVSRXRD0gGzAUFVX3lxTFA3ck4xRFJ2SmlyaVV1S0JYS1cyVHJUWjlzS2lvWWhJYThSVzFGWWczVW4yeEs4Vmg1SXJnN01iLUxkc2E1U0JFOFBvcWpaZ2lMSm00UUo0U2pxM0ZpbkFGeUFLS0FsOFQ5Ty1uTFR1aWg3N29qSXMtNHVnYUcyYmxyTVkyNmtqVFhSMzk3bExydUhJbFB6S3BiMWh5U2lTSVdxZk1xZnkwWjZKQ1BuUmZlOTVZ?oc=5",
-       "titre": "China not opposed to Philippines defense partnerships, but..."
+       "source": "日本経済新聞",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51alpRQXNZLWJyX25CWmFSUDBoMDVLOVFwUzFpOTczN1ZHbjFpbkRLaFRzREVKeDdpMm1PRWxfMURnYXp4THBhUjdQNlBQbmw0bklrVF9oc1NWdnNaUVFkZTgyenZOTjlaS0tIdA?oc=5",
+       "titre": "自衛隊、ドローン大量運用可能な通信に 混信防止へ電波自動割り当て"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|China condemns Japanese radar and drone assistance to Manila",
+     "id": "2026-11-30|Japan to automate radio frequencies for large-scale drone ops",
      "fr": {
-      "titre": "La Chine condamne l'aide japonaise en radars et drones fournie à Manille",
-      "resume": "Pékin a accusé Tokyo d'attiser les tensions en mer de Chine méridionale en livrant des systèmes radar côtiers et des drones de surveillance maritime aux forces armées philippines. La Chine a prévenu que les accords de sécurité impliquant des tiers ne devaient pas compromettre la stabilité régionale.",
+      "titre": "Le Japon va automatiser les fréquences radio pour les opérations de drones à grande échelle",
+      "resume": "Les Forces d'autodéfense japonaises vont introduire une allocation automatisée du spectre pour gérer les opérations simultanées de multiples drones. Cette capacité évite les interférences de signaux lors des missions coordonnées de reconnaissance aérienne et de lutte anti-drone.",
       "pays": [
-       "Chine",
-       "Japon",
-       "Philippines"
+       "Japon"
       ]
      }
     }
@@ -612,68 +594,7 @@
   {
    "id": "industrie",
    "titre": "Defence Industry & Contracts",
-   "items": [
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "📝",
-     "titre": "Romania accelerates €3.34bn Rheinmetall Lynx IFV acquisition",
-     "resume": "Bucharest is expediting the procurement of 298 KF-41 Lynx infantry fighting vehicles under a €3.34 billion framework with Rheinmetall. Production will involve the German defence firm's local subsidiary, Rheinmetall Automecanica SRL.",
-     "pourquoi": "",
-     "pays": [
-      "Romania",
-      "Germany"
-     ],
-     "region": "Europe",
-     "rubrique": "industrie",
-     "liens": [
-      {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/11/28/la-roumanie-accelere-lachat-de-vehicules-de-combat-dinfanterie-kf-41-lynx-aupres-de-rheinmetall/",
-       "titre": "La Roumanie accélère l’achat de véhicules de combat d’infanterie KF-41 Lynx auprès de Rheinmetall"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-11-29|Romania accelerates €3.34bn Rheinmetall Lynx IFV acquisition",
-     "fr": {
-      "titre": "La Roumanie accélère l'acquisition de blindés de combat d'infanterie Lynx de Rheinmetall pour 3,34 milliards d'euros",
-      "resume": "Bucarest accélère l'acquisition de 298 véhicules de combat d'infanterie KF-41 Lynx dans le cadre d'un contrat-cadre de 3,34 milliards d'euros conclu avec Rheinmetall. La production associera la filiale locale de l'industriel allemand, Rheinmetall Automecanica SRL.",
-      "pays": [
-       "Roumanie",
-       "Allemagne"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🚢",
-     "titre": "European firm Stark unveils Vanta 24 USV for Baltic seabed security",
-     "resume": "Stark revealed the Vanta 24 uncrewed surface vessel designed to protect critical undersea infrastructure and monitor Russian shadow fleet operations in the Baltic Sea. The autonomous platform provides escort, surveillance and anti-tamper capabilities for NATO navies.",
-     "pourquoi": "",
-     "pays": [
-      "Germany"
-     ],
-     "region": "Europe",
-     "rubrique": "industrie",
-     "liens": [
-      {
-       "source": "Naval News",
-       "url": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/",
-       "titre": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-11-29|European firm Stark unveils Vanta 24 USV for Baltic seabed security",
-     "fr": {
-      "titre": "L'européen Stark dévoile le drone de surface Vanta 24 pour la surveillance des fonds marins en mer Baltique",
-      "resume": "Stark a dévoilé le drone de surface Vanta 24, conçu pour protéger les infrastructures sous-marines critiques et surveiller les activités de la flotte fantôme russe en mer Baltique. Cette plateforme autonome offre des capacités d'escorte, de surveillance et d'anti-intrusion aux marines de l'OTAN.",
-      "pays": [
-       "Allemagne"
-      ]
-     }
-    }
-   ]
+   "items": []
   },
   {
    "id": "ukraine",
@@ -683,42 +604,29 @@
      "suite": false,
      "remplace": null,
      "emoji": "⚠️",
-     "titre": "Zelenskyy rejects US-mediated peace plan obliging Ukraine to pay",
-     "resume": "Ukrainian President Volodymyr Zelenskyy rejected a US-proposed framework that would require Ukraine to bear the financial costs of Russia's war. Zelenskyy also rebuked suggestions that Washington could force Kyiv into unfavourable territorial concessions.",
+     "titre": "Estonia closes Russian border checkpoints for six months",
+     "resume": "Estonia has closed all road and pedestrian border crossings with Russia for at least six months. Tallinn cited heightened security concerns and ongoing hybrid threats along the frontier for the decision.",
      "pourquoi": "",
      "pays": [
-      "Ukraine",
-      "United States",
+      "Estonia",
       "Russia"
      ],
-     "region": "Russia-Ukraine",
+     "region": "Europe",
      "rubrique": "ukraine",
      "liens": [
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-       "titre": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’"
-      },
-      {
-       "source": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcDZrYTlOdTVmYnJEelBReDNXdF9CRXAyZHUyVlhQNjczRTk0Q0RNM0FYdWlHY3RQc3RZTVZPQ0MwOWZLSExFczk2cGlhMXMyNk81dVVVNGZfUHozUDhCV2xaaEZlNGh1ZmtkeFlsTE94dGhzVEp1UGJKOEg4Si1WdnhqVUNKcFlnTm4wd2NBZDc5TzZDeGh0c1F0OUhEcUxLUjJQSjBVVHp0MFpIay1jZXVUZmNSNXAxb3RJNTU1SkJad3VEWVRwRUhyWUNNRmtXdEJQbmtLWjNMN0NTbWhWdXZhbkUtUzQ?oc=5",
-       "titre": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon"
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-l-estonie-ferme-sa-frontiere-avec-la-russie_6816226_3210.html",
+       "titre": "EN DIRECT, guerre en Ukraine : l’Estonie ferme sa frontière avec la Russie"
       }
      ],
-     "visuel": {
-      "nom": "Volodymyr Zelenskyy",
-      "description": "President of Ukraine since 2019",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
-      "type": "person"
-     },
-     "id": "2026-11-29|Zelenskyy rejects US-mediated peace plan obliging Ukraine to pay",
+     "visuel": null,
+     "id": "2026-11-30|Estonia closes Russian border checkpoints for six months",
      "fr": {
-      "titre": "Zelensky rejette un plan de paix américain obligeant l'Ukraine à payer",
-      "resume": "Le président ukrainien Volodymyr Zelensky a rejeté une proposition américaine qui obligerait l'Ukraine à supporter le coût financier de la guerre menée par la Russie. Zelensky a également réfuté l'idée que Washington puisse contraindre Kiev à des concessions territoriales défavorables.",
+      "titre": "L'Estonie ferme ses postes-frontières avec la Russie pour six mois",
+      "resume": "L'Estonie a fermé l'ensemble des points de passage routiers et piétons à la frontière russe pour au moins six mois. Tallinn a justifié cette décision par des inquiétudes accrues en matière de sécurité et par la persistance de menaces hybrides le long de la frontière.",
       "pays": [
-       "Ukraine",
-       "États-Unis",
+       "Estonie",
        "Russie"
       ]
      }
@@ -730,98 +638,48 @@
    "titre": "Middle East",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🤝",
-     "titre": "Netanyahu proposes rotational premiership with Eisenkot to maintain power",
-     "resume": "Caretaker Prime Minister Benjamin Netanyahu offered to rotate the premiership with former military chief Gadi Eisenkot, agreeing to serve second in a unity government. Eisenkot's camp confirmed coalition negotiations will commence in Jerusalem on Sunday.",
+     "suite": true,
+     "remplace": "2026-11-29|Iran utilised Starlink satellite terminals in attacks against US forces",
+     "emoji": "🛰️",
+     "titre": "SpaceX refutes reports of Iranian Starlink use in strikes",
+     "resume": "SpaceX formally denied media reports claiming Iranian forces utilised Starlink satellite internet during strikes against US military positions. The firm stated it found zero internal or Pentagon evidence supporting the assertion.",
      "pourquoi": "",
      "pays": [
-      "Israel"
+      "United States",
+      "Iran"
      ],
      "region": "Middle East",
      "rubrique": "moyen_orient",
      "liens": [
       {
        "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
-       "titre": "Netanyahu proposes rotational govt as he fights for survival"
-      },
-      {
-       "source": "Japan Times",
-       "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/israel-eisenkot-netanyahu-talks/",
-       "titre": "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer"
+       "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+       "titre": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US"
       },
       {
        "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-6589716",
-       "titre": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot"
+       "url": "https://www.channelnewsasia.com/world/spacex-says-washington-post-reporting-iran-used-starlink-attack-us-forces-patently-false-6591071",
+       "titre": "SpaceX says Washington Post reporting Iran used Starlink to attack US forces is 'patently false'"
       },
       {
-       "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/11/risk-losing-power-netanyahu-makes-unity-appeal-rival-eisenkot",
-       "titre": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot"
-      }
-     ],
-     "visuel": {
-      "nom": "Benjamin Netanyahu",
-      "description": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–present)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
-      "type": "person"
-     },
-     "id": "2026-11-29|Netanyahu proposes rotational premiership with Eisenkot to maintain power",
-     "fr": {
-      "titre": "Netanyahu propose une rotation à la primature avec Eisenkot pour conserver le pouvoir",
-      "resume": "Le Premier ministre sortant Benyamin Netanyahu a proposé un partage tournant du poste de Premier ministre avec l'ancien chef d'état-major Gadi Eisenkot, acceptant d'exercer la fonction en second dans un gouvernement d'union. L'entourage d'Eisenkot a confirmé que les négociations de coalition débuteraient dimanche à Jérusalem.",
-      "pays": [
-       "Israël"
-      ]
-     }
-    },
-    {
-     "suite": true,
-     "remplace": "2026-11-26|Saudi air defences intercept Houthi missiles over Riyadh",
-     "emoji": "🚀",
-     "titre": "Saudi air defences intercept Houthi ballistic missiles targeting Al Shuqaiq",
-     "resume": "Saudi-led coalition air defences intercepted Houthi ballistic missiles and cruise missiles aimed at southern coastal infrastructure in Al Shuqaiq and Riyadh. The strike exchange follows repeated cross-border drone attacks against Saudi energy and port facilities.",
-     "pourquoi": "",
-     "pays": [
-      "Saudi Arabia",
-      "Yemen"
-     ],
-     "region": "Middle East",
-     "rubrique": "moyen_orient",
-     "liens": [
-      {
-       "source": "뉴시스",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iazY1cEtxc3hpcV8wcDU2ZDJRdkR0OVJ0OVpWNlRpcmxYTWlfYVJwVUlzQ09KVU9saGkwb05DelY1U2o1dHpac3lDejFPYkhCLVEwMnd3dDJHN05wVkU0MEtn?oc=5",
-       "titre": "사우디 주도 연합군 \"후티 발사 미사일 5발 요격\""
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
+       "titre": "SpaceX dément le contenu d’un article du « Washington Post » selon lequel l’Iran aurait utilisé Starlink dans la guerre au Moyen-Orient"
       },
       {
-       "source": "The National",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5",
-       "titre": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq"
-      },
-      {
-       "source": "The Times of Israel",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQjZMM3pUTUJ3aG9SZi1mN3R1Q0thVnlDZDBHT1dSX1lEMjVYdlhGbDBwYkxIc3dBTUItSHItd3F0ZWN2VXJJaXZ1dU13M2tzX2JvRVZjNHlfMFItejB3TXI4ek1oU2NuMHdYWlFwQ3FzYTBlUUlrTE00MjBKT05KcmY1WjBLQ3I3azZDR01Rak9aQTRsX3Z6R1BuaWhvSWFCS2hSdmpwTllBLWFqXzcyRTRIZEJzQWUtWGE5R1JJNDZBaTZZMTdiS1VYN0ZrYm00OVdmVVFoblphWDdWQUNXY1dXQzQ?oc=5",
-       "titre": "Saudi-led coalition says it intercepted Houthi ballistic missile fired at coastal town home to key sites"
-      },
-      {
-       "source": "뉴스1",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdTNNVVZfbS14a2NRYzRwT0xRTXlzUE1EWjZlYlV5bGEtc3k4R3JGMFExWnVoMVkxR180Zkg4V3paeXlMVTItZlpjNFk4TVU3N0tfUW55ZGdGSlBqVFJWOW9R?oc=5",
-       "titre": "사우디·후티, 서로 수도 겨냥 공격…\"리야드행 순항미사일 요격\""
+       "source": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmpIZnY3NFY2RkpXREY0VnYyYVhNck1DVmxGTmNnekpHOXFzNWt2dkRPT0ZiM2xYUGtwVWRkMEY5eWpMQlI5bUEtVGY3ZGttdXNfYVJBcFVTLXRMSVJnOUFuYXJGREZ4SkhWdFJ4WFF2Y0Rtd1ZxcjQxVkoyc1Bic2ttck85d9IBiwFBVV95cUxPa1pVLWstN1RkWG5Md0Q1UGlnblhHc2NLZmlpXzd4cWYtakVjV2gwSWVSTEMtQ1hSaXdHaW40WmZIN2RSMEdxR2FrQWl6QnJ5UFdmRC1RYTFsMTlkVDhWb0dzZWpFTDNQYUxmU2dVLXktS3VlaEtYbFFrTjJjcjVPdUI5Uno5REE5OFdr?oc=5",
+       "titre": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|Saudi air defences intercept Houthi ballistic missiles targeting Al Shuqaiq",
+     "id": "2026-11-30|SpaceX refutes reports of Iranian Starlink use in strikes",
      "fr": {
-      "titre": "La défense antiaérienne saoudienne intercepte des missiles balistiques houthis visant Al-Shuqaiq",
-      "resume": "La défense antiaérienne de la coalition menée par Riyad a intercepté des missiles balistiques et des missiles de croisière houthis visant des infrastructures côtières méridionales à Al-Shuqaiq et Riyad. Ces frappes interviennent après des attaques répétées de drones transfrontaliers contre des installations énergétiques et portuaires saoudiennes.",
+      "titre": "SpaceX dément l'utilisation de Starlink par l'Iran lors de frappes",
+      "resume": "SpaceX a formellement démenti les informations de presse affirmant que les forces iraniennes avaient utilisé le service d'accès internet par satellite Starlink lors de frappes contre des positions militaires américaines. L'entreprise a déclaré n'avoir trouvé aucune preuve interne ni provenant du Pentagone étayant ces affirmations.",
       "pays": [
-       "Arabie saoudite",
-       "Yémen"
+       "États-Unis",
+       "Iran"
       ]
      }
     }
@@ -834,29 +692,34 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "💰",
-     "titre": "German Defence Ministry struggles to disburse record €139bn allocation",
-     "resume": "Germany's defence ministry faces bureaucratic hurdles in fully obligating its record budget of €109.7 billion supplemented by €29.7 billion from the Bundeswehr special fund. Berlin is under intense pressure to accelerate equipment procurement across European programmes.",
+     "emoji": "🗳️",
+     "titre": "Swiss voters approve easing of defence export rules",
+     "resume": "Switzerland voted to relax its strict arms export regulations, permitting transfers to 36 Western partner nations. However, weapon deliveries to active war zones, including Ukraine, remain prohibited.",
      "pourquoi": "",
      "pays": [
-      "Germany"
+      "Switzerland"
      ],
      "region": "Europe",
      "rubrique": "europe",
      "liens": [
       {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/11/28/le-ministere-allemand-de-la-defense-peine-a-depenser-lintegralite-de-son-budget/",
-       "titre": "Le ministère allemand de la Défense peine à dépenser l’intégralité de son budget"
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/neutral-switzerland-weapons-exports/",
+       "titre": "Neutral Switzerland votes to ease weapons exports"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+       "titre": "Switzerland votes to ease strict arms export rules"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|German Defence Ministry struggles to disburse record €139bn allocation",
+     "id": "2026-11-30|Swiss voters approve easing of defence export rules",
      "fr": {
-      "titre": "Le ministère allemand de la Défense peine à engager une enveloppe record de 139 milliards d'euros",
-      "resume": "Le ministère allemand de la Défense se heurte à des obstacles bureaucratiques pour engager l'intégralité de son budget record de 109,7 milliards d'euros, abondé par les 29,7 milliards d'euros du fonds spécial pour la Bundeswehr. Berlin subit de fortes pressions pour accélérer les achats d'équipements dans le cadre des programmes européens.",
+      "titre": "Les électeurs suisses approuvent l'assouplissement des règles d'exportation d'armements",
+      "resume": "La Suisse a voté en faveur d'un assouplissement de sa réglementation stricte sur les exportations d'armes, autorisant les transferts vers 36 pays partenaires occidentaux. Les livraisons d'armes vers des zones de conflit actif, y compris l'Ukraine, restent toutefois interdites.",
       "pays": [
-       "Allemagne"
+       "Suisse"
       ]
      }
     }
@@ -870,30 +733,28 @@
      "suite": false,
      "remplace": null,
      "emoji": "🤖",
-     "titre": "Iran accuses US of AI-directed strikes amid UN autonomy debates",
-     "resume": "Tehran formally accused the US military of conducting artificial intelligence-directed strikes in the Middle East during UN discussions on autonomous weapon systems. The accusation highlights growing international scrutiny over algorithmically generated targeting in modern warfare.",
+     "titre": "France evaluates humanoid robots for submarine maintenance",
+     "resume": "The French defence procurement agency is assessing the integration of humanoid robots to execute onboard submarine maintenance. The initiative aims to exploit rapid advances in high-mobility autonomous systems for naval operations.",
      "pourquoi": "",
      "pays": [
-      "Iran",
-      "United States"
+      "France"
      ],
-     "region": "Global",
+     "region": "Europe",
      "rubrique": "tech",
      "liens": [
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYWg0SDJKWXV1Ti1BNzd6MUZfemp1LThtYTBsWFB5YjJWU1VnN1B3VmZwV2g4RmdJLTZObVZuMHhueE1kZS1Zb1owekw2cUJVX2NPSzlMVmUtY2RiV2dFaW50dWg1QXNZ0gFuQVVfeXFMUHJtRUstRjN5aXlIbEF3MlBZUi00eG5VTm1ySkpUZXlCMmRpV3N3V1BvOUh6V05fdTFpVVVXaWszOFgwQ0piU2JmaGtMUHlFNkExb2VPcGVvbm9QemZwS28zZ2Uwdkp1YzEzY0dKd2c?oc=5",
-       "titre": "Iran Accuses US of AI-Directed Strikes as UN Debates Military AI"
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/11/29/la-direction-generale-de-larmement-envisage-dutiliser-des-robots-humanoides-pour-assurer-la-maintenance-a-bord-des-sous-marins/",
+       "titre": "La Direction générale de l’armement envisage d’utiliser des robots humanoïdes pour assurer la maintenance à bord des sous-marins"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|Iran accuses US of AI-directed strikes amid UN autonomy debates",
+     "id": "2026-11-30|France evaluates humanoid robots for submarine maintenance",
      "fr": {
-      "titre": "L'Iran accuse les États-Unis de frappes guidées par IA en plein débat de l'ONU sur l'autonomie",
-      "resume": "Téhéran a formellement accusé l'armée américaine de mener des frappes guidées par l'intelligence artificielle au Moyen-Orient lors des discussions de l'ONU sur les systèmes d'armes autonomes. Cette mise en cause illustre la méfiance internationale croissante face au ciblage automatisé par algorithmes dans les conflits modernes.",
+      "titre": "La France évalue des robots humanoïdes pour la maintenance des sous-marins",
+      "resume": "La Direction générale de l'armement (DGA) évalue l'intégration de robots humanoïdes pour effectuer la maintenance à bord des sous-marins. Cette initiative vise à exploiter les progrès rapides des systèmes autonomes à haute mobilité au profit des opérations navales.",
       "pays": [
-       "Iran",
-       "États-Unis"
+       "France"
       ]
      }
     }
@@ -905,73 +766,47 @@
    "items": [
     {
      "suite": true,
-     "remplace": "2026-11-28|US chip export restrictions prompt Chinese AI firms to adopt domestic silicon",
-     "emoji": "💾",
-     "titre": "Nvidia Blackwell processors uncovered in Chinese data centre",
-     "resume": "Filings revealed Nvidia's restricted Blackwell AI accelerators were deployed inside a Chinese computing facility tied to Megaspeed and Alice Huang despite US export controls. The discovery underscores ongoing enforcement challenges surrounding advanced semiconductor transit routes.",
+     "remplace": "2026-11-29|Nvidia Blackwell processors uncovered in Chinese data centre",
+     "emoji": "💰",
+     "titre": "US pledges stricter chip export controls following Blackwell discovery",
+     "resume": "US officials announced plans to tighten semiconductor export rules after restricted Nvidia Blackwell AI chips were discovered in a Shanghai data centre. Nvidia CEO Jensen Huang will face Congressional questioning over export compliance.",
      "pourquoi": "",
      "pays": [
       "United States",
       "China"
      ],
-     "region": "North-East Asia",
+     "region": "Global",
      "rubrique": "economie",
      "liens": [
       {
        "source": "Japan Times",
-       "url": "https://www.japantimes.co.jp/business/2026/11/29/tech/nvidia-blackwell-tech-china-alice-huang/",
-       "titre": "Nvidia Blackwell tech used at China site tied to Alice Huang"
+       "url": "https://www.japantimes.co.jp/business/2026/11/30/tech/us-chip-controls-china-hassett/",
+       "titre": "U.S. to tighten controls if chips reached China, Hassett says"
+      },
+      {
+       "source": "The Straits Times",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObW5iTW0wTDNiYnZwbXpUeHNSX29GbnNnVzhFbnFNX2N3U3pPVFNYaEc1RWd4WXh5Z21vRTRKbVBnUGFjdVZsRmtSREE4MXhhUER5SUFSWHFmNjBIb1BGUzY5SVJMc0tlcTFwUklPN3AxaWV4X29MUkFhZktWYXlaNnFuWXBWMXIwR3pZVklITUI5R05HUFN4Uml2WXpWMnVRUDF5WmE1cFRUV1pzblRybGNzUWVNZw?oc=5",
+       "titre": "Jensen Huang’s Nvidia comeback tour takes him to a hostile Congress"
+      },
+      {
+       "source": "South China Morning Post",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcjhNQmNnQk8tQUNQMXhwTzVoT3hka1RXMTJmVzBQU0xaNm1RczZXTFZ0aVlsTlpCWWFsRERLTGQtWnhNZm0xcVNxZ19SY19CUGE5a1FnR0pkZ3VXZ3htUUUzaWkwcVVBaWxRcmM4WHpvUUo2bGUyWTltREc0ZEd3T185bFJUZ3o3a0hJZ3dNMTFmUkF6M05SLUF1Uzh6Q0txYWFBaFBFalRVbXRISHNLN3d2dmh4SzJnUHfSAboBQVVfeXFMT3I4TUJjZ0JPLUFDUDF4cE81aE94ZGtUVzEyZlcwUFNMWjZtUXM2V0xWdGlZbE5aQllhbERES0xkLVp4TWZtMXFTcWdfUmNfQlBhOWtRZ0dKZGd1V2d4bVFFM2lpMHFVQWlsUXJjOFh6b1FKNmxlMlk5bURHNGRHd09fOWxSVGd6N2tISWd3TTExZlJBejNOUi1BdVM4ekNLcWFhQWhQRWpUVW10SEhzSzd3dnZoeEsyZ1B3?oc=5",
+       "titre": "China Telecom trains AI model on Huawei chips as US tightens export curbs"
       },
       {
        "source": "조선일보",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEFDaFBMUDhjeWszZndmOE9IUWJNQm5ENi03WU1iR1hRZmlrSG5rV2JNOVZrNi15LVNPem0tYmVRTUhHanVYYlEwd1B2MGY4Vnlobzd1QTBGcjd3Q3d3THN3TG1WZEZXQ3l5NUQxSDQyQXVRYUZxczI1SEwzb2dDUVNvRjg?oc=5",
-       "titre": "NVIDIA Blackwell Chips in Chinese Data Center Despite U.S. Export Bans"
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1ZNaHBTRmh5V0FOaFpsN0luOXNJRTVkY2xrakszbndza3VZYkZrYlNlbUY2Sk1JY1hnZFVUbWZISjVLWldubE9oR2R5QUtoYkFHUjVWaGlxWko0YUxISVE5V0p2Q2UxaF96eEVfNlFqM0tXNFVXbjA3dUtJNl9lY2ZJX2RTbnBV?oc=5",
+       "titre": "Blackwell Chips Discovery Contradicts Huang's Denial"
       }
      ],
      "visuel": null,
-     "id": "2026-11-29|Nvidia Blackwell processors uncovered in Chinese data centre",
+     "id": "2026-11-30|US pledges stricter chip export controls following Blackwell discovery",
      "fr": {
-      "titre": "Des processeurs Nvidia Blackwell découverts dans un centre de données chinois",
-      "resume": "Des documents officiels révèlent que des accélérateurs IA Blackwell de Nvidia, pourtant soumis à restrictions, ont été déployés dans un centre de calcul chinois lié à Megaspeed et Alice Huang, en dépit des contrôles américains à l'exportation. Cette découverte met en évidence les difficultés persistantes à faire respecter les circuits d'acheminement des semi-conducteurs de pointe.",
+      "titre": "Les États-Unis promettent un contrôle plus strict des exportations de puces après la découverte de semi-conducteurs Blackwell",
+      "resume": "Les autorités américaines ont annoncé leur intention de durcir la réglementation sur l'exportation des semi-conducteurs après la découverte de puces d'IA Nvidia Blackwell frappées de restrictions dans un centre de données à Shanghai. Le PDG de Nvidia, Jensen Huang, sera auditionné par le Congrès au sujet du respect des règles d'exportation.",
       "pays": [
        "États-Unis",
        "Chine"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🚫",
-     "titre": "Thailand imposes chemical export ban on Myanmar rare earth mining",
-     "resume": "Bangkok announced an export prohibition on key industrial chemicals bound for Myanmar's rare earth extraction operations starting Monday. The measure responds to severe arsenic and heavy metal contamination detected in northern Thai cross-border river networks.",
-     "pourquoi": "",
-     "pays": [
-      "Thailand",
-      "Myanmar"
-     ],
-     "region": "South-East Asia",
-     "rubrique": "economie",
-     "liens": [
-      {
-       "source": "RFI Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-pollution-%C3%A0-l-arsenic-bangkok-accro%C3%AEt-la-pression-sur-les-mines-birmanes",
-       "titre": "Pollution à l'arsenic: Bangkok accroît la pression sur les mines birmanes"
-      },
-      {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
-       "titre": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-11-29|Thailand imposes chemical export ban on Myanmar rare earth mining",
-     "fr": {
-      "titre": "La Thaïlande interdit l'exportation de produits chimiques destinés aux mines de terres rares en Birmanie",
-      "resume": "Bangkok a annoncé l'interdiction, à compter de lundi, des exportations de produits chimiques industriels clés destinés aux exploitations de terres rares en Birmanie. Cette mesure fait suite à la détection de fortes contaminations à l'arsenic et aux métaux lourds dans les bassins fluviaux transfrontaliers du nord de la Thaïlande.",
-      "pays": [
-       "Thaïlande",
-       "Birmanie"
       ]
      }
     }
@@ -980,87 +815,286 @@
  ],
  "a_surveiller": [
   {
-   "quand": "November 29",
-   "quoi": "Benjamin Netanyahu and Gadi Eisenkot hold formal coalition negotiations in Jerusalem",
+   "quand": "December 6",
+   "quoi": "Deadline for Israeli PM-designate Gadi Eisenkot to secure a governing majority",
    "liens": [
     {
-     "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/israel-eisenkot-netanyahu-talks/",
-     "titre": "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-     "titre": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot"
-    },
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
-     "titre": "Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négociations"
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-6590766",
+     "titre": "Israel's Eisenkot downplays unity government option after meeting Netanyahu"
     }
    ]
   },
   {
-   "quand": "November 30",
-   "quoi": "Thailand's export ban on chemicals for Myanmar rare earth mining comes into effect",
+   "quand": "Late December",
+   "quoi": "North Korea parliamentary session to discuss budget and legislation",
+   "liens": [
+    {
+     "source": "Yonhap (Corée du Nord)",
+     "url": "https://en.yna.co.kr/view/AEN20261130001700315",
+     "titre": "N. Korea to convene parliamentary session in late Dec. to discuss budget, laws"
+    }
+   ]
+  },
+  {
+   "quand": "December 2026",
+   "quoi": "Anticipated return of former Bangladesh Prime Minister Sheikh Hasina",
    "liens": [
     {
      "source": "CNA Asie",
-     "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
-     "titre": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday"
-    }
-   ]
-  },
-  {
-   "quand": "Early December 2026",
-   "quoi": "Potential high-level bilateral summit between North Korea and China",
-   "liens": [
-    {
-     "source": "SBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82aDdqU0lOb2ZlR0VtMUliSjFkMnJVMjh3Smhnc0FaUXZSdS0yRl9LZmE0WUNTWi1xUHpTd0J5cXUwd0JjSXVadk4tRXhVeExXNjNucHVsNko4bjNqaVdBRUM5QTdXeG10cTM3NEFn0gFmQVVfeXFMUGV3ZEtKam4yNmN4TmtfRGdOaGRHZTJaWmtTdDJCalkzUmVoUVRlODEzOU5NVjV3WUFkSjB5LWwyaGZ6VTItRDFKNkFFckdnV0M2U1BrTlJwQmh3aERXM3ZSemFXVUN3?oc=5",
-     "titre": "North Korea-China Summit Likely Early Next Month; What is the Mood in China?"
-    }
-   ]
-  },
-  {
-   "quand": "December 31",
-   "quoi": "Mandate of the UN Interim Force in Lebanon (UNIFIL) expires",
-   "liens": [
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/article/2026/11/28/le-liban-plaide-pour-une-extension-temporaire-du-mandat-de-la-finul_6816118_3210.html",
-     "titre": "Le Liban plaide pour une extension temporaire du mandat de la Finul"
+     "url": "https://www.channelnewsasia.com/asia/one-killed-in-bangladesh-clashes-ahead-ex-pm-hasinas-avowed-return-6590541",
+     "titre": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return"
     }
    ]
   }
  ],
- "hebdo": null,
+ "hebdo": {
+  "periode": "2026-11-23 → 2026-11-29",
+  "accroche": "This week saw significant developments in air defence and counter-drone domain integration amidst accelerating geopolitical friction across the Indo-Pacific and Eastern Europe. Regional security pacts and persistent technology export controls further underscored shifting strategic alliances from Asia to the Middle East.",
+  "tendances": [
+   {
+    "emoji": "🎯",
+    "titre": "Rapid operational deployment and C2 integration of counter-UAS capabilities",
+    "resume": "Armed forces globally are accelerating the adoption of layered air defence architectures and counter-drone systems to protect critical infrastructure and forward deployed units. Novel fielding includes laser interception weapons in Ukraine, mobile C-UAS interceptors in France, and networked 3D radars across NATO allies. Furthermore, air command platforms are increasingly integrating sensors and unified command-and-control software to mitigate drone swarms and high-speed missile threats.",
+    "liens": [
+     {
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&at_campaign=rss",
+      "titre": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say"
+     },
+     {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaUxDcm51TVVBQmRLWklMRjM3aGEzZERDQzlWZEVwTlFCdUhRTENCVXM1VmxyZ0FndlBERnRwazgtQ2VWTjkyOFRpMjRJcERDNmdKOW9KY1BucmR0dDFzOTBjamdSeGN2X2stNm5sdzBHVkZXVG1IN0hrMWJUcmJnSExOWFlvUQ?oc=5",
+      "titre": "ノルウェーとウクライナ、共同開発の防空システムで協力拡大へ"
+     },
+     {
+      "source": "Defence Industry Europe",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSVNpNmdjWUhsdldmZVpoMEZXVFBQS09FX2hnSExYYno4MklVMk1YdGJnMWRxR3FtMGN6QWZfME1ROFdkNjlQRFJyR0taVnNERTdSenNkSmU0MXFrSVFZT3lwa1p4NU95c29ERWI1Q3dFdEQxaXdSNlg0Y3hwMkRPdDVzNEZtMEZjQVNTQ1F0SndCUWg1aFZtdjZzVXJzTW1SbV8wa2ZTM2pTNTNKRDhGbEFjZGx3bTh2RUM5OE5rNUR2d0RBaDdzX0NDTXJYV1U?oc=5",
+      "titre": "Bulgaria ratifies EU-backed €925.9 million deal with Germany for five more IRIS-T SLM air defence systems"
+     },
+     {
+      "source": "Asia Pacific Defence Reporter",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWV6ZkhiZC1JamwxYWJXNWFaR1dOal9IRGE4enAyNmZGX0J4MG56YTJoMDhPUHdJMlY5MHR1SndmYkFqTFliM2phQUk3cEJSdk9oUzRPTTlGOWVMT3FTeGFVZTlmR0xIbVlsRk85bGtwZVBxNVQtSGV4eE1oc01oUHpuYkxuU1lrekpxZG1mZlV5RGVIYlAxMnpR?oc=5",
+      "titre": "DroneShield achieves IOC for counter-UAS solution"
+     }
+    ]
+   },
+   {
+    "emoji": "🌏",
+    "titre": "Realignment of Indo-Pacific maritime security frameworks and defence pacts",
+    "resume": "Strategic competition across the Indo-Pacific is driving nations to overhaul bilateral security frameworks and upgrade coastal defence infrastructure. Australia secured a major security treaty with the Solomon Islands, effectively displacing Chinese influence in Honiara. Concurrently, Singapore and the Philippines continue expanding maritime surveillance, radar integration, and joint naval cooperation with partners like Japan to safeguard regional sea lines of communication.",
+    "liens": [
+     {
+      "source": "CNA Singapour",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-live-blog-nov-23-6568956",
+      "titre": "CNA Now: Singapore, China to hold high-level bilateral talks, plus other news as it happens"
+     },
+     {
+      "source": "CNA Singapour",
+      "url": "https://www.channelnewsasia.com/singapore/pm-lawrence-wong-visit-australia-6568481",
+      "titre": "PM Wong to visit Australia from Nov 23 for annual leaders' meeting"
+     },
+     {
+      "source": "RFI Asie-Pacifique",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261122-symposium-des-marines-du-pacifique-la-france-cherche-%C3%A0-pratiquer-une-puissance-d-%C3%A9quilibre",
+      "titre": "Symposium des marines du Pacifique: «La France cherche à pratiquer une puissance d'équilibre»"
+     },
+     {
+      "source": "Straits Times Asie",
+      "url": "https://www.straitstimes.com/asia/se-asia/asean-sec-gen-warns-of-renewed-thai-cambodian-fighting-backs-spore-to-conclude-south-china-sea-pact",
+      "titre": "ASEAN sec-gen warns of renewed Thai-Cambodian clashes, backs S’pore to conclude South China Sea pact"
+     }
+    ]
+   },
+   {
+    "emoji": "🛰️",
+    "titre": "Geographic reach of Ukrainian strikes expands alongside Eastern European airspace incursions",
+    "resume": "Kyiv has broadened the reach of its maritime and long-range drone operations, striking Russian naval assets as far afield as Libya and the Baltic Sea. In parallel, Russian cruise missiles and uncrewed aerial vehicles repeatedly violated NATO and allied airspace in Poland, Latvia, and near South Korea's KADIZ. These incidents have prompted calls among NATO members to enhance forward air defence coverage and intelligence sharing.",
+    "liens": [
+     {
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
+      "titre": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say"
+     },
+     {
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUNhVUxIZlJ3X3QtYmQ4QUZJbVZ3bkwxWGJWeWVHQ3hzVnlCTEdZZ0x0ODZ2MDVNZFgwRm8wMGxzZ2NPYktBZExydVdaN1Z0OE53VmM1MW5Uc2llMVJIXy1YNzZrYl93dEFzYkxnUDF1cFJhaVIwUXhnTzgxOGZCYXI0UmdIY0Fk0gGcAUFVX3lxTFB3dlg3bnJsTXQ5R254V1Q4dXhNTHF1aTdEN0Q1TktwM1lxOGwwZFRqLTZIUlJ2U0U5aUwwZmRHYUhUdzVwY3o2Ny1PdnJRcllCd2hiZHdhX3dMQkJ0bWVmVFlIbEdvdDNkcDFxVG9aWGNJZk15TjI2S0VLNFhuTzZFZzR6N2ItSkszWlRQb0tWZk1BelA0bERQMmg4Nw?oc=5",
+      "titre": "Poland confirms 3 Russian missiles breached airspace as NATO weighs response"
+     },
+     {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaEZNb1cwZkRsWmFUN0Nkc0dfTGt4SUVDaXNCSHphV2VrQTBXYnQzTWN2Z0tkOEdiUnRyRnJqX2NST1pmYXJrYVFUQ204QllMNFRtelc0cEtUZy1MWlFMeXRfemNPS0pGQU1veHZyMU1XTWdJNE5pcWstLXUtZ0d4QXRMVzAzZFJKNzlteEZlWUVRbHpIeTJyanFWSlJVMlY4R0NOODNIN1RSLWJDdnQyM25KcDNNbDRvMHZkT1Nfenl6SUl2YUoxalBLT1RqQQ?oc=5",
+      "titre": "German army starts testing kamikaze drones and AI targeting tool in Lithuania"
+     },
+     {
+      "source": "Yonhap News Agency",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5feEJUdGhKTzZrWmJVSVl6RFBySUl3OXNoTnFyUEduQ1VueVJycmJpSVJ4WnlocWhzNmdYc2pTQUQ4U0JTVU1Jb0dCU29URUtnQ1I3a200cE5UenNNZHhVTEkyclpUV29iOERnVU5TMDZXdXQxZVZZ?oc=5",
+      "titre": "Russian airplanes enter air defense zone"
+     }
+    ]
+   },
+   {
+    "emoji": "⚓",
+    "titre": "Heightened risks to maritime shipping and energy infrastructure in the Middle East",
+    "resume": "Repeated attacks on commercial tankers in the Strait of Hormuz and drone strikes targeting Saudi energy processing facilities emphasise persistent threats to vital regional infrastructure. Unmanned systems and naval mines continue to be deployed against critical energy nodes and foreign military assets, including a lethal strike on a radar site in Kuwait. In response, regional coalition air defences maintain high operational readiness to counter ballistic and cruise missile salvos.",
+    "liens": [
+     {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/22/iran-war-live-tankers-set-ablaze-in-hormuz-as-irgc-warns-of-unrest-threat?traffic_source=rss",
+      "titre": "Iran war live: Tankers set ablaze in Hormuz as IRGC warns of unrest threat"
+     },
+     {
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWm9JUTF6SkM5cW1FT1BkWXBRZVVsbWVyb01xSFZLRWVKUFZpbmptLU1GSUlBVzFwUDd1VWVGM1ltU0d0dVpTMURPdjNPMHlEdHYyRHhtTGlyQ1BfMW1KdVJKYkpKTldBbFUzNUVyN0M5NWR5bElMcDZCZWpQWmxUSjVOTzlJUDBOQXI5MThLZ3FpUkd5OEN6T2ZkMTlFc2RPdzB6M3o2d044UVpEYUV0U9IBtgFBVV95cUxPODVDM2RTZktJbmNoeWhWalE0R01TNlJDcDFLT3VKVkloZ19GMzRwZXYyVm5CQ2h4S0ZON09vRjdTU193M1Z0Q2xJVFpVdndKbUJRT3lHeC04TEE5RWRsMy1FVVNuWDIyLWJzVEJNN3A3N2d2M0Z2TVVLUlRYM3A0NTAyRE5Zck9PYVpDVlZiNGpaTE8zSjlmOElTQTdDdEg4VVhfR2dEdXo2NXJqUEtRRTRjeHlxdw?oc=5",
+      "titre": "IDF said to warn Netanyahu an Israeli attack on Iran could spark multifront war"
+     },
+     {
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/11/us-eyes-iran-possible-culprit-dozens-new-cyberattacks-against-ships-wsj-reports",
+      "titre": "US eyes Iran as possible culprit in dozens of new cyberattacks against ships, WSJ reports"
+     },
+     {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/24/iran-war-live-iran-says-three-ships-catch-fire-after-hitting-hormuz-mines?traffic_source=rss",
+      "titre": "Iran war live: Iran says three ships catch fire after hitting Hormuz mines"
+     }
+    ]
+   },
+   {
+    "emoji": "💻",
+    "titre": "Technological decoupling accelerates alongside military AI and hypersonic fielding",
+    "resume": "Stricter US export controls on advanced AI processors are forcing Asian technology hubs to navigate supply chain frictions while driving Chinese firms toward domestic silicon alternatives. Simultaneously, defence establishments are rapidly operationalising artificial intelligence within military C2 networks, autonomous ground sensors, and targeted strike assets. The full fielding of hypersonic batteries and military AI integration contracts underscores a transition toward algorithmically supported high-speed warfare.",
+    "liens": [
+     {
+      "source": "Straits Times Asie",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinas-spies-set-sights-on-ai-chips-years-before-nvidia-scandal",
+      "titre": "China’s spies set sights on AI chips years before Nvidia scandal"
+     },
+     {
+      "source": "CNA Asie",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-data-centres-cut-links-us-blacklisted-firms-megaspeed-6577321",
+      "titre": "Malaysia advises data centres to cut links with US blacklisted firms"
+     },
+     {
+      "source": "The War Zone",
+      "url": "https://www.twz.com/land/fireant-mini-uncrewed-ground-vehicles-deploy-drone-detection-sensors-in-u-s-army-test",
+      "titre": "FireAnt Mini Uncrewed Ground Vehicles Deploy Drone Detection Sensors In U.S. Army Test"
+     },
+     {
+      "source": "BBC Asia",
+      "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+      "titre": "US announces new tariffs on host of countries including China"
+     }
+    ]
+   },
+   {
+    "emoji": "🗳️",
+    "titre": "Electoral shifts and domestic political realignments reshape national leaderships",
+    "resume": "Major electoral contests across several continents yielded notable political shifts, including a decisive conservative victory in Victoria, Australia, and a hung parliament in New Zealand. Taiwan's local elections altered municipal dynamics amidst ongoing cross-strait military pressure from Beijing. Meanwhile, high-profile political investigations in China and coalition negotiations in Israel continue to influence executive leadership trajectories.",
+    "liens": [
+     {
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdHJEVkpMY1lCY0t4amFNXzZkM2VlbzA2YU05NjlNdFBILVdFSUJESmhKcnRlUFdXMUxLLWxGMFJJQ1RGamhzNjBkOFd4cTNuamQxLW5ZZ2JWb2hnS2Q2VmVEMWVoTUw0SEtxUG1GRGV5TUlWaXVOM01OenVtNVF3dFJiT2s4UWZlTHkzZlJzYjBPTXota1FZakkzQWxwNXFUNS13UXBBNmtUSHRidTdwbHJKbllRZUdiMXpSa0VscE95Q2k4VTNj?oc=5",
+      "titre": "Democrat Chuck Hubbard defeats GOP incumbent in North Carolina House race"
+     },
+     {
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/23/world/politics/netanyahu-eisenkot-talks-israel-government/",
+      "titre": "Netanyahu, Eisenkot parties end talks without deal on forming Israel government"
+     },
+     {
+      "source": "CNA Asie",
+      "url": "https://www.channelnewsasia.com/east-asia/china-shanghai-loyalty-chen-jining-investigation-6579886",
+      "titre": "Shanghai party pledges loyalty to Beijing as top official faces investigation"
+     },
+     {
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5",
+      "titre": "2026 New York Midterm Election Results"
+     }
+    ]
+   }
+  ],
+  "a_suivre": [
+   {
+    "quand": "1 December 2026",
+    "quoi": "Estonia closes all road border crossings with Russia for six months citing hybrid security threats."
+   },
+   {
+    "quand": "6 December 2026",
+    "quoi": "Deadline for Gadi Eisenkot's faction to form a viable governing majority coalition in Israel."
+   },
+   {
+    "quand": "27 December 2026",
+    "quoi": "Early presidential elections scheduled in Serbia amid mounting Western Balkans diplomatic tensions."
+   }
+  ],
+  "fr": {
+   "accroche": "Cette semaine a été marquée par des avancées majeures dans la défense antiaérienne et l'intégration de la lutte anti-drone, sur fond d'exacerbation des tensions géopolitiques dans l'Indo-Pacifique et en Europe de l'Est. Les pactes de sécurité régionaux et les contrôles continus sur les exportations technologiques ont en outre souligné la recomposition des alliances stratégiques, de l'Asie au Moyen-Orient.",
+   "tendances": [
+    {
+     "titre": "Déploiement opérationnel rapide et intégration C2 des capacités de lutte anti-drone",
+     "resume": "Dans le monde entier, les forces armées accélèrent l'adoption d'architectures de défense antiaérienne multicouches et de systèmes anti-drones afin de protéger les infrastructures critiques et les unités déployées à l'avant. Les nouveaux déploiements comprennent des armes d'interception laser en Ukraine, des intercepteurs C-UAS mobiles en France et des radars 3D en réseau chez les alliés de l'OTAN. De plus, les plateformes de commandement aérien intègrent de plus en plus de capteurs et de logiciels de commandement et de contrôle unifiés pour contrer les essaims de drones et les menaces de missiles à grande vitesse."
+    },
+    {
+     "titre": "Réalignement des cadres de sécurité maritime et des pactes de défense dans l'Indo-Pacifique",
+     "resume": "La compétition stratégique dans l'Indo-Pacifique pousse les pays à refondre leurs cadres de sécurité bilatéraux et à moderniser leurs infrastructures de défense côtière. L'Australie a conclu un traité de sécurité majeur avec les îles Salomon, évinçant de fait l'influence chinoise à Honiara. Dans le même temps, Singapour et les Philippines poursuivent l'extension de la surveillance maritime, de l'intégration radar et de la coopération navale conjointe avec des partenaires comme le Japon afin de sécuriser les voies de communication maritimes régionales."
+    },
+    {
+     "titre": "L'élargissement géographique des frappes ukrainiennes s'accompagne d'incursions dans l'espace aérien en Europe de l'Est",
+     "resume": "Kiev a élargi la portée de ses opérations maritimes et de drones à longue portée, frappant des moyens navals russes jusqu'en Libye et en mer Baltique. En parallèle, des missiles de croisière et des véhicules aériens non habités russes ont violé à plusieurs reprises l'espace aérien de l'OTAN et de pays alliés en Pologne, en Lettonie et près de la KADIZ de la Corée du Sud. Ces incidents ont suscité des appels au sein des membres de l'OTAN à renforcer la couverture de défense antiaérienne avancée et le partage de renseignements."
+    },
+    {
+     "titre": "Risques accrus pour le transport maritime et les infrastructures énergétiques au Moyen-Orient",
+     "resume": "Les attaques répétées contre des pétroliers commerciaux dans le détroit d'Ormuz et les frappes de drones visant des installations de traitement d'énergie saoudiennes soulignent la persistance des menaces sur les infrastructures régionales vitales. Des systèmes sans pilote et des mines navales continuent d'être employés contre des nœuds énergétiques critiques et des moyens militaires étrangers, notamment lors d'une frappe mortelle contre un site radar au Koweït. En réaction, les défenses antiaériennes de la coalition régionale maintiennent un niveau élevé de préparation opérationnelle pour contrer les salves de missiles balistiques et de croisière."
+    },
+    {
+     "titre": "Le découplage technologique s'accélère parallèlement au déploiement de l'IA militaire et du hypersonique",
+     "resume": "Le durcissement des contrôles américains à l'exportation sur les processeurs d'IA avancés contraint les hubs technologiques asiatiques à composer avec des frictions sur la chaîne d'approvisionnement, tout en incitant les entreprises chinoises à se tourner vers des puces nationales. Dans le même temps, les institutions de défense opérationnalisent rapidement l'intelligence artificielle au sein des réseaux C2 militaires, des capteurs terrestres autonomes et des moyens de frappe ciblée. Le déploiement complet de batteries hypersoniques et les contrats d'intégration d'IA militaire soulignent la transition vers une guerre à grande vitesse assistée par algorithmes."
+    },
+    {
+     "titre": "Évolutions électorales et recompositions politiques internes redéfinissent les gouvernements nationaux",
+     "resume": "D'importantes échéances électorales sur plusieurs continents ont entraîné des changements politiques notables, notamment une victoire décisive des conservateurs dans l'État de Victoria, en Australie, et un Parlement sans majorité en Nouvelle-Zélande. Les élections locales à Taïwan ont modifié les dynamiques municipales sur fond de pression militaire continue de Pékin dans le détroit. Dans le même temps, des enquêtes politiques retentissantes en Chine et des négociations de coalition en Israël continuent d'influer sur la trajectoire des dirigeants exécutifs."
+    }
+   ],
+   "a_suivre": [
+    {
+     "quand": "1er décembre 2026",
+     "quoi": "L'Estonie ferme tous les points de passage routiers à la frontière russe pendant six mois, invoquant des menaces hybrides pour la sécurité."
+    },
+    {
+     "quand": "6 décembre 2026",
+     "quoi": "Date-butoir pour la faction de Gadi Eisenkot pour former une coalition de majorité gouvernementale viable en Israël."
+    },
+    {
+     "quand": "27 décembre 2026",
+     "quoi": "Élections présidentielles anticipées prévues en Serbie sur fond de tensions diplomatiques croissantes dans les Balkans occidentaux."
+    }
+   ]
+  }
+ },
  "stats": {
-  "articles": 238,
+  "articles": 298,
   "sources": 53
  },
  "fr": {
   "accroche": [
-   "Élections à Taïwan : le KMT conserve Taipei, le DPP bascule des villes clés",
-   "Saab décroche un contrat de 450 millions d'euros pour des radars de défense antiaérienne Giraffe 1X destinés à l'Ukraine",
-   "Raz-de-marée électoral dans l'État de Victoria : les conservateurs évincent les travaillistes"
+   "Kim Jong Un doit se rendre en Chine pour un sommet avec Xi Jinping",
+   "La coalition de droite remporte les élections législatives espagnoles et bat Pedro Sánchez",
+   "Le Pakistan déploie des troupes en Arabie saoudite après de violentes attaques houthistes"
   ],
   "a_surveiller": [
    {
-    "quand": "29 novembre",
-    "quoi": "Benyamin Netanyahu et Gadi Eisenkot ouvrent des négociations formelles de coalition à Jérusalem"
+    "quand": "6 décembre",
+    "quoi": "Date-butoir pour le premier ministre désigné israélien Gadi Eisenkot pour dégager une majorité gouvernementale"
    },
    {
-    "quand": "30 novembre",
-    "quoi": "Entrée en vigueur de l'interdiction thaïlandaise d'exporter des produits chimiques destinés aux mines de terres rares en Birmanie"
+    "quand": "Fin décembre",
+    "quoi": "Session parlementaire en Corée du Nord consacrée au budget et à la législation"
    },
    {
-    "quand": "Début décembre 2026",
-    "quoi": "Possible sommet bilatéral de haut niveau entre la Corée du Nord et la Chine"
-   },
-   {
-    "quand": "31 décembre",
-    "quoi": "Expiration du mandat de la Force intérimaire des Nations unies au Liban (FINUL)"
+    "quand": "Décembre 2026",
+    "quoi": "Retour escompté de l'ancienne première ministre du Bangladesh Sheikh Hasina"
    }
   ]
  }
