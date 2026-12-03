@@ -1,0 +1,1016 @@
+{
+ "date": "2026-12-04",
+ "date_label": "Friday, December 4, 2026",
+ "genere_le": "2026-12-04T05:51:50+08:00",
+ "mode": "ia",
+ "modele": "gemini-3.6-flash",
+ "accroche": [
+  "Russian strikes hit Kyiv as Berlin rushes additional air defence missiles",
+  "Houthi missile strike on Riyadh kills Syrian naval commander in Saudi Arabia",
+  "Singapore and Malaysia to sign maritime boundary agreements in Ipoh"
+ ],
+ "essentiel": [
+  {
+   "suite": true,
+   "remplace": "2026-12-03|Russian air barrage damages German and British embassies in Kyiv",
+   "emoji": "🚀",
+   "titre": "Russia Batters Kyiv while Berlin Rushes Air Defence Missiles",
+   "resume": "Heavy Russian drone and missile strikes hit Kyiv, damaging the German Embassy and civilian infrastructure. In response, Germany announced an expedited shipment of air defence missiles to reinforce Ukrainian interceptors.",
+   "pourquoi": "",
+   "pays": [
+    "Russia",
+    "Ukraine",
+    "Germany"
+   ],
+   "region": "Russia-Ukraine",
+   "rubrique": "ukraine",
+   "liens": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+     "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
+    },
+    {
+     "source": "DW.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTGhtY0ZOZEpPV0pMeFg4NGk5MDJMcjVNTHZodmc1NUtzUzFNbmxsUnBEQVdoOXo3UVN2czA0enZGQmNnNldLS1NRbmJrM3VrSEdrWldFekZNaG9SdVFTWGhybWkwY3ZxeUVIS19CUGFLTV9nTWNIclppbkNLSzc2ZDhCdXpJTjdqY1E3QkU5X2I0OXNQenJyUUhzQk5CcGxfczZ0OQ?oc=5",
+     "titre": "Ukraine: Germany's Pistorius warns Russia against 'escalation' after strike damages embassy"
+    },
+    {
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkJ2RXF5TTZHX2Q4UVRBSnZHT2l0OFVfTTVzRGh4bHhDbkttZ21ia09sdmZ3alRsbzkyWUY1YVR5a29DUzFjSlhBVU1YWVR2bS1KdkFValRzMXZnaGtsX1NHOFZ6Q0R5WHg3cjc3dUVyM0xPTGF5eVNhSlZzZWt5M3dlU3MwSzI3c21qMEV4eGJGT0NlZFlmNkVGXzZhRkUtM3JUcGFETktyMUkyUUtEZg?oc=5",
+     "titre": "Germany Rushes Missiles to Ukraine After Strike Near Embassy"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/germany-russia-strike-ukraine-embassy-6603146",
+     "titre": "Germany protests to Russian envoy over 'dangerous, provocative' attack near Kyiv embassy"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-04|Russia Batters Kyiv while Berlin Rushes Air Defence Missiles",
+   "fr": {
+    "titre": "La Russie pilonne Kiev tandis que Berlin accélère les livraisons de missiles de défense antiaérienne",
+    "resume": "De massives frappes de drones et de missiles russes ont touché Kiev, endommageant l'ambassade d'Allemagne et des infrastructures civiles. En réponse, l'Allemagne a annoncé l'envoi en urgence de missiles de défense antiaérienne pour renforcer les intercepteurs ukrainiens.",
+    "pays": [
+     "Russie",
+     "Ukraine",
+     "Allemagne"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-01|Houthi missile and drone strikes target Saudi border and Riyadh",
+   "emoji": "⚠️",
+   "titre": "Syrian Naval Chief Killed in Houthi Missile Attack on Riyadh",
+   "resume": "A Houthi missile strike targeting Riyadh resulted in falling debris that hit a central office building. Syrian officials confirmed four officers, including Syria's navy commander, were killed during a joint exercise in Saudi Arabia.",
+   "pourquoi": "",
+   "pays": [
+    "Saudi Arabia",
+    "Yemen",
+    "Syrian Arab Republic"
+   ],
+   "region": "Middle East",
+   "rubrique": "moyen_orient",
+   "liens": [
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/saudi-arabia-yemen-houthis-strike-navy-commander-6603426",
+     "titre": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+     "titre": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower"
+    },
+    {
+     "source": "The National",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
+     "titre": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+     "titre": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-04|Syrian Naval Chief Killed in Houthi Missile Attack on Riyadh",
+   "fr": {
+    "titre": "Le chef de la marine syrienne tué dans une attaque de missile houthie à Riyad",
+    "resume": "Une frappe de missile houthie visant Riyad a provoqué des chutes de débris qui ont touché un immeuble de bureaux du centre-ville. Des responsables syriens ont confirmé que quatre officiers, dont le commandant de la marine syrienne, ont été tués lors d'un exercice conjoint en Arabie saoudite.",
+    "pays": [
+     "Arabie saoudite",
+     "Yémen",
+     "République arabe syrienne"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "🛡️",
+   "titre": "US Reallocates Funds to Deploy VAMPIRE Counter-Drone Systems to Middle East",
+   "resume": "The US Department of Defense is sending dozens of VAMPIRE counter-drone laser rocket systems to the Middle East. Funding was redirected from cost savings in Ukraine weapons replenishment programmes to counter regional uncrewed threats.",
+   "pourquoi": "",
+   "pays": [
+    "United States"
+   ],
+   "region": "Middle East",
+   "rubrique": "defense_aerienne",
+   "liens": [
+    {
+     "source": "The War Zone",
+     "url": "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
+     "titre": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast"
+    },
+    {
+     "source": "Aviation Week",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRm8yVHllYkxLWVdNV29qRUVOZ1pjS3RPNWhSbVdJUGFyaXZ3cGoxMVVheDIzbi1mUDBRTDJ5cWxoclk2WWVFSEctZnRVWGZYZkFKdUgtT01DZ3VlcGxoSzhUUlo4Qy0yYzlZY25jenM4d01hUlhSUGJCVDJjNlFOXzhXam5mNjAzYnNKUEd2aGRPMEg4YTVhUFZjTnlJcXpmeUZEWXROY3doZw?oc=5",
+     "titre": "Pentagon Shifts Ukraine Funds To Counter-UAS Rockets"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-04|US Reallocates Funds to Deploy VAMPIRE Counter-Drone Systems to Middle East",
+   "fr": {
+    "titre": "Les États-Unis réaffectent des fonds pour déployer des systèmes anti-drones VAMPIRE au Moyen-Orient",
+    "resume": "Le département de la Défense américain envoie des dizaines de systèmes de roquettes laser anti-drones VAMPIRE au Moyen-Orient. Le financement a été redirigé à partir d'économies réalisées sur les programmes de réapprovisionnement en armes pour l'Ukraine afin de contrer les menaces de drones régionales.",
+    "pays": [
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "🇸🇬",
+   "titre": "Singapore and Malaysia to Sign Maritime Boundary and Technology Accords",
+   "resume": "Singapore Prime Minister Lawrence Wong is visiting Ipoh for the annual Leaders' Retreat with Malaysian counterpart Anwar Ibrahim. Both nations will formally exchange agreements on maritime boundary coordinates and bilateral technology cooperation.",
+   "pourquoi": "",
+   "pays": [
+    "Singapore",
+    "Malaysia"
+   ],
+   "region": "South-East Asia",
+   "rubrique": "asie",
+   "liens": [
+    {
+     "source": "CNA Asie",
+     "url": "https://www.channelnewsasia.com/singapore/malaysia-leaders-retreat-lawrence-wong-anwar-ibrahim-ipoh-6595446",
+     "titre": "PM Wong to visit Ipoh for Malaysia-Singapore Leaders' Retreat"
+    },
+    {
+     "source": "Straits Times Singapour",
+     "url": "https://www.straitstimes.com/singapore/politics/pm-wong-malaysian-pm-anwar-to-meet-in-ipoh-on-dec-4-and-5",
+     "titre": "PM Wong to meet Malaysian counterpart Anwar in Ipoh on Dec 4 and 5"
+    }
+   ],
+   "visuel": {
+    "nom": "Lawrence Wong",
+    "description": "Prime Minister of Singapore since 2024",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_%282025%29.jpg/960px-Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_%282025%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Lawrence_Wong",
+    "type": "person"
+   },
+   "id": "2026-12-04|Singapore and Malaysia to Sign Maritime Boundary and Technology Accords",
+   "fr": {
+    "titre": "Singapour et la Malaisie s'apprêtent à signer des accords sur les frontières maritimes et la technologie",
+    "resume": "Le Premier ministre de Singapour, Lawrence Wong, se rend à Ipoh pour la retraite annuelle des dirigeants avec son homologue malaisien Anwar Ibrahim. Les deux nations vont procéder à l'échange formel d'accords sur les coordonnées des frontières maritimes et la coopération technologique bilatérale.",
+    "pays": [
+     "Singapour",
+     "Malaisie"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-03|US Congress interrogates Nvidia chief over chip export controls",
+   "emoji": "💰",
+   "titre": "Nvidia Chief Admits AI Chip Smuggling to China During Senate Hearing",
+   "resume": "Nvidia Chief Executive Jensen Huang acknowledged before a US Senate committee that company AI processors have been smuggled into China. Lawmakers pressed the executive on export compliance failures and suspected espionage links.",
+   "pourquoi": "",
+   "pays": [
+    "United States",
+    "China"
+   ],
+   "region": "Americas",
+   "rubrique": "economie",
+   "liens": [
+    {
+     "source": "BBC Asia",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/video/2026/12/03/en-image-jensen-huang-entendu-au-congres-americain-sur-l-affaire-nvidia_6817949_3210.html",
+     "titre": "En image, Jensen Huang entendu au Congrès américain sur l’affaire Nvidia"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+     "titre": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways"
+    },
+    {
+     "source": "France 24 Asie",
+     "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux",
+     "titre": "Puces Nvidia : Jensen Huang aux aveux"
+    }
+   ],
+   "visuel": {
+    "nom": "Jensen Huang",
+    "description": "Taiwanese-American business executive (born 1963)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Jensen_Huang",
+    "type": "person"
+   },
+   "id": "2026-12-04|Nvidia Chief Admits AI Chip Smuggling to China During Senate Hearing",
+   "fr": {
+    "titre": "Le patron de Nvidia admet lors d'une audition au Sénat que des puces d'IA ont été introduites clandestinement en Chine",
+    "resume": "Le directeur général de Nvidia, Jensen Huang, a reconnu devant une commission du Sénat américain que les processeurs d'intelligence artificielle de l'entreprise avaient été exportés clandestinement vers la Chine. Les parlementaires ont interrogé le dirigeant sur les manquements au regard de la conformité des exportations et sur des liens présumés avec l'espionnage.",
+    "pays": [
+     "États-Unis",
+     "Chine"
+    ]
+   }
+  }
+ ],
+ "rubriques": [
+  {
+   "id": "airbus",
+   "titre": "Airbus News",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "Airbus Partners Paras Defence to Manufacture Drones in India",
+     "resume": "Airbus has signed an agreement with Indian firm Paras Defence to manufacture five distinct uncrewed aerial vehicle models locally. The initiative supports India's domestic defence manufacturing mandate and expands Airbus's industrial footprint in Asia.",
+     "pourquoi": "",
+     "pays": [
+      "France",
+      "India"
+     ],
+     "region": "South Asia",
+     "rubrique": "airbus",
+     "liens": [
+      {
+       "source": "AeroTime",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa2ZCN0lNaDJOQmNzWDNNOE1SaGNVRERNM2hQZHk1SU5lYm9fbHRFTnJ6Sk8zaFhfNmpjVVV5bW52V0hHeWVQWlNqa3hseHd1b1N6UGs5Wk5YTGpDRU1INEtHR1BhQVV5aExOMUJkaS1TVlI5VUZycl9yNGhkeTM0NDJVY3NLYWJ40gGOAUFVX3lxTE4wcWlSYmRwSTdZMndvUEFhU3dYM2FONXVQUUUtLTBnenBQTkVvTlFUcTZnWEtMaFcyQnFOMGw0cWNwWFFBTVVkOWREWmNDdG1TXy1qT2o0cUhIdnQ1cGFOV2VaZ0IyV2FNVEpPdmE4UzBaUVN1T3U5TDhnTmh6cEdyZEMxZDNaQTJUenZrRHc?oc=5",
+       "titre": "Airbus teams up with Paras Defence to manufacture five drone types in India"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|Airbus Partners Paras Defence to Manufacture Drones in India",
+     "fr": {
+      "titre": "Airbus s'associe à Paras Defence pour fabriquer des drones en Inde",
+      "resume": "Airbus a signé un accord avec l'entreprise indienne Paras Defence pour fabriquer localement cinq modèles distincts de véhicules aériens sans pilote. Cette initiative s'inscrit dans le cadre du mandat indien de fabrication de défense nationale et élargit l'empreinte industrielle d'Airbus en Asie.",
+      "pays": [
+       "France",
+       "Inde"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "Rolls-Royce Replaces Trent 7000 Engine Components on Airbus A330s",
+     "resume": "Rolls-Royce has initiated a replacement campaign for specific components in Trent 7000 engines powering Airbus A330 aircraft. The maintenance action follows routine technical evaluations to preserve fleet reliability.",
+     "pourquoi": "",
+     "pays": [
+      "United Kingdom",
+      "France"
+     ],
+     "region": "Europe",
+     "rubrique": "airbus",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUHJwRG93WXVXak5SZ05pMS1HN0owbDNsYmdmclQySGlDUEhldHpOSXRaVUQtNEotZVVVaWhJbUNaV09zb0tfd1p5VnJTTEdEVjYxRnlpWlMyd1pMRzNISDkxODVZbURuTVZfZDBQVUVSRmZpYzVlYU9ORnBYc0tMWGt3S0xzSGlkQ3EtaVFsSzJvU3I2ZExxbzRmTnJCanhfSHBvelgtMkI5V2ZiVGlBREhxR2dnRjY4T1lBOFV2dlVqVmJQVlF1THYtdGRUNU9NTVUzUUctZTA?oc=5",
+       "titre": "Rolls-Royce replaces faulty part on some Trent 7000 engines powering Airbus A330s"
+      },
+      {
+       "source": "Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmRmbzVNVkh5RDlHUlpBa1lycUpHNWNBZWp5REs5N0xTeFlSYUd5S2YzdUR2Z0pNSDBDTHRZS0tFNmJ5QWRkT2kzSURQR28tc1ZZVi1FejYzaE81VzFqZWtRWkV5ZllqZnpWaklrMERodTd1T25aYVpob2hheDNOZFlHdDRBSVlQZEg1STlpX3RPOHdXUS1qRjRPRGh5dDg5amRQbVdvSkFyU3QyajJCRHNzREVHZw?oc=5",
+       "titre": "Rolls-Royce Finds Faulty Part on Some A330s That Needs Replacing"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|Rolls-Royce Replaces Trent 7000 Engine Components on Airbus A330s",
+     "fr": {
+      "titre": "Rolls-Royce remplace des composants de moteurs Trent 7000 sur des Airbus A330",
+      "resume": "Rolls-Royce a lancé une campagne de remplacement de composants spécifiques dans les moteurs Trent 7000 équipant les Airbus A330. Cette opération de maintenance fait suite à des évaluations techniques de routine visant à préserver la fiabilité de la flotte.",
+      "pays": [
+       "Royaume-Uni",
+       "France"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "titre": "World",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-01|Anthropic reveals theoretical flaws in encryption technology",
+     "emoji": "🛰️",
+     "titre": "NSA and Tech Industry Urge Rapid Shift to Post-Quantum Encryption",
+     "resume": "The US National Security Agency and major technology companies issued urgent guidance calling for accelerated adoption of post-quantum cryptography. The warning highlights emerging artificial intelligence capabilities that threaten current encryption standards.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Global",
+     "rubrique": "monde",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+       "titre": "NSA and Big Tech sound alarm over AI threat to encryption"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/big-techs-ai-encryption-warning-puts-middle-easts-digital-ambitions-alert",
+       "titre": "Big Tech’s AI encryption warning puts Middle East's digital ambitions on alert"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+       "titre": "Tech companies issue urgent call for advanced security over AI threat"
+      },
+      {
+       "source": "Breaking Defense",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUzUyVmFVbmNLVHF5VHBYQWpkdXEzT3RSbUdxa0QxbDdHUE16NkFiUXp2MDlURE9Ub05nR08wc1ZUWUc0dUd2MVNRNnE4eXEySXNxd0pHVzZ5RERKY0JJaU4zOGVEWEIwYnRTTC13YUU3TTFWd3VPQ0lzUW95cTgwYklTUkkySTRRQmNlb09BQnMzdFB3WmpoUW5MTndiVjd6REhTa0ExUTR0VFJfb09fd3BtdTd0NmN3LUNn?oc=5",
+       "titre": "NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|NSA and Tech Industry Urge Rapid Shift to Post-Quantum Encryption",
+     "fr": {
+      "titre": "La NSA et l'industrie technologique exhortent à une transition rapide vers le chiffrement post-quantique",
+      "resume": "L'Agence de sécurité nationale américaine et les grandes entreprises technologiques ont publié des directives urgentes appelant à une adoption accélérée de la cryptographie post-quantique. Cet avertissement met en lumière l'émergence de capacités en intelligence artificielle qui menacent les normes de chiffrement actuelles.",
+      "pays": [
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "asie",
+   "titre": "APAC",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚠️",
+     "titre": "Scores Killed in Widespread Rioting Across Indonesia's Papua Region",
+     "resume": "Violent unrest in Indonesia's Papua region has left at least 38 people dead following rallies marking Papua's independence declaration anniversary. Authorities evacuated hundreds of non-native residents to military and police installations.",
+     "pourquoi": "",
+     "pays": [
+      "Indonesia"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261203-indon%C3%A9sie-des-%C3%A9meutes-li%C3%A9es-aux-revendications-ind%C3%A9pendantistes-en-papouasie-font-des-dizaines-de-morts",
+       "titre": "Indonésie: des émeutes liées aux revendications indépendantistes en Papouasie font des dizaines de morts"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/se-asia/around-40-likely-killed-in-indonesias-papua-riots-official-says",
+       "titre": "Around 40 likely killed in Indonesia’s Papua riots, official says"
+      },
+      {
+       "source": "The Diplomat",
+       "url": "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/",
+       "titre": "17 Killed in Clashes in Indonesia’s Papua Region Following Independence Protests"
+      },
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/prabowo-papua-unrest-violence-10-dead-6599501",
+       "titre": "Prabowo urges civilian protection after clashes in Papua region leave at least 10 dead"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|Scores Killed in Widespread Rioting Across Indonesia's Papua Region",
+     "fr": {
+      "titre": "Plusieurs dizaines de morts dans des émeutes généralisées à travers la région de la Papouasie en Indonésie",
+      "resume": "De violents troubles dans la région indonésienne de Papouasie ont fait au moins 38 morts à la suite de rassemblements marquant l'anniversaire de la déclaration d'indépendance de la Papouasie. Les autorités ont évacué des centaines de résidents non originaires de la région vers des installations militaires et policières.",
+      "pays": [
+       "Indonésie"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-03|North Korea's Kim Jong Un concludes state visit to China",
+     "emoji": "🤝",
+     "titre": "Seoul States Beijing Has Not Accepted North Korea as Nuclear Power",
+     "resume": "South Korean officials stated that China's omission of denuclearisation language in recent summit readouts does not indicate acceptance of Pyongyang's nuclear state status. Seoul maintains Beijing remains committed to regional stability.",
+     "pourquoi": "",
+     "pays": [
+      "South Korea",
+      "North Korea",
+      "China"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Yonhap (Corée du Nord)",
+       "url": "https://en.yna.co.kr/view/AEN20261203005752315",
+       "titre": "(2nd LD) Lack of public mention of nuke issues in Kim-Xi talks not a sign of China's recognition of nuke status: Seoul official"
+      },
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/east-asia/south-korea-china-pyongyang-nuclear-weapons-state-6601061",
+       "titre": "South Korea says China has not accepted North Korea as nuclear weapons state: Report"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/south-korea-says-china-has-not-accepted-north-korea-as-nuclear-weapons-state-yonhap-reports",
+       "titre": "South Korea says China has not accepted North Korea as nuclear weapons state, Yonhap reports"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|Seoul States Beijing Has Not Accepted North Korea as Nuclear Power",
+     "fr": {
+      "titre": "Séoul affirme que Pékin n'a pas accepté la Corée du Nord comme puissance nucléaire",
+      "resume": "Des responsables sud-coréens ont déclaré que l'omission par la Chine du terme de dénucléarisation dans les récents communiqués de sommets ne signifiait pas l'acceptation du statut d'État nucléaire de Pyongyang. Séoul maintient que Pékin reste attaché à la stabilité régionale.",
+      "pays": [
+       "Corée du Sud",
+       "Corée du Nord",
+       "Chine"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "US and South Korea Establish Joint Team to Deter External Intervention",
+     "resume": "US Forces Korea announced the formation of a joint planning team with South Korea to counter potential Chinese or Russian intervention during a peninsula crisis. The bilateral initiative targets emerging multi-domain threats.",
+     "pourquoi": "",
+     "pays": [
+      "South Korea",
+      "United States",
+      "China",
+      "Russia"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Yonhap News Agency",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YcHR3SlBxMjR0QnRTZXRlWE9TNm9XM2lYT0tCYl9CeW5QZVVVUUlybVhHVHFYOHpTLTVvMkk2Vnk3a0lDSTZCMnV4MEItQTQ1RzJ3OTM0WWFSdw?oc=5",
+       "titre": "S. Korea, U.S. form joint team to counter China, Russia intervention in peninsula conflict: USFK commander"
+      },
+      {
+       "source": "Korea JoongAng Daily",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHlDVWExV09PcWZjc01ZLXFhRUpyRUpidG5mYXREYVZrTTRESTVyUjJIb3d6VzZTOFUtc01zM3JZT0JUei15LUNJaGszU1c1bUZ4OHZyQll1ZDVwdk1BWUtlYnBISF9PenB2b0FaM1ZmZDNQcTZRbGFaY2lhUXpkLWc0eU5xbFc5OEctV01BbmZCLW8xc29pVEJB?oc=5",
+       "titre": "Could parallel commands weaken Korea-U.S. defense?"
+      },
+      {
+       "source": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdlBTNmt3Qndjd2luU1ItNnRYZmhVSXJRUEdVQ2RqamIzN0VkSTRiVHh1RS00YlRtbnFsY1RzSmpMZkY2bmRfV21XZTBoQ3E5eWJnb205VXFLUll4MzlrVDJqZEV1dFJBc0FNWk9QY29uV3BmMzVGLWFVdFdPTi0wclpWa0pUT21j?oc=5",
+       "titre": "Seoul, Washington Discuss Parallel Command Structure After OPCON Transfer"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|US and South Korea Establish Joint Team to Deter External Intervention",
+     "fr": {
+      "titre": "Les États-Unis et la Corée du Sud établissent une équipe conjointe pour dissuader toute intervention extérieure",
+      "resume": "Les forces américaines en Corée ont annoncé la création d'une équipe de planification conjointe avec la Corée du Sud pour parer à une éventuelle intervention chinoise ou russe en cas de crise sur la péninsule. Cette initiative bilatérale cible les menaces multidomaines émergentes.",
+      "pays": [
+       "Corée du Sud",
+       "États-Unis",
+       "Chine",
+       "Russie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "elections",
+   "titre": "Elections & Politics",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-03|Indian Parliament passes landmark electoral reform bill",
+     "emoji": "🗳️",
+     "titre": "Protests Erupt in New Delhi Over Sweeping Electoral Reform Law",
+     "resume": "Demonstrations broke out in New Delhi after India's Parliament passed legislation expanding legislative seats and redrawing constituency maps. Opposition leaders accuse Prime Minister Narendra Modi's party of gerrymandering.",
+     "pourquoi": "",
+     "pays": [
+      "India"
+     ],
+     "region": "South Asia",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "NPR",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbERxSHJHdXN1S0xuUXVWdkZ2LXFqNGxYNFVoQXoyLWNsenZVMkp1eVBJYTdWcllnLXM3eTMtVnZDVktKTmY3VHBxUmd3aDhSSW1USVB6VEZNWmFMWFI2NmlaUHk1VW9QQ285Q3hxWWZscU5oU2FqTnpwVkdodUhWdUMwem9Fc2tuMWNnVzh6YXdxcGw2b3RXdXppdFNHWURiRWdPSXdIMDVtYzV5bW90UklpSDNuYWc?oc=5",
+       "titre": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/03/l-inde-plus-grande-democratie-du-monde-n-est-plus-que-l-ombre-d-elle-meme-apres-la-derniere-reforme-electorale_6817885_3210.html",
+       "titre": "L’Inde, plus grande démocratie du monde, n’est plus que l’ombre d’elle-même après la dernière réforme électorale"
+      },
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/india-parliament-approves-bill-expand-legislatures-6602011",
+       "titre": "India's parliament approves landmark bills to expand legislatures, redraw electoral map"
+      },
+      {
+       "source": "BBC Asia",
+       "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+       "titre": "Modi's bills to dramatically expand parliament cleared by lawmakers"
+      }
+     ],
+     "visuel": {
+      "nom": "Narendra Modi",
+      "description": "Prime Minister of India since 2014",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
+      "page": "https://en.wikipedia.org/wiki/Narendra_Modi",
+      "type": "person"
+     },
+     "id": "2026-12-04|Protests Erupt in New Delhi Over Sweeping Electoral Reform Law",
+     "fr": {
+      "titre": "Des manifestations éclatent à New Delhi contre une loi de réforme électorale d'envergure",
+      "resume": "Des manifestations ont éclaté à New Delhi après l'adoption par le Parlement indien d'une législation augmentant le nombre de sièges législatifs et redessinant les cartes des circonscriptions. Les dirigeants de l'opposition accusent le parti du Premier ministre Narendra Modi de charcutage électoral.",
+      "pays": [
+       "Inde"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-01|Gadi Eisenkot speaks with Donald Trump as Israeli coalition talks intensify",
+     "emoji": "🗳️",
+     "titre": "Israeli Coalition Talks Face Friction Ahead of Dec 6 Deadline",
+     "resume": "Prime Minister-designate Gadi Eisenkot's efforts to form a governing coalition encountered renewed obstacles after potential coalition partners set strict conditions. Eisenkot faces a December 6 statutory deadline to finalize the cabinet.",
+     "pourquoi": "",
+     "pays": [
+      "Israel"
+     ],
+     "region": "Middle East",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+       "titre": "Eisenkot’s push to form Israel government leaves Bennett isolated"
+      },
+      {
+       "source": "CNA Monde",
+       "url": "https://www.channelnewsasia.com/world/israel-eisonkot-netanyahu-government-election-coalition-6603036",
+       "titre": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-races-ahead-israel-pm-bid-after-torpedo-attempt-backfires",
+       "titre": "Eisenkot races ahead in Israel PM bid after torpedo attempt backfires"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+       "titre": "Race to form new Israeli governing coalition hit by ultimatum"
+      }
+     ],
+     "visuel": {
+      "nom": "Gadi Eisenkot",
+      "description": "Israeli general and politician (born 1960)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+      "type": "person"
+     },
+     "id": "2026-12-04|Israeli Coalition Talks Face Friction Ahead of Dec 6 Deadline",
+     "fr": {
+      "titre": "Les négociations pour la coalition en Israël font face à des frictions à l'approche de la date limite du 6 décembre",
+      "resume": "Les efforts du Premier ministre désigné Gadi Eisenkot pour former une coalition gouvernementale se heurtent à de nouveaux obstacles après que de potentiels partenaires de coalition ont posé des conditions strictes. Eisenkot fait face à une date limite légale fixée au 6 décembre pour finaliser son cabinet.",
+      "pays": [
+       "Israël"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "defense_aerienne",
+   "titre": "Air & Missile Defence",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-03|NATO remains divided over intercepting Russian missiles over Ukraine",
+     "emoji": "🛡️",
+     "titre": "Polish Defence Chief Warns NATO Lacks Sufficient Air Defences",
+     "resume": "Poland's top military commander warned NATO leadership in a letter that the alliance lacks adequate integrated air defence to counter Russian missile threats. The assessment calls for urgent procurement and deployment along the eastern flank.",
+     "pourquoi": "",
+     "pays": [
+      "Poland",
+      "Russia"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5",
+       "titre": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows"
+      },
+      {
+       "source": "The Straits Times",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVVRNOW13VWZSOS1tRDdDRDFBUjQ2WmlaMWpiRDZaU2RHaVo5dWVDS1lEcGpIbDBHVEtUaGxLX05FdENaZktySm8zY2FqWV9FR0RuZXBuNllNUWh3SnMtQlFOSWk0cm52NzRVd0ZqQU56a09zZWpvZGNucGpkelJGZmRQSXI2cmQ5bVNvM1RJOFQ3cFhCRjVJbXZhckxTdXM4cWZUVjBHSWdFLVFvWDV3c2hCX0ZsR0YzLVZWRmgtLXVlY1A3czFseA?oc=5",
+       "titre": "Polish defence chief warns NATO lacks air defence to handle Russia threats, letter shows"
+      },
+      {
+       "source": "뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZ1dFRW1PcUdhNV9mY19MYzBKQUtDWkVzTjFnYXhBcXN5MHk4WE55YkkwS2xWUGhiRHUtbFM4dzNQNXFYZzl3a3pOaUVjMER4RWpqN3VRbE5IeHhQUFpWcdIBeEFVX3lxTFB4LWJXd0JPRW5Fc1VfQ0xWSkMzTkhJY0FXclRiS2x4NEtadXRJdXVSWlJCRFdUTUFuYVo5T0FjaV9QYmlPSFhLOXV0N2lxVUU4ei1ZVlRxb1dkZWtZU0lLa01zQlQxc1FvTGlETGhpT2hleE5MQ3ExVA?oc=5",
+       "titre": "러 \"폴란드, 우크라 영공서 미사일 격추 지원시 상응 대응\""
+      },
+      {
+       "source": "L'Express",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSUNrOExyc3gwOXJPRnNKYkMySWVuSTZMd3Bad2VkWkNyNzg2cmg5T3pyWjJMdXNXVF9GWi1nVWFlSkdHdjRyMnkwQm1XN1lVTWFHQTAzN0t6cXFud1NuRkpEMkdWNjFONkNKQmFyRW9jclNrRDlmR3NpRjJMd0E2bENHZVZzSld0OEE1blhWNGZmbFVBTFJmc0NBWHF3OVlzZGFJMUFmNG5UZm5hT2Jma1Z5eExmU2J1cnNqamUtNVUwSUNrX1VJdl9HdVFVRlpLWVhjaXVKYUVybUlUZFhrVGxVN3dzZ1l5TlJSLTgzTnZSLWxz?oc=5",
+       "titre": "Abattre des missiles russes au-dessus de l'Ukraine : la proposition de la Pologne divise les pays de l'Otan"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|Polish Defence Chief Warns NATO Lacks Sufficient Air Defences",
+     "fr": {
+      "titre": "Le chef de la défense polonaise prévient que l'OTAN manque de défenses antiaériennes suffisantes",
+      "resume": "Le principal commandant militaire polonais a averti les dirigeants de l'OTAN dans une lettre que l'Alliance ne disposait pas d'une défense antiaérienne intégrée adéquate pour contrer les menaces de missiles russes. Son évaluation appelle à des acquisitions et à un déploiement urgents le long du flanc oriental.",
+      "pays": [
+       "Pologne",
+       "Russie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Italian Navy Selects ADRIAN Counter-Drone Suite for FREMM EVO Frigates",
+     "resume": "ELT Group's ADRIAN counter-UAS technology has been selected for installation on Italian Navy FREMM EVO frigates. The system represents Europe's first fully integrated shipboard anti-drone defensive suite.",
+     "pourquoi": "",
+     "pays": [
+      "Italy"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Naval News",
+       "url": "https://www.navalnews.com/naval-news/2026/12/elt-group-adrian-c-uas-italian-navy-fremm-evo/",
+       "titre": "ELT Group’s ADRIAN C-UAS Selected for Italian Navy FREMM EVO"
+      }
+     ],
+     "visuel": {
+      "nom": "FREMM multipurpose frigate",
+      "description": "Class of multi-purpose frigates",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Nave_Bergamini_3.JPG/960px-Nave_Bergamini_3.JPG",
+      "page": "https://en.wikipedia.org/wiki/FREMM_multipurpose_frigate",
+      "type": "platform"
+     },
+     "id": "2026-12-04|Italian Navy Selects ADRIAN Counter-Drone Suite for FREMM EVO Frigates",
+     "fr": {
+      "titre": "La marine italienne choisit la suite anti-drones ADRIAN pour ses frégates FREMM EVO",
+      "resume": "La technologie anti-drones ADRIAN d'ELT Group a été sélectionnée pour être installée sur les frégates FREMM EVO de la marine italienne. Ce système constitue la première suite défensive anti-drones navale entièrement intégrée en Europe.",
+      "pays": [
+       "Italie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "South Korea's SEC Unveils High-Power Microwave C-UAS System",
+     "resume": "South Korean defence company SEC introduced its MDC high-power microwave counter-drone system. The platform is engineered to disable incoming uncrewed aerial vehicle swarms via targeted electromagnetic pulses.",
+     "pourquoi": "",
+     "pays": [
+      "South Korea"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Unmanned airspace",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSG9vcVhxbF9VRFVSNHo3QXhaeTlrTU53aFZpV3J3QU5NVEQ1d3F1eTFZSjlYUWFyTTRwNEIyeDZrQ3Y4cW1US0ppUENWZkpUM0ZibGsySDNTMmZSQlMwMlRRMFBidzYyWjdPRjRZaUlLbHlWN3VKdVFTbmpUWXBpWWxyUlpHdkRjVzRyU21FUDI0UW1LSUJIMXlhQmtubGI0aFg3SlhYNlF5SU9fRlZLYXpLbVNmLW9kV2J5YnVhbFFGZGVKR2xkcHVn?oc=5",
+       "titre": "“South Korea’s SEC unveils MDC high-power microwave C-UAS system”"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|South Korea's SEC Unveils High-Power Microwave C-UAS System",
+     "fr": {
+      "titre": "La société sud-coréenne SEC dévoile un système anti-drones à micro-ondes de haute puissance",
+      "resume": "L'entreprise de défense sud-coréenne SEC a présenté son système anti-drones à micro-ondes de haute puissance MDC. La plateforme est conçue pour neutraliser les essaims de véhicules aériens sans pilote à l'aide d'impulsions électromagnétiques ciblées.",
+      "pays": [
+       "Corée du Sud"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "industrie",
+   "titre": "Defence Industry & Contracts",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚢",
+     "titre": "Indian Navy to Purchase Eight Japanese UNICORN Integrated Masts",
+     "resume": "The Indian Navy has agreed to procure eight UNICORN integrated masts from Japan for installation on future surface warships. While declining Mogami-class frigate acquisitions, both nations are exploring joint naval design ventures.",
+     "pourquoi": "",
+     "pays": [
+      "India",
+      "Japan"
+     ],
+     "region": "South Asia",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Naval News",
+       "url": "https://www.navalnews.com/news-naval/2026/12/indian-navy-unicorn-masts-rules-out-mogami-frigates/",
+       "titre": "Indian Navy to Buy Eight Japanese UNICORN Masts, Rules Out Mogami-Class Frigates"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|Indian Navy to Purchase Eight Japanese UNICORN Integrated Masts",
+     "fr": {
+      "titre": "La marine indienne va acquérir huit mâts intégrés japonais UNICORN",
+      "resume": "La marine indienne a accepté de se procurer huit mâts intégrés UNICORN auprès du Japon pour les installer sur ses futurs navires de combat de surface. Tout en écartant l'acquisition de frégates de classe Mogami, les deux pays explorent des projets conjoints de conception navale.",
+      "pays": [
+       "Inde",
+       "Japon"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "titre": "Ukraine / Russia",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-03|NATO remains divided over intercepting Russian missiles over Ukraine",
+     "emoji": "⚠️",
+     "titre": "Rubio Warns NATO Allies of Risk of Ukraine War Spillover",
+     "resume": "US Secretary of State Marco Rubio warned NATO counterparts in Brussels that escalation in Ukraine risks spreading beyond Ukrainian borders. The statement coincides with heightened allied debate over air defence intercepts near NATO territory.",
+     "pourquoi": "",
+     "pays": [
+      "United States",
+      "Ukraine",
+      "Russia"
+     ],
+     "region": "Russia-Ukraine",
+     "rubrique": "ukraine",
+     "liens": [
+      {
+       "source": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUHFidlJ6OGZDMGpscW9tWnhMYmRtRnVpTU9OUjBYVHlRZFk2QnR6RGFfMDlxOXVlMHJtQVlNZHl6eXdqZDNKQVpmWUs0WnlkZHJQOWhFbzl6b0ZjS2NtT1hycDQwVHRvVXpEbk1EaEdzSUpxcl9RdEZ6eVF0TW5EeTJESlV0N2tETGNRbjJxM2wzSGc4d2txTnVJNU5QeWFGNm9WUjd2MTZGamhpLTg5SVlfek8?oc=5",
+       "titre": "Rubio Told NATO Allies Russia Isn’t Serious About Ukraine Peace"
+      },
+      {
+       "source": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
+       "titre": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdnRSS1pfSlhvNjlncHh1MWpoZFByaDFTaE9icmtKOWI4S2t2QU9kc09jLWhXd3VYZ25lN3VHbUJ3c3dwcFlrOER4MEJSVWlDb2I4OFlFVG5tMjNBYm5YQkp1M0ZmWnRmQ0dEQ2o5UGIxZlMtQUNXM0lSX3c2M01feHlHRXp0Y0VhUWFwV0NlNDRHNm5WX2lHMGpjNDBjY0JTREVUUUUzU0JhTFnSAbABQVVfeXFMTUVHZW56ZC1jQ0p5YzQzaTcyTXI0cEtvU1k2aTZLYkh3ekZxbzBxQjdnaWYtbC1scFp2YnMzOW9EYUZveTAzQkljVG1pREJ1ZnNZNG9ZWVExaWprdmNrdDJtSlBWVUhteklzMnh6YnZVazdFdE92RTA1cmFMcGdWSk5pc2VmOFQ4RDdpejA2S2NKdmNoMkdKdlhFZ2hLLW13SW5iNHpmbXRLaHdsVjFlUk8?oc=5",
+       "titre": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
+       "titre": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers"
+      }
+     ],
+     "visuel": {
+      "nom": "Marco Rubio",
+      "description": "American politician and diplomat (born 1971)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/960px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Marco_Rubio",
+      "type": "person"
+     },
+     "id": "2026-12-04|Rubio Warns NATO Allies of Risk of Ukraine War Spillover",
+     "fr": {
+      "titre": "Rubio met en garde les alliés de l'OTAN contre le risque d'un débordement de la guerre en Ukraine",
+      "resume": "Le secrétaire d'État américain Marco Rubio a prévenu ses homologues de l'OTAN à Bruxelles qu'une escalade en Ukraine risquait de s'étendre au-delà des frontières ukrainiennes. Cette déclaration coïncide avec un débat nourri parmi les alliés concernant l'interception de missiles à proximité du territoire de l'OTAN.",
+      "pays": [
+       "États-Unis",
+       "Ukraine",
+       "Russie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "moyen_orient",
+   "titre": "Middle East",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-11-30|Israel approves pilot deployment of international force in Gaza",
+     "emoji": "🤝",
+     "titre": "US General Details 500-Troop Gaza Peacekeeping Deployment Plan",
+     "resume": "The US commander of the multinational International Stabilization Force stated up to 500 personnel will deploy to Israeli-controlled areas in Gaza within 60 days. Washington reaffirmed no US troops will be stationed on the ground in Gaza.",
+     "pourquoi": "",
+     "pays": [
+      "United States",
+      "Israel",
+      "Palestine"
+     ],
+     "region": "Middle East",
+     "rubrique": "moyen_orient",
+     "liens": [
+      {
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
+       "titre": "US general discusses peacekeeping force in southern Gaza"
+      },
+      {
+       "source": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVhOYVFNd3lzZC0wel9BT2wzQUt3b0tlUC1lTkI2ejFYVHRNc1pXYk9DMHp2ZWltaWE2TV9sb3dkX3dkcG5VY1VlbWh6UWROT0lEVFVfQUZzakNTMUN6M09qWkhVcUFhMW1YekVaUVI1LUh6c1Q0b08yTEpraHV4dV9jbjJIQnliZFNQNVNia3R0MkQxSndKSzJNNXZBci01VV9mc3lfR0RFMGM3dnJSSk5mdm5rcDBfYXAxZ2dKUjdQaGpvWTI1LQ?oc=5",
+       "titre": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
+       "titre": "Five hundred international troops to deploy to Gaza ‘within two months’"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says",
+       "titre": "US-backed peacekeeping force to enter Gaza within 60 days, commander says"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|US General Details 500-Troop Gaza Peacekeeping Deployment Plan",
+     "fr": {
+      "titre": "Un général américain détaille un plan de déploiement de 500 soldats pour le maintien de la paix à Gaza",
+      "resume": "Le commandant américain de la Force de stabilisation internationale multinationale a déclaré que jusqu'à 500 personnels seraient déployés dans les zones de Gaza contrôlées par Israël d'ici 60 jours. Washington a réaffirmé qu'aucune troupe américaine ne serait stationnée au sol à Gaza.",
+      "pays": [
+       "États-Unis",
+       "Israël",
+       "Palestine"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "titre": "Europe",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Thales Advances Phase Two of European LATACC Collaborative Combat Project",
+     "resume": "Thales has launched the second phase of the EU-funded LATACC project aimed at enhancing collaborative land combat capabilities. The programme coordinates sensor-to-shooter data sharing among military forces across member states.",
+     "pourquoi": "",
+     "pays": [
+      "France"
+     ],
+     "region": "Europe",
+     "rubrique": "europe",
+     "liens": [
+      {
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/03/thales-a-lance-la-second-phase-du-projet-europeen-de-combat-collaboratif-terrestre-latacc/",
+       "titre": "Thales a lancé la second phase du projet européen de combat collaboratif terrestre LATACC"
+      },
+      {
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test/",
+       "titre": "EU project to link battlefield sensors advances after 8-nation live test"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-04|Thales Advances Phase Two of European LATACC Collaborative Combat Project",
+     "fr": {
+      "titre": "Thales fait progresser la phase deux du projet de combat collaboratif européen LATACC",
+      "resume": "Thales a lancé la deuxième phase du projet LATACC, financé par l'UE et visant à renforcer les capacités de combat terrestre collaboratif. Le programme coordonne le partage de données des capteurs vers les effecteurs entre les forces armées des États membres.",
+      "pays": [
+       "France"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "titre": "Emerging Tech",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "USAF Collaborative Combat Aircraft Deploy for Exercise Emerald Flag",
+     "resume": "US Air Force uncrewed Collaborative Combat Aircraft completed cross-country flights to participate in Exercise Emerald Flag. The exercise marks the first operational pairing of fighter drones with crewed combat aircraft in large-scale scenarios.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "tech",
+     "liens": [
+      {
+       "source": "The War Zone",
+       "url": "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise",
+       "titre": "USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise"
+      }
+     ],
+     "visuel": {
+      "nom": "Aerial manned-unmanned teaming",
+      "description": "Collaboration of autonomous and human systems",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/H%C3%BCrjet%2C_Anka-3_ve_H%C3%BCrku%C5%9F.jpg",
+      "page": "https://en.wikipedia.org/wiki/Aerial_manned-unmanned_teaming",
+      "type": "platform"
+     },
+     "id": "2026-12-04|USAF Collaborative Combat Aircraft Deploy for Exercise Emerald Flag",
+     "fr": {
+      "titre": "Des aéronefs de combat collaboratifs de l'USAF déployés pour l'exercice Emerald Flag",
+      "resume": "Les aéronefs de combat collaboratifs sans pilote de l'US Air Force ont effectué des vols transcontinentaux pour participer à l'exercice Emerald Flag. Cet exercice marque la première association opérationnelle de drones de combat avec des appareils pilotés dans le cadre de scénarios à grande échelle.",
+      "pays": [
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "economie",
+   "titre": "Economy & Sanctions",
+   "items": []
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "December 6",
+   "quoi": "Deadline for Gadi Eisenkot to form an Israeli governing coalition",
+   "liens": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+     "titre": "Eisenkot’s push to form Israel government leaves Bennett isolated"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/israel-eisonkot-netanyahu-government-election-coalition-6603036",
+     "titre": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag"
+    },
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-races-ahead-israel-pm-bid-after-torpedo-attempt-backfires",
+     "titre": "Eisenkot races ahead in Israel PM bid after torpedo attempt backfires"
+    }
+   ]
+  },
+  {
+   "quand": "Mid-January 2027",
+   "quoi": "Target date for Spain's PP and Vox to complete government formation",
+   "liens": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONXZXdUZmekxWc1ZmQ2NUTlA1WUgwcURkU0xtcGZqQzkyLVkxS2NvMFFiWHRjLXpiRG8yLUtYa1h6VnpKWUdYeXNPZF9sTjQycFJYM3pEVHkyVGdhcmJIZ2lwWjdCMUdWcXdzNDdTR2JjNElZMHpBNHBoWHpDakxYSW9IOGgwTXRScG9xZHJDNXFuOGJiT09Sb0xMQllmLUtoemljU1VYamxyRHpaejNZcm5sQWRrNERZSWJjbTdxZkFwa19KeTZjVA?oc=5",
+     "titre": "Spain's PP and election-boosted far right open talks, eye government by mid-January"
+    }
+   ]
+  }
+ ],
+ "hebdo": null,
+ "stats": {
+  "articles": 462,
+  "sources": 53
+ },
+ "fr": {
+  "accroche": [
+   "Des frappes russes touchent Kiev tandis que Berlin dépêche des missiles de défense antiaérienne supplémentaires",
+   "Une frappe de missile houthie sur Riyad tue le commandant de la marine syrienne en Arabie saoudite",
+   "Singapour et la Malaisie vont signer des accords sur les frontières maritimes à Ipoh"
+  ],
+  "a_surveiller": [
+   {
+    "quand": "6 décembre",
+    "quoi": "Date limite pour Gadi Eisenkot afin de former une coalition gouvernementale israélienne"
+   },
+   {
+    "quand": "Mi-janvier 2027",
+    "quoi": "Date cible pour le PP et Vox en Espagne afin de parachever la formation du gouvernement"
+   }
+  ]
+ }
+}
