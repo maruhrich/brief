@@ -1,48 +1,95 @@
 {
- "date": "2026-12-05",
- "date_label": "Saturday, December 5, 2026",
- "genere_le": "2026-12-05T11:53:50+08:00",
+ "date": "2026-12-06",
+ "date_label": "Sunday, December 6, 2026",
+ "genere_le": "2026-12-06T11:33:44+08:00",
  "mode": "ia",
  "modele": "gemini-flash-latest",
  "accroche": [
-  "US F-16 crashes near Strait of Hormuz amid missile strike concerns",
-  "China tests space-based anti-missile interceptor fired from orbital satellite",
-  "Singapore and Malaysia sign maritime boundary agreement at leaders' retreat"
+  "US Pacific Command discloses brazen Chinese space-based missile intercept test",
+  "Downed US F-16 pilot rescued as Gulf and Red Sea tensions spike",
+  "Russian air strikes pound Ukrainian infrastructure as dam targeted in Kaniv"
  ],
  "essentiel": [
   {
-   "suite": false,
-   "remplace": null,
+   "suite": true,
+   "remplace": "2026-12-05|China tests satellite-fired anti-missile interceptor in orbit",
+   "emoji": "🚀",
+   "titre": "US Pacific Command reveals details on Chinese space-fired missile intercept",
+   "resume": "US Pacific Command chief Admiral Sam Paparo expressed alarm at a brazen Chinese test firing an interceptor from an orbital satellite against a ballistic missile. The weapon demonstration confirms Beijing's capability to conduct kinetic strikes from space.",
+   "pourquoi": "",
+   "pays": [
+    "China",
+    "United States"
+   ],
+   "region": "North-East Asia",
+   "rubrique": "defense_aerienne",
+   "liens": [
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-test-space-warfare/",
+     "titre": "China’s ‘brazen’ weapon test lifts veil on space warfare, U.S. Pacific Command chief says"
+    },
+    {
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/chinas-brazen-weapon-test-lifts-veil-on-space-warfare-us-admiral-says",
+     "titre": "China’s ‘brazen’ weapon test lifts veil on space warfare, US admiral says"
+    },
+    {
+     "source": "The War Zone",
+     "url": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+     "titre": "New Details On China’s Orbital Missile Interceptor Test From America’s Top Commander In The Pacific"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZi1oQVNBM0lwMkZVc3N3UF9oSjdTd3JULVRfc3EwUDlHY0xTM2xfNFAtb3h5OGk3WW1FSkhwYzNYZk5kV1BsQi1MMFBoQ0RLVkc5R2JwQkxjckJPN1VvZXZn?oc=5",
+     "titre": "중국, 궤도 위성으로 지상 발사 미사일 요격 시험(종합)"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-06|US Pacific Command reveals details on Chinese space-fired missile intercept",
+   "fr": {
+    "titre": "L'US Pacific Command dévoile des détails sur une interception de missile tiré depuis l'espace par la Chine",
+    "resume": "Le chef de l'US Pacific Command, l'amiral Sam Paparo, s'est alarmé d'un essai chinois particulièrement audacieux : le tir d'un intercepteur depuis un satellite en orbite contre un missile balistique. Cette démonstration confirme la capacité de Pékin à mener des frappes cinétiques depuis l'espace.",
+    "pays": [
+     "Chine",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-05|US F-16 crashes near Strait of Hormuz amid shootdown suspicions",
    "emoji": "🛩️",
-   "titre": "US F-16 crashes near Strait of Hormuz amid shootdown suspicions",
-   "resume": "A US Air Force F-16 crashed near the Strait of Hormuz, with the pilot safely rescued by an uncrewed boat. Investigations are under way amid reports the aircraft may have been brought down by Iranian fire.",
+   "titre": "US F-16 pilot rescued by uncrewed vessel as Iran claims friendly fire",
+   "resume": "The pilot of a US Air Force F-16 that crashed near the Strait of Hormuz was safely recovered by a Saronic Corsair drone boat. Iran's military claimed another US fighter mistakenly shot down the jet.",
    "pourquoi": "",
    "pays": [
     "United States",
-    "Iran"
+    "Iran",
+    "Oman"
    ],
    "region": "Middle East",
    "rubrique": "moyen_orient",
    "liens": [
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-     "titre": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’"
+     "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+     "titre": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?"
     },
     {
-     "source": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3psRVYxSUYwV3VsQXQ4elgwcXZTVkxjdHdQcmd1b28yVEdlUHVYNENYUEhQLW9tTHd4NDl3LW8wcVlfY3hMaS1uNUJzVkNzTUVFdUVhV1BLU1lKNjRVSlRfd3NrcF9hdmI2UC02bHN3dkRJV3BxMlluWXVqNGxTb3hDUTI?oc=5",
-     "titre": "U.S. F-16 Crashes Near Strait of Hormuz, Possibly Shot Down by Iran"
+     "source": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMkQ1RDZIV3p4TFZ5RHNoMFdCSmZSZmxsTklRTmg2RkRpSnB1bm8zdG94d0RULXVJbHNQNU5HMzlFNksxeEJnZU44ckNjZnBXX3JZRlRRSVJUWWM4NEU0RHpzUTFaRkNQVEZDTHhXTzFPakRkbWJZUXBYT1FuVWZKUFA5bmdrWHdwd09jcnJnbC1Sb3FTZWFIcUpXMDbSAZwBQVVfeXFMTzJENUQ2SFd6eExWeURzaDBXQkpmUmZsbE5JUU5oNkZEaUpwdW5vM3RveHdEVC11SWxzUDVORzM5RTZLMXhCZ2VOOHJDY2ZwV19yWUZUUUlSVFljODRFNER6c1ExWkZDUFRGQ0x4V08xT2pEZG1iWVFwWE9RblVmSlBQOW5na1h3cHdPY3JyZ2wtUm9xU2VhSHFKVzA2?oc=5",
+     "titre": "US F-16 Goes Down Near Strait of Hormuz, Pilot Rescued"
     },
     {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/article/2026/12/05/le-pilote-d-un-avion-de-chasse-americain-f-16-a-ete-secouru-pres-de-l-iran-annonce-donald-trump_6818365_3210.html",
-     "titre": "Le pilote d’un avion de chasse américain F-16 a été secouru près de l’Iran, annonce Donald Trump"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "titre": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
     },
     {
-     "source": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/us-f-16-fighter-jet-goes-down-near-iran-trump-says-pilot-great-shape",
-     "titre": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'"
+     "source": "The Washington Post",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHJBUzRoSnpmRThZUTE2eWl0LUY0WE9HekdsWXozS084ajJUM1ZhN0Y4bVdBUGFjcnhNTjBuRTVNYl9aQ1N3S0lLTHh3MGlUazJ5M2xud3ZYUHVFMlgtT1ZIX0w2WjJ1X0FtMHM0SzVEeEZ3LTRPekJzV292ZmRPZlRhaEhLREJUUEMzakhxaE9zVy1kcUJEM3BWbkFUYkg2aF90U1dDSjJNR0VHTHVBc2h3UGN2ajJ5XzFsMg?oc=5",
+     "titre": "U.S. military jet goes down near Iran; pilot is safely rescued"
     }
    ],
    "visuel": {
@@ -52,192 +99,106 @@
     "page": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
     "type": "platform"
    },
-   "id": "2026-12-05|US F-16 crashes near Strait of Hormuz amid shootdown suspicions",
+   "id": "2026-12-06|US F-16 pilot rescued by uncrewed vessel as Iran claims friendly fire",
    "fr": {
-    "titre": "Crash d'un F-16 américain près du détroit d'Ormuz sur fond de soupçons de tir hostile",
-    "resume": "Un F-16 de l'US Air Force s'est écrasé près du détroit d'Ormuz ; son pilote a été secouru sain et sauf par un drone de surface. Une enquête est en cours alors que des informations suggèrent que l'appareil pourrait avoir été abattu par des tirs iraniens.",
+    "titre": "Le pilote d'un F-16 américain secouru par un drone de surface, l'Iran affirmant qu'il s'agit d'un tir ami",
+    "resume": "Le pilote d'un F-16 de l'US Air Force abîmé près du détroit d'Ormuz a été récupéré sain et sauf par un drone de surface Corsair de Saronic. L'armée iranienne a affirmé qu'un autre chasseur américain avait abattu l'appareil par erreur.",
     "pays": [
      "États-Unis",
-     "Iran"
-    ]
-   }
-  },
-  {
-   "suite": true,
-   "remplace": "2026-12-03|Pentagon confirms Chinese kinetic space weapon test in low-Earth orbit",
-   "emoji": "🛰️",
-   "titre": "China tests satellite-fired anti-missile interceptor in orbit",
-   "resume": "China has carried out an unprecedented space test, firing an interceptor weapon from a satellite to target an inbound missile. The demonstration marks a potentially transformative advance in space-based missile defence capabilities.",
-   "pourquoi": "",
-   "pays": [
-    "China"
-   ],
-   "region": "North-East Asia",
-   "rubrique": "defense_aerienne",
-   "liens": [
-    {
-     "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
-     "titre": "China fired satellite weapon at missile in unprecedented space test"
-    },
-    {
-     "source": "The War Zone",
-     "url": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
-     "titre": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report"
-    },
-    {
-     "source": "Breaking Defense",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUR1Y0h5LU5NNTVFSGxWTE0wNE5FaVc1MEJsWXpuUS1GUWNZWFJicXhzVDlOZUpwZzFOWGJacWM1U1BSMGd5ZmFUdTJ5dmZkR3NyODNZbkhub3d2d0R2QnNzZDluMXJLOHhHS1Y0TXR3dXVjQXBQYm1lLWJCN0hwU3N3ZWtfeDZYRXc?oc=5",
-     "titre": "China tested a space-based interceptor: Report"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
-     "titre": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say"
-    }
-   ],
-   "visuel": null,
-   "id": "2026-12-05|China tests satellite-fired anti-missile interceptor in orbit",
-   "fr": {
-    "titre": "La Chine teste en orbite un intercepteur antimissile tiré depuis un satellite",
-    "resume": "La Chine a mené un essai spatial inédit en tirant une arme d'interception depuis un satellite contre un missile en approche. Cette démonstration marque une avancée potentiellement décisive dans les capacités de défense antimissile spatiale.",
-    "pays": [
-     "Chine"
-    ]
-   }
-  },
-  {
-   "suite": true,
-   "remplace": "2026-12-04|Singapore and Malaysia to Sign Maritime Boundary and Technology Accords",
-   "emoji": "🇸🇬",
-   "titre": "Singapore and Malaysia sign maritime agreement at leaders' retreat",
-   "resume": "Singapore Prime Minister Lawrence Wong and Malaysian Prime Minister Anwar Ibrahim signed an agreement updating Johor Strait maritime coordinates at their retreat in Ipoh. Both nations also agreed to explore civil nuclear energy and cross-carrier flight arrangements.",
-   "pourquoi": "",
-   "pays": [
-    "Singapore",
-    "Malaysia"
-   ],
-   "region": "South-East Asia",
-   "rubrique": "asie",
-   "liens": [
-    {
-     "source": "CNA Asie",
-     "url": "https://www.channelnewsasia.com/singapore/sia-malaysia-airlines-singapore-kl-flights-6606361",
-     "titre": "SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027"
-    },
-    {
-     "source": "CNA Singapour",
-     "url": "https://www.channelnewsasia.com/singapore/singapore-malaysia-maritime-boundary-dispute-leaders-retreat-6604236",
-     "titre": "Singapore, Malaysia ink supplementary agreement to update Johor Strait maritime boundary coordinates"
-    },
-    {
-     "source": "Straits Times Singapour",
-     "url": "https://www.straitstimes.com/singapore/live-pm-wong-malaysia-pm-anwar-meet-in-ipoh-for-leaders-retreat",
-     "titre": "Live: PM Wong, Malaysia PM Anwar meet in Ipoh for Leaders’ Retreat"
-    }
-   ],
-   "visuel": null,
-   "id": "2026-12-05|Singapore and Malaysia sign maritime agreement at leaders' retreat",
-   "fr": {
-    "titre": "Singapour et la Malaisie signent un accord maritime lors d'une retraite bilatérale",
-    "resume": "Le Premier ministre singapourien Lawrence Wong et son homologue malaisien Anwar Ibrahim ont signé un accord actualisant les coordonnées maritimes du détroit de Johor lors de leur rencontre à Ipoh. Les deux nations ont également convenu d'explorer le secteur de l'énergie nucléaire civile et des accords de partage de lignes aériennes.",
-    "pays": [
-     "Singapour",
-     "Malaisie"
-    ]
-   }
-  },
-  {
-   "suite": true,
-   "remplace": "2026-12-04|Scores Killed in Widespread Rioting Across Indonesia's Papua Region",
-   "emoji": "⚠️",
-   "titre": "Death toll reaches 62 in Indonesian Papua unrest",
-   "resume": "Indonesian officials confirmed at least 62 people, including 54 civilians, died during violent riots in Papua triggered by false rumours after an independence rally. Authorities have reinforced security around student hostels and deployed military aircraft to repatriate victims.",
-   "pourquoi": "",
-   "pays": [
-    "Indonesia"
-   ],
-   "region": "South-East Asia",
-   "rubrique": "asie",
-   "liens": [
-    {
-     "source": "ABC News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeTZXcjBfMFBtS05DbW9LU1E0bnJEOF9tRXRvXzRNNGRHZHdseU5FM19BY0pVbXVNOWNzSWpKa0JqM3NldzM4VjNIeXRaclpweUFRV0pYLXZmb0dIdERINW01ZC1IaXJwRGtDRmJEam9IOHAyNkR4X0JXa1pzc3NEVGZDdEM3a2tURTJQUUdhdlNJZnNUTkhrSnlEVzZOWThyc181a1ZTNNIBrAFBVV95cUxObVF0U05qOXN3djZvWXBaQ000N2hITDh4TEJHekM0aVRBQzhZY0FhV2NJS0RRWXFraGQ2Y0xxN2hkOFBISXgtU3RYdWRZWEM5ekh0VktqQlVaaHBEMzk1eTlNUWwwM3NUQXFIUDI0ekZfSEVTby1TdFVWVDJEVkw1TW90cUlva0dIa0NZVUhzQzA1OWJWUm1nYWlEYXZWajY2VTBhN2NEeVlLd1Vo?oc=5",
-     "titre": "Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-     "titre": "How deadly riots in Indonesia's Papua region unfolded"
-    },
-    {
-     "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/se-asia/over-60-dead-in-papua-riots-what-sparked-the-unrest-and-why-tensions-endure",
-     "titre": "Over 60 dead in Papua riots: What sparked the unrest and why tensions endure"
-    },
-    {
-     "source": "France 24 Asie",
-     "url": "https://www.france24.com/fr/asie-pacifique/20261204-indon%C3%A9sie-62-morts-%C3%A9meutes-li%C3%A9es-aspirations-ind%C3%A9pendantistes-papouasie-%C3%A9tudiant-d%C3%A9plac%C3%A9s",
-     "titre": "Indonésie : 62 morts dans des émeutes liées aux aspirations indépendantistes de la Papouasie"
-    }
-   ],
-   "visuel": null,
-   "id": "2026-12-05|Death toll reaches 62 in Indonesian Papua unrest",
-   "fr": {
-    "titre": "Le bilan des troubles en Papouasie indonésienne atteint 62 morts",
-    "resume": "Les autorités indonésiennes ont confirmé la mort d'au moins 62 personnes, dont 54 civils, lors de violentes émeutes en Papouasie déclenchées par de fausses rumeurs à l'issue d'un rassemblement indépendantiste. La sécurité a été renforcée autour des foyers étudiants et des appareils militaires ont été déployés pour rapatrier les victimes.",
-    "pays": [
-     "Indonésie"
+     "Iran",
+     "Oman"
     ]
    }
   },
   {
    "suite": false,
    "remplace": null,
-   "emoji": "⚖️",
-   "titre": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-   "resume": "Former US National Security Adviser John Bolton received a six-month prison sentence for unlawfully retaining classified material in personal diary entries. Prosecutors noted that leaked diaries had exposed sensitive intelligence to hackers linked to Iran.",
+   "emoji": "🚀",
+   "titre": "Saudi coalition launches response as Houthis fire missiles at Riyadh",
+   "resume": "Saudi air defences intercepted a Houthi ballistic missile targeting the Riyadh region, following threats against Aramco and the Al Faisaliah Tower. The Saudi-led coalition announced a decisive military operation against Houthi launch sites.",
    "pourquoi": "",
    "pays": [
-    "United States"
+    "Saudi Arabia",
+    "Yemen"
    ],
-   "region": "Americas",
-   "rubrique": "monde",
+   "region": "Middle East",
+   "rubrique": "moyen_orient",
    "liens": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-     "titre": "Ex-Trump adviser John Bolton jailed for mishandling classified material"
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5",
+     "titre": "Saudi-led coalition launches response as Houthis threaten Riyadh"
     },
     {
-     "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/john-bolton-prison-classified/",
-     "titre": "U.S. ex-National Security Adviser John Bolton sentenced to six months in prison"
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/yemen-houthi-saudi-strike-threat-aramco-6607036",
+     "titre": "Yemen's Houthis threaten skyscraper, Aramco site in Saudi capital"
+    },
+    {
+     "source": "DW.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFYtay1HRnZBUUdhSHVlZHFoakJHeDl3YVM5RG1CVHJnZnRySnR3ekhLVUxXcFptc012R1BVa0R6WFVBTXlMeFBBYy11Y0JrdldwTmlRemQ2empyWlQxRHN5SmNCcGREcGZKMVl0blAzWmRQYXppS2MxMEVBbmkxUVFnOGpISDlBQnkzdUV5SWJlRjDSAZMBQVVfeXFMTm00V2ZtUW9fZEpOYW12dWRqWHFIbDc5NmxwMU9jTmlsMTRCVjJGTVFXbkJXc3F6cE8yNXl2VDd0OFhzNVoxdkRMbnp3eVdIT2kxOTF2NEVxOUUwQlNpc2FnMUtvdG55ZzNrNlY3dnB3QXZCNWdITVM4Vng3SUhGNkFFdGhzcjY3UGZYQ1NZTThRMlBN?oc=5",
+     "titre": "Yemen: Saudi coalition launches operation against Houthis"
+    },
+    {
+     "source": "news.sbs.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LYmZVN1RGX2MyOHUwVUxMYUw3SlpiT1JNTVVfeFFoTy1HSjJqVEMxQl9jV2Y3Ym02MXM0MXJ4TUQwQldibU9ZSnZTQTIzeThoak5QMTBpN1RsVjY1T18waVpXNVB4RXZvMnZETUVR?oc=5",
+     "titre": "Houthis Launch Ballistic Missile Attack on Red Sea Port in Saudi Arabia, Escalating Conflict"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-06|Saudi coalition launches response as Houthis fire missiles at Riyadh",
+   "fr": {
+    "titre": "La coalition saoudienne riposte après des tirs de missiles houthis vers Riyad",
+    "resume": "La défense antiaérienne saoudienne a intercepté un missile balistique houthi visant la région de Riyad, après des menaces directes contre Aramco et la tour Al Faisaliah. La coalition menée par Riyad a annoncé le lancement d'une opération militaire décisive contre les sites de tir des Houthis.",
+    "pays": [
+     "Arabie saoudite",
+     "Yémen"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "💥",
+   "titre": "Russian missile and drone barrages kill 12 across Ukraine and hit key dam",
+   "resume": "Russia launched massive overnight strikes across Ukraine, killing at least 12 civilians in Kyiv and Zaporizhzhia while targeting the Kaniv hydroelectric dam. The European Union warned that the deliberate targeting of civilian infrastructure may constitute war crimes.",
+   "pourquoi": "",
+   "pays": [
+    "Ukraine",
+    "Russia"
+   ],
+   "region": "Russia-Ukraine",
+   "rubrique": "ukraine",
+   "liens": [
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
+     "titre": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-     "titre": "Ex-Trump adviser John Bolton sentenced to six months in prison"
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
+     "titre": "At least 12 people killed in Russian attacks across Ukraine"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXdvQWtWVDBYRXlSNzZJclZJYkdKblhfWEtQcW5KNjl0VGdDUUpYb1NjTVZVclR5QUNGM1BHZTFwMzdKUU5rRGlyVjNLSjVZR29LZU1FS2NPcTIxRE81QW9KN0dpYzhhNjFuakFPeWRDdmtYY2xkWEJLVGhTRjMzcUpQVUQxRmROSTdzUTZ4QUlkYXlXMmFJekVMeE1RZWlPM3h6Wg?oc=5",
+     "titre": "Twelve killed by Russian attacks on Ukraine, key dam targeted"
     },
     {
      "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
-     "titre": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale"
+     "url": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html",
+     "titre": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine"
     }
    ],
-   "visuel": {
-    "nom": "John Bolton",
-    "description": "American attorney and diplomat",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/John_R._Bolton_official_photo.jpg/960px-John_R._Bolton_official_photo.jpg",
-    "page": "https://en.wikipedia.org/wiki/John_Bolton",
-    "type": "person"
-   },
-   "id": "2026-12-05|Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "visuel": null,
+   "id": "2026-12-06|Russian missile and drone barrages kill 12 across Ukraine and hit key dam",
    "fr": {
-    "titre": "L'ancien conseiller de Trump John Bolton condamné à six mois de prison",
-    "resume": "L'ancien conseiller à la sécurité nationale américain John Bolton a été condamné à six mois de prison pour conservation illégale de documents classifiés dans des carnets personnels. Les procureurs ont souligné que la fuite de ces notes avait exposé des renseignements sensibles à des pirates informatiques liés à l'Iran.",
+    "titre": "Des salves de missiles et de drones russes font 12 morts en Ukraine et frappent un barrage clé",
+    "resume": "La Russie a mené dans la nuit des frappes massives à travers l'Ukraine, tuant au moins 12 civils à Kiev et Zaporijia, tout en ciblant le barrage hydroélectrique de Kaniv. L'Union européenne a averti que le ciblage délibéré d'infrastructures civiles pourrait constituer des crimes de guerre.",
     "pays": [
-     "États-Unis"
+     "Ukraine",
+     "Russie"
     ]
    }
   }
@@ -246,95 +207,7 @@
   {
    "id": "airbus",
    "titre": "Airbus News",
-   "items": [
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🛩️",
-     "titre": "Spain's first Halcon Eurofighter makes maiden flight",
-     "resume": "The first Eurofighter Typhoon produced under Spain's Project Halcon I completed its maiden flight at Airbus facilities. The programme will deliver 20 new aircraft to replace the Spanish Air Force's legacy F/A-18 Hornets.",
-     "pourquoi": "",
-     "pays": [
-      "Spain",
-      "Germany",
-      "United Kingdom",
-      "Italy"
-     ],
-     "region": "Europe",
-     "rubrique": "airbus",
-     "liens": [
-      {
-       "source": "Janes Defence Intelligence",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGFUOGFsSVVBeUVReFRIQUdSVmhnMEQtTmk2dU9qaEFWV0t4bkJIYmMtVUNlZUlCZGNPc3dtbHlhLVlla2p0eXlwdmZXMGdFX3pGZWxCU1E2R1JTa0cyQlRYRXdoaVhOUWk2MzZrMnFSNW9wVjV2RnJveDZyQ1BCTmNKRkNpTlR4WEkwZEZkYUdFMU1DbFNqWklqYzRCMThRYXB3TTA1NmdOLVYzQzB6VWNKNVM1bDFBQzQ0?oc=5",
-       "titre": "Airbus DS flies first Halcon Eurofighter for Spain"
-      },
-      {
-       "source": "FlightGlobal",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnRrWVJRa2VzSjlNaWxtT0l6cnBmLWZmU05nV2gweE1Ga3JtbGhQTWlSWEFtLXB0MWF3cXFfbWpYcTJwNnhKeW1hZlFEQXZaUnJrUnN4aDlDQjEtd3d1QXMxczRBTTh0R0tCS3JTdGI4Mm9JeU1XTzVFMmx1SjBDZU5zaGpsQTFMUmJ3aHBYcnVqM2xZLXpDaTFBTm9vVFItLWlZZWdVeGw2bk0?oc=5",
-       "titre": "Spain’s first Halcon I-standard Eurofighter makes flight debut"
-      },
-      {
-       "source": "AeroTime",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYV9hQS1UVjN0WmVFQUZqZmN2d1NGMWJxdFY5TmtzT1hzR2pnNW9DNVFpSkZWaGtsZy1TdXpPb25KT2hyMTVWRG5vc0ZMY3lmSG5xcnlwNDByVk5LVkk2MzVDS3NNbWxySmZ3aHgxQ0p2eHpRVzdvRVRPdzZNbTFwb19HdktHbTk3Q2t6YmQ4Y29RSjRPVWNQQ3dmb9IBmwFBVV95cUxPYV9hQS1UVjN0WmVFQUZqZmN2d1NGMWJxdFY5TmtzT1hzR2pnNW9DNVFpSkZWaGtsZy1TdXpPb25KT2hyMTVWRG5vc0ZMY3lmSG5xcnlwNDByVk5LVkk2MzVDS3NNbWxySmZ3aHgxQ0p2eHpRVzdvRVRPdzZNbTFwb19HdktHbTk3Q2t6YmQ4Y29RSjRPVWNQQ3dmbw?oc=5",
-       "titre": "Spain’s first new Eurofighter to replace its F/A-18 Hornets takes flight"
-      }
-     ],
-     "visuel": {
-      "nom": "Eurofighter Typhoon",
-      "description": "1994 multi-role combat aircraft family by Eurofighter",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg/960px-RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
-      "page": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
-      "type": "platform"
-     },
-     "id": "2026-12-05|Spain's first Halcon Eurofighter makes maiden flight",
-     "fr": {
-      "titre": "Premier vol du premier Eurofighter espagnol du programme Halcon",
-      "resume": "Le premier Eurofighter Typhoon produit dans le cadre du projet espagnol Halcon I a accompli son vol inaugural sur les installations d'Airbus. Le programme prévoit la livraison de 20 nouveaux appareils destinés à remplacer les F/A-18 Hornet vieillissants de l'armée de l'air espagnole.",
-      "pays": [
-       "Espagne",
-       "Allemagne",
-       "Royaume-Uni",
-       "Italie"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🚁",
-     "titre": "Airbus Helicopters logs heavy order intake at European Rotors",
-     "resume": "Airbus Helicopters secured substantial commercial and parapublic commitments during the European Rotors exhibition. The order flurry reinforces European market demand across civil and parapublic rotary fleets.",
-     "pourquoi": "",
-     "pays": [
-      "France",
-      "Germany"
-     ],
-     "region": "Europe",
-     "rubrique": "airbus",
-     "liens": [
-      {
-       "source": "Aviation Week",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHRnelk3MmdfYWNYRmo0ekprYkp2ZWlvV2p2SXZpTDNDTk16OGEteHNoVVpYdVlLZFpEYlo1d2xPS2gzS2oyR1JiZ1JrRTJUVTJYdGtCdGRkX1dtV2F0QThjOHM3SGxCTlFtcExFdjlzWXdZQkxlV29MUW5kRmZYQkRZeXhIRlEyY0JNQWNlLWN1UWtrZ0xoYkNvZXlVeHdvNnFoT0VCZjlvdU9vdkJLUEtvQzRrY1lCOUx3UU10ZzY?oc=5",
-       "titre": "Airbus Helicopters Dominates Order Book At European Rotors Show"
-      },
-      {
-       "source": "Air&Cosmos",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPekh0T3ZMTUxyQWFiTWRzWHFOV0NjcjQtdTdPWFB2bGlnWmFELVpMU1lhMHp0QXI3ZjZ2NkFscm1QSDVyRUZMNEp3eHVTSExERlZ2dkpSUW5tWU13YXRYTUVnU3RJZ3hMMk1VeHUtemVJNEJDWWgyWnliOG9FVmozY2xkb1Bqd0NaUWhmd2s2RHZiMi1lMk1TMjVKcWxXaDYzVnJlVWpCMmUzU2hncm9DY1dxeW1PeHZYY3pOQTIwdk1KZ2VsS1lDcQ?oc=5",
-       "titre": "European Rotors : salve de commandes pour Airbus Helicopters"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-05|Airbus Helicopters logs heavy order intake at European Rotors",
-     "fr": {
-      "titre": "Airbus Helicopters enregistre une importante série de commandes à European Rotors",
-      "resume": "Airbus Helicopters a décroché d'importants engagements commerciaux et parapublics à l'occasion du salon European Rotors. Cette vague de commandes illustre la vigueur de la demande européenne pour le renouvellement des flottes civiles et de service public.",
-      "pays": [
-       "France",
-       "Allemagne"
-      ]
-     }
-    }
-   ]
+   "items": []
   },
   {
    "id": "monde",
@@ -343,40 +216,44 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🇻🇪",
-     "titre": "Opposition leader Edmundo González returns to Venezuela",
-     "resume": "Widely recognised internationally as the winner of Venezuela's last presidential election, Edmundo González has returned home after two years in exile. His return creates renewed political friction for the Maduro administration.",
+     "emoji": "⚖️",
+     "titre": "US military executes Fort Hood shooter by firing squad",
+     "resume": "Convicted military base shooter Nidal Hasan was executed by military firing squad at Fort Hood on December 5. The execution was the first carried out by the US military since 1961.",
      "pourquoi": "",
      "pays": [
-      "Venezuela"
+      "United States"
      ],
      "region": "Americas",
      "rubrique": "monde",
      "liens": [
       {
-       "source": "ABC News",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVE01U0UxUGVuQmVHZDN3MFF2ZUtkRU9CVmZ4QWtYQW1JWmhxRHk4TS0tUG83R195MVliSFJPdGFyNVh1Ym9udVo1elJyMVVnVUpfb1FWTGc5STBHYk5MQ0JQZVBoZUstbU1iandJUGhaaVJoR21ZdXlWdFNTN25NXzBIUDBzX29tTFRlVGM2MzJDQXZ4ZGI3d2xNRXZSZ25zVkk4cG43a2RJQ1lJbUZIbFl3U250VG_SAbwBQVVfeXFMUER3aVduTWNBSTFPdEQ3c1huN3E0NHBkVTJFQUxOUGppRm9LN3dRZUJrX0RuZmdqS2JTekEyTFcxd01OWmZmdXl1TmJjWnZTTzlwbjBYbkZCWXZaUXpCYjRrODNlM3hGRmtQcEZTMEdWRFliRFZCOHR3dFJFdjhJTGwyaGpueFQ2UExVa25INnZyT2Zpc281aFFLLWR6ZTc1eks4dlNXTFdUenlaYXZCTWY3OFBSQzRWZ1N3cGw?oc=5",
-       "titre": "Edmundo González, widely recognized as the winner of Venezuela’s last presidential election, returns after 2-year exile"
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+       "titre": "Hegseth calls Fort Hood execution by firing squad ‘justice’"
       },
       {
-       "source": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVjVJVDZHRS0tWmdTSkpCTzJhWkh5NENHeGlqLVVTbHloYzUwVGJvbHBuWnBPUG9OOWhQMXdTLWwwYjg5cVlHeHlMVFVKeHZrMUJiN0J5MlVzYnd0WERVWW9OZWI4SDViQ0ZGTmo1aWpjVWIyTzRHaXpvNG9mdUlSOEpTaTc4NWpoM0xoYWRmTHA2Z3NPOFVjWFhnS05MZF9acEJuTnhQZW02MnNaRl90RndkTWZGQ3ZKX2k3LW1pby1GN3lCSlNjUkQ4a1JjWWkxSl90X2pCVjFYekZ0MW01N2ZJY3NOTERacGc?oc=5",
-       "titre": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile"
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/06/les-reactions-a-l-execution-de-nidal-hasan-par-peloton-militaire-au-texas-il-nous-a-tire-dessus-avec-une-arme-c-est-comme-ca-qu-il-est-parti_6818695_3210.html",
+       "titre": "Les réactions à l’exécution de Nidal Hasan par peloton militaire au Texas : « Il nous a tiré dessus avec une arme, c’est comme ça qu’il est parti »"
+      },
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/06/world/crime-legal/us-executes-fort-hood-shooter-firing-squad/",
+       "titre": "U.S. Army executes Fort Hood shooter Nidal Hasan by firing squad"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+       "titre": "US military executes Fort Hood attacker by firing squad"
       }
      ],
-     "visuel": {
-      "nom": "Edmundo González",
-      "description": "Venezuelan politician and diplomat (born 1949)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Edmundo_Gonz%C3%A1lez_Urrutia.jpg/960px-Edmundo_Gonz%C3%A1lez_Urrutia.jpg",
-      "page": "https://en.wikipedia.org/wiki/Edmundo_Gonz%C3%A1lez",
-      "type": "person"
-     },
-     "id": "2026-12-05|Opposition leader Edmundo González returns to Venezuela",
+     "visuel": null,
+     "id": "2026-12-06|US military executes Fort Hood shooter by firing squad",
      "fr": {
-      "titre": "L'opposant Edmundo González rentre au Venezuela",
-      "resume": "Largement reconnu par la communauté internationale comme le vainqueur de la dernière élection présidentielle vénézuélienne, Edmundo González est rentré au pays après deux ans d'exil. Ce retour ravive les tensions politiques pour le régime de Nicolás Maduro.",
+      "titre": "L'armée américaine exécute par peloton d'exécution l'auteur de la fusillade de Fort Hood",
+      "resume": "Nidal Hasan, condamné pour la fusillade survenue sur la base militaire, a été exécuté par un peloton militaire à Fort Hood le 5 décembre. Il s'agit de la première exécution menée par les forces armées américaines depuis 1961.",
       "pays": [
-       "Venezuela"
+       "États-Unis"
       ]
      }
     }
@@ -387,54 +264,43 @@
    "titre": "APAC",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "⚖️",
-     "titre": "South Korean appeals court cuts ex-President Yoon's sentence to 23 years",
-     "resume": "A Seoul appellate court reduced former President Yoon Suk Yeol's prison term to 23 years in a case involving an alleged North Korean drone operation. The court ruled the operation had compromised South Korean military interests.",
+     "suite": true,
+     "remplace": "2026-12-05|Singapore and Malaysia sign maritime agreement at leaders' retreat",
+     "emoji": "🇸🇬",
+     "titre": "Singapore and Malaysia deepen economic and nuclear safety ties",
+     "resume": "Prime Ministers Lawrence Wong and Anwar Ibrahim underscored the Johor-Singapore Special Economic Zone as a strategic necessity amid global trade uncertainties. Both governments also signed an agreement to share nuclear knowledge and safety protocols.",
      "pourquoi": "",
      "pays": [
-      "South Korea",
-      "North Korea"
+      "Singapore",
+      "Malaysia"
      ],
-     "region": "North-East Asia",
+     "region": "South-East Asia",
      "rubrique": "asie",
      "liens": [
       {
-       "source": "SBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iQjJRWGc1NDlwUFQtTUJKTndha2FPeXF0cjA4NmlYOENwU0treTh5cWlDZ21HTk5Id3FXaVZjUHJic3AzejB3dWIzb1pJQi13bE1lajItZTNiSGRycDZ1QW5vU3M2dFdCemFuTXVR0gFmQVVfeXFMTnQzSXRnc2d5MXhheWpWS0ZpaUJsOE9sbnhJaFNQaFBOb2dWbHM4bGVpOVlvRldvQURXWHJTVl9ieXpBZmQ4U01nVVU5UmM0MHI4QzJ1MDY0YVpfZGRfTkNzMWtESlZR?oc=5",
-       "titre": "\"Provoking North Korea for Martial Law Pretense\"... Former President Yoon Suk Yeol Sentenced to 23 Years in Prison in Second Trial for 'North Korean Drone' Case"
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5",
+       "titre": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement"
       },
       {
-       "source": "Yonhap (Corée du Nord)",
-       "url": "https://en.yna.co.kr/view/AEN20261204006952315",
-       "titre": "(2nd LD) Ex-President Yoon gets reduced 23-yr term over N.K. drone incursion charges"
+       "source": "Straits Times Singapour",
+       "url": "https://www.straitstimes.com/singapore/politics/pomelo-drink-tour-of-ipoh-old-town-pm-wong-malaysia-pm-anwars-friendship-on-display-at-retreat",
+       "titre": "Pomelo drink, tour of Ipoh old town: PM Wong, Malaysia PM Anwar’s friendship on display at retreat"
       },
       {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/east-asia/south-korea-court-reduces-yoons-jail-sentence-in-north-korea-drone-case-to-23-years-yonhap-reports",
-       "titre": "South Korea court reduces Yoon’s jail sentence in North Korea drone case to 23 years"
-      },
-      {
-       "source": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YU0NhSnlxV0xXdzdQWEhFbklaZWI4cXNQR003OEx0Y3A4NnVPZTdTdzUxbldvTU44TlB2T1BqWklNMGdiMWc0UHI0Y1ctMUFUVmRTUndHbFRENjlGbEk0TdIBYEFVX3lxTE5YU0NhSnlxV0xXdzdQWEhFbklaZWI4cXNQR003OEx0Y3A4NnVPZTdTdzUxbldvTU44TlB2T1BqWklNMGdiMWc0UHI0Y1ctMUFUVmRTUndHbFRENjlGbEk0TQ?oc=5",
-       "titre": "[속보] 법원 \"무인기 작전, 우리 군사상 이익 다방면 침해\""
+       "source": "CNA Singapour",
+       "url": "https://www.channelnewsasia.com/singapore/malaysia-singapore-sez-tariffs-ai-chips-lawrence-wong-anwar-6604511",
+       "titre": "Case for Johor-Singapore SEZ 'more compelling' in uncertain global trade environment: PM Wong"
       }
      ],
-     "visuel": {
-      "nom": "Yoon Suk Yeol",
-      "description": "President of South Korea from 2022 to 2025",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/South_Korea_President_Yoon_Suk_Yeol_portrait_%28crop%29.jpg/960px-South_Korea_President_Yoon_Suk_Yeol_portrait_%28crop%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Yoon_Suk_Yeol",
-      "type": "person"
-     },
-     "id": "2026-12-05|South Korean appeals court cuts ex-President Yoon's sentence to 23 years",
+     "visuel": null,
+     "id": "2026-12-06|Singapore and Malaysia deepen economic and nuclear safety ties",
      "fr": {
-      "titre": "La justice sud-coréenne réduit en appel la peine de l'ex-président Yoon à 23 ans de prison",
-      "resume": "Une cour d'appel de Séoul a ramené à 23 ans la peine de prison de l'ancien président Yoon Suk Yeol dans un dossier impliquant une supposée opération de drones nord-coréens. Les juges ont estimé que l'opération avait compromis les intérêts militaires de la Corée du Sud.",
+      "titre": "Singapour et la Malaisie renforcent leurs liens économiques et de sûreté nucléaire",
+      "resume": "Les Premiers ministres Lawrence Wong et Anwar Ibrahim ont souligné le caractère stratégique de la zone économique spéciale Johor-Singapour face aux incertitudes du commerce mondial. Les deux gouvernements ont également signé un accord de partage de connaissances et de protocoles de sûreté nucléaires.",
       "pays": [
-       "Corée du Sud",
-       "Corée du Nord"
+       "Singapour",
+       "Malaisie"
       ]
      }
     },
@@ -442,69 +308,122 @@
      "suite": false,
      "remplace": null,
      "emoji": "🚢",
-     "titre": "North Korea's first nuclear submarine enters final construction stage",
-     "resume": "South Korean military intelligence reported that the exterior of North Korea's first nuclear-powered submarine is in its final phase of assembly. Analysts assess that foreign technical assistance likely accelerated Pyongyang's naval nuclear programme.",
+     "titre": "China Coast Guard fires water cannon at Philippine ship off Luzon",
+     "resume": "Manila reported that Chinese coastguard vessels twice deployed water cannon against a Philippine patrol boat near northern Luzon. Beijing countered that it took lawful control measures after the vessel approached a Chinese research ship.",
      "pourquoi": "",
      "pays": [
-      "North Korea",
-      "South Korea"
+      "Philippines",
+      "China"
      ],
-     "region": "North-East Asia",
+     "region": "South-East Asia",
      "rubrique": "asie",
      "liens": [
       {
-       "source": "조선일보",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXhxV1ExcGhON2FnRXJ4SW83c3ZOWXp1dEZQOUs4UVIzQTRrb1ZyeER4MU1TWm02dEMxMEhGZ3ZOVDV4OUllS25RNElRY3VCNUFuQVFoQ0pMMm9jOFBIN002Y0JlLTFfaGZZZGpUMHF3VjhZdUpZVUxRWlR2RkVQZFVKM0hIcVY2?oc=5",
-       "titre": "South Korean Military Says North Korea's Nuclear Submarine Exterior Is in Final Stage of Construction"
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/",
+       "titre": "Philippines says China fired water cannon at ship in latest row"
       },
       {
-       "source": "The War Zone",
-       "url": "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-       "titre": "North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXNzYmFBaXp0aXdxY2NQaTlCbjV1NG8xTFFjbjB3Z0c5NkVaZ2hyS0hlV3AyNWZ5Z01IMldwbjhmWEwxUk84UkxyeHo1bnhiYlEteldlcTJYeWtCa2s0VmtxWUlxT1VERlJWNHVfQ182UTRod19McFNKbndzUEE3S3ZpemhIU05nRTZCWnZPSElDMjdZMUUwWHRn0gGfAUFVX3lxTE4yOGxZZGlad1ZqUTYwV2hnQVV1M0RyUW5XZWxPMmZwUkloYVV1bHBIR2I4UWk2VnRzNUpzeFFvSTl1bkdQMHV0YmRvRGxIZ3UyYWRVeWpIWFJKLXlVeEpfYWw3Ym5CTkN3UVJMQXgwbXJXczViV3dEOXdmU2RldktvUERZQTJqNElPR1BhWXptT05WREo4a2RUSVRlM2YzSQ?oc=5",
+       "titre": "China Fires Water Cannon at Philippine Coast Guard Ship"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea",
+       "titre": "China says it used water cannon against Philippine vessel in South China Sea"
       }
      ],
      "visuel": null,
-     "id": "2026-12-05|North Korea's first nuclear submarine enters final construction stage",
+     "id": "2026-12-06|China Coast Guard fires water cannon at Philippine ship off Luzon",
      "fr": {
-      "titre": "Le premier sous-marin nucléaire nord-coréen entre dans sa dernière phase d'assemblage",
-      "resume": "Le renseignement militaire sud-coréen rapporte que la coque du premier sous-marin à propulsion nucléaire nord-coréen est en phase finale d'assemblage. Les analystes estiment qu'un appui technique étranger a vraisemblablement permis d'accélérer le programme naval de Pyongyang.",
+      "titre": "Les garde-côtes chinois arrosent au canon à eau un navire philippin au large de Luçon",
+      "resume": "Manille a signalé que des patrouilleurs des garde-côtes chinois ont fait usage de canons à eau à deux reprises contre une vedette philippine près du nord de Luçon. Pékin a rétorqué avoir pris des mesures de contrôle légitimes après que le bâtiment s'est approché d'un navire de recherche chinois.",
       "pays": [
-       "Corée du Nord",
-       "Corée du Sud"
+       "Philippines",
+       "Chine"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-05|Militants abduct foreign workers at Pakistani gold mine",
+     "emoji": "⚠️",
+     "titre": "Eight civilians killed in militant assault on Pakistani gold mine",
+     "resume": "Pakistani security forces killed seven militants to end a hostage crisis at Barrick Mining's Reko Diq project in Balochistan. Authorities confirmed eight civilians died, including one Australian and two South African nationals.",
+     "pourquoi": "",
+     "pays": [
+      "Pakistan",
+      "Australia",
+      "South Africa"
+     ],
+     "region": "South Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "BBC Asia",
+       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+       "titre": "Three foreigners among eight killed in militant attack on Pakistan mine"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+       "titre": "Watch: What we know about attack on Pakistan mine"
+      },
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/pakistan-gold-mine-attack/",
+       "titre": "Australian, South African nationals among dead in Pakistan gold mine attack"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
+       "titre": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-06|Eight civilians killed in militant assault on Pakistani gold mine",
+     "fr": {
+      "titre": "Huit civils tués lors d'une attaque de rebelles contre une mine d'or pakistanaise",
+      "resume": "Les forces de sécurité pakistanaises ont abattu sept insurgés pour mettre fin à une prise d'otages sur le projet minier de Reko Diq, exploité par Barrick Mining au Baloutchistan. Les autorités ont confirmé la mort de huit civils, dont un ressortissant australien et deux sud-africains.",
+      "pays": [
+       "Pakistan",
+       "Australie",
+       "Afrique du Sud"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "⚠️",
-     "titre": "Militants abduct foreign workers at Pakistani gold mine",
-     "resume": "Gunmen raided a camp at Barrick Mining's Reko Diq copper-gold project in Balochistan, taking several workers and foreign nationals hostage. Pakistani security forces launched an emergency rescue operation in the province.",
+     "emoji": "🚢",
+     "titre": "Satellite imagery reveals Chinese uncrewed modular trimaran warship",
+     "resume": "Satellite imagery from a Shanghai shipyard has uncovered a Chinese experimental trimaran naval vessel designed as an uncrewed arsenal ship. The vessel is configured to host containerised modular weapons and sensor systems.",
      "pourquoi": "",
      "pays": [
-      "Pakistan"
+      "China"
      ],
-     "region": "South Asia",
+     "region": "North-East Asia",
      "rubrique": "asie",
      "liens": [
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-       "titre": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine"
+       "source": "The War Zone",
+       "url": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+       "titre": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship"
       },
       {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/militants-take-hostages-at-barrick-mining-project-in-pakistan",
-       "titre": "Militants attack Barrick gold mine in Pakistan, take foreign hostages"
+       "source": "South China Morning Post",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX09ISVY1azB4NVNZYnhBVEw4el9WdFZMM2NSYkI1a25ySUdXYXNQVTRqSXcyc3hyXzhFTi1CM1BiLS1rQjVwNlZHZG1CZWJPV3JRUTVIaVhyNWtpNjVxdUtzbWlQRE84dzB0eF8tSE0xdGRvN3F0dURtaTZLVHYxODJlWW1TTmp2MlJpUGpVaTVWcDBsNXJfTV9iUlVoZTN5SjVQS2s4emY4Uk11d2huWkxjTnVlTm1jMHZuVGRGUVl5SmPSAcMBQVVfeXFMUF9PSElWNWsweDVTWWJ4QVRMOHpfVnRWTDNjUmJCNWtucklHV2FzUFU0akl3MnN4cl84RU4tQjNQYi0ta0I1cDZWR2RtQmViT1dyUVE1SGlYcjVraTY1cXVLc21pUERPOHcwdHhfLUhNMXRkbzdxdHVEbWk2S1R2MTgyZVltU05qdjJSaVBqVWk1VnAwbDVyX01fYlJVaGUzeUo1UEtrOHpmOFJNdXdoblpMY051ZU5tYzB2blRkRlFZeUpj?oc=5",
+       "titre": "China’s interest in trimaran warships deepens as satellite spots new vessel"
       }
      ],
      "visuel": null,
-     "id": "2026-12-05|Militants abduct foreign workers at Pakistani gold mine",
+     "id": "2026-12-06|Satellite imagery reveals Chinese uncrewed modular trimaran warship",
      "fr": {
-      "titre": "Des insurgés enlèvent des travailleurs étrangers dans une mine d'or au Pakistan",
-      "resume": "Des hommes armés ont pris d'assaut une base-vie du projet d'or et de cuivre de Reko Diq, exploité par Barrick Mining au Baloutchistan, capturant plusieurs employés dont des ressortissants étrangers. Les forces de sécurité pakistanaises ont déclenché une opération de secours d'urgence dans la région.",
+      "titre": "Des images satellites révèlent un trimaran de combat autonome et modulaire chinois",
+      "resume": "L'imagerie satellite d'un chantier naval de Shanghai a mis au jour un trimaran expérimental chinois conçu comme un navire-arsenal sans équipage. Le bâtiment est configuré pour accueillir des systèmes d'armes et des capteurs modulaires conteneurisés.",
       "pays": [
-       "Pakistan"
+       "Chine"
       ]
      }
     }
@@ -515,41 +434,92 @@
    "titre": "Elections & Politics",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
+     "suite": true,
+     "remplace": "2026-12-04|Israeli Coalition Talks Face Friction Ahead of Dec 6 Deadline",
      "emoji": "🗳️",
-     "titre": "US Democrats reach 260 House seats in midterm victory",
-     "resume": "The Democratic Party has secured 260 seats in the US House of Representatives, capturing full control of both chambers of Congress. The result sets up significant legislative hurdles for President Donald Trump ahead of the new session.",
+     "titre": "Eisenkot faces December 6 coalition deadline amid draft exemption row",
+     "resume": "Prime Minister-designate Gadi Eisenkot reached his December 6 deadline to present an Israeli governing coalition. Deliberations with ultra-Orthodox and Arab parties over military service exemptions remain deadlocked, raising the prospect of fresh elections.",
      "pourquoi": "",
      "pays": [
-      "United States"
+      "Israel"
      ],
-     "region": "Americas",
+     "region": "Middle East",
      "rubrique": "elections",
      "liens": [
       {
-       "source": "ABC News",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXJ2UHBRRmhBUEdfY1NHekFCNkF3Rkllb1FiVzllVTJVM29DS09FRG1xdjQwVUxNMVFOTjFpNWxyTzdPaW5NZUFtamJnOFlxem84bVBIeU1RZmhiQ01BTGtySk9YdExEMmVpcFAxNTRHd1lORmxhTjA3ZHJMc0pIRjkySVlueklabDFlUzhHaVVuNk56N3FRYlB1RjFpY21QT1HSAacBQVVfeXFMTjNUSk5RaHJ5SmpIUmZRT1hDc1ExdnNBSVFZTzVnY0ZzMTZoVnlEdmY2VW9vaFVsV3VrNWFmaTIyT1BaeEdCM2lFbC14MTZBeXp5eFBvN1NvVGl4dGY0cVdtMnhST0lSWEJnVVp0eGZ3WE54dUxPNDFfOC1wd2QwYWtLOWEyUWNyM2x4WWp4cEk2Z1c2Vzl0UVU0UU9QUDMyTmxMOWNMVGc?oc=5",
-       "titre": "110 House members and 19 senators will not return to their seats in Congress next term"
-      },
-      {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/us-democrats-midterms-elections-house-seats-6605841",
-       "titre": "US Democrats reach 260 House seats after midterm elections"
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+       "titre": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal"
       },
       {
        "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ?oc=5",
-       "titre": "Trump gets taste of more aggressive Congress a month before Democrats take over"
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xeXRlRXZxUTlvbjc3OEFpTVRjTl94bGk1V1RrQklQYUs0NXkxa0p0ekptXzk5UUZDOEFzRjFuUVhFeC1PRUVCWlNqblVqUG5tb25Ed1ViMGlobTNr?oc=5",
+       "titre": "Israeli analyst: new election among scenarios"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-05|US Democrats reach 260 House seats in midterm victory",
+     "visuel": {
+      "nom": "Gadi Eisenkot",
+      "description": "Israeli general and politician (born 1960)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+      "type": "person"
+     },
+     "id": "2026-12-06|Eisenkot faces December 6 coalition deadline amid draft exemption row",
      "fr": {
-      "titre": "Les démocrates américains atteignent 260 sièges à la Chambre après leur victoire aux élections de mi-mandat",
-      "resume": "Le Parti démocrate a décroché 260 sièges à la Chambre des représentants américaine, reprenant le contrôle absolu des deux chambres du Congrès. Ce résultat présage d'importantes difficultés législatives pour le président Donald Trump en vue de la prochaine mandature.",
+      "titre": "Eisenkot face à la date limite du 6 décembre pour former une coalition sur fond de querelle sur la conscription",
+      "resume": "Le Premier ministre désigné Gadi Eisenkot a atteint la date limite du 6 décembre pour présenter une coalition gouvernementale en Israël. Les tractations avec les partis ultra-orthodoxes et arabes sur les exemptions de service militaire demeurent dans l'impasse, laissant planer le spectre de nouvelles élections.",
       "pays": [
-       "États-Unis"
+       "Israël"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🗳️",
+     "titre": "Gambians vote using marble system as President Barrow seeks third term",
+     "resume": "Gambian citizens cast ballots using their traditional marble voting system on December 5. Incumbent President Adama Barrow faces economic discontent and voter scrutiny ten years after the end of Yahya Jammeh's regime.",
+     "pourquoi": "",
+     "pays": [
+      "Gambia"
+     ],
+     "region": "Africa",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
+       "titre": "Incumbent Barrow seeks third term as Gambia votes for president"
+      },
+      {
+       "source": "South China Morning Post",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdXBYaGRQdWZsclU3cWRpODhOTnJqUE8tOGVlVVM3RzdhQXRmY2Y0NkFGTDl1VjlkMVZrNXBYS2JoR2prYmVlM1E0cU9XUk80ZlF0SzFFYndZQUVwMFVoLW5fQkNFNVlJUGJoTnJTWktoUEZBeE8wSHN5NzFBYnpSbFNZcE5mcWVDSjhQZExCSFBCTG51dUlQUFFvQkVYMHAxUS1RbnVYRy1uM2M1N1Rn0gGvAUFVX3lxTE91cFhoZFB1ZmxyVTdxZGk4OE5OcmpQTy04ZWVVUzdHN2FBdGZjZjQ2QUZMOXVWOWQxVms1cFhLYmhHamtiZWUzUTRxT1dSTzRmUXRLMUVid1lBRXAwVWgtbl9CQ0U1WUlQYmhOclNaS2hQRkF4TzBIc3k3MUFielJsU1lwTmZxZUNKOFBkTEJIUEJMbnV1SVBQUW9CRVgwcDFRLVFudVhHLW4zYzU3VGc?oc=5",
+       "titre": "Gambians vote with marbles for president, incumbent seeks 3rd term"
+      },
+      {
+       "source": "DW.com",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV2FHU1pUNFVRVTdXNjJyQWVHU2xXNG5XZTZPTVhWcm5DMGFFbE5KRWVzZW4xUExKdWdDTkp6MjhieWRTZ2tMSHAzaGNnOGtFWEllNzBpa080ajR1MzVSbFdoSDd1QU5UdEUybFRrdUZySDQwbUJkaW1Xc2hQWHdmR25lMzAxR2M1ZDg5QzJ4dEx6WUU0V1HSAZYBQVVfeXFMTXJHdE1qUVNKYW1QbUJvanNuTF9MMnE5NWlwN3pNRU51YUJPYVdFS0NHZENGQV9Jekt6bTBIYS1JLVZqYXpqbjlrWnJwT0RQQW9maXk0TGExUTVKX1pfTXF1bHpLd1dHY1lWNW5DMFhwU19FMEstbnVMS1NXd04wdWFhM1QzaklnRUlUeF9hbjlvekNfcWFn?oc=5",
+       "titre": "Gambians use marble voting system in presidential election, as Barrow seeks third term"
+      },
+      {
+       "source": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTU90ZTdiNkRneEhYaHZyR0lDeDVxSnF6S0UtWFFGaXRMOC1YZ1hDNGQ4UTZTbEpldk9KSlNmWTcxVzB3YkI1eHVrZWE0bmFNb3lLRVk0NDRCby1NMG5KWjI3QjdOVjc1SWt1RVJJQlI1ZmN6VXZSUmEwY0hhODZua244dG5wQXV1MXhKYVoyMFJ4a243X3hHelJ3cHNVelBJOG1PYw?oc=5",
+       "titre": "Gambian presidential election: Voters weigh economic hardship and migration"
+      }
+     ],
+     "visuel": {
+      "nom": "Adama Barrow",
+      "description": "President of the Gambia since 2017",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Adama_Barrow_at_the_15th_OIC_Summit_2.jpg",
+      "page": "https://en.wikipedia.org/wiki/Adama_Barrow",
+      "type": "person"
+     },
+     "id": "2026-12-06|Gambians vote using marble system as President Barrow seeks third term",
+     "fr": {
+      "titre": "Les Gambiens votent au moyen du système traditionnel de billes alors que le président Barrow brigue un troisième mandat",
+      "resume": "Les citoyens gambiens ont glissé leurs billes dans les urnes le 5 décembre, selon leur système traditionnel de vote. Le président sortant Adama Barrow fait face au mécontentement économique et aux attentes fortes des électeurs, dix ans après la chute du régime de Yahya Jammeh.",
+      "pays": [
+       "Gambie"
       ]
      }
     }
@@ -563,72 +533,110 @@
      "suite": false,
      "remplace": null,
      "emoji": "🛡️",
-     "titre": "Luxembourg considers €3bn procurement of two SAMP/T NG batteries",
-     "resume": "Luxembourg is evaluating a €3bn acquisition of two SAMP/T NG air defence systems to reinforce allied airspace security. The proposal aligns with plans to raise the country's defence spending to 2.1% of GDP by 2027.",
+     "titre": "Lithuania and Netherlands sign orders for Polish Piorun air defence systems",
+     "resume": "Lithuania and the Netherlands concluded procurement contracts to acquire Polish Piorun very short-range air defence systems. The deals will reinforce ground-based air defence capabilities across NATO's eastern and northern sectors.",
      "pourquoi": "",
      "pays": [
-      "Luxembourg",
-      "France",
-      "Italy"
+      "Lithuania",
+      "Netherlands",
+      "Poland"
      ],
      "region": "Europe",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/12/04/le-luxembourg-envisagerait-dacquerir-deux-systemes-de-defense-aerienne-samp-t-ng/",
-       "titre": "Le Luxembourg envisagerait d’acquérir deux systèmes de défense aérienne SAMP/T NG"
-      },
-      {
-       "source": "La Tribune",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVzhiWU5zSGhYMVZ1aV9mSHlNZk5jQ2pTYmdRV3YyQXlBX2dfMmFLRGpEUk1tU0FxYTcta3dZTGxCenlDNXNULWpIaTQtSFVWa1dBUkdGTDhTcE0tNEM4dGhLMUh3ZW1wNUU4X1RpWnQ3ekhOSUJPS21vT3Q4aERTQmN6bGdnQ0l4R2ZNUFNaeGlreHhlTm1v?oc=5",
-       "titre": "Défense aérienne : le Luxembourg vise le SAMP/T NG pour un contrat record de 3 milliards d'euros"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcTNtMElMcE1CUkpvb2xITUVqaS0za28xa3lweHliaXZwSFVfWEE5X0xxZjd5YlQ2M0hLWnpOcFlwYVhKZkJlS2x4UjQ4TFBtZXNwTzFBYVVOUURobEk3cUppaXdQc2J4Uzh3SEJERXVCYnA2THZLcUs1eUhLU0dVQkpFSnNJM05WVUhlY01VMmRIUHVhbnc5anJ6eXdQNGQtYzRnZk1KM2lLWTlKakHSAbMBQVVfeXFMUGt4VHBueGZHUnd1SF9lRWloUUY0X3BQZ1NmRHFlTFhLaldGMm5HZm9rbFJpSmVrdkJWMld6TlhGeVRsdm5jU0M2cW1vcWRQdGw0WmdwcTVrLVpOSy14dWl2UUp4UW1TbC1taUhKd2dqWkk3eXNxTjNnSm1jdFI4Z2ZSakUwZlBvT0xZaVpuQlk4NEc4bHQ4b2ltM1VXR3k3SjUzaE5FMUl5aDZNaFlmYzVLREk?oc=5",
+       "titre": "Lithuania, Netherlands Sign Deals for Polish Piorun Air Defense Systems"
       }
      ],
      "visuel": {
-      "nom": "SAMP/T",
-      "description": "Franco-Italian surface-to-air missile system",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Italian_Army_-_4th_Anti-aircraft_Artillery_Regiment_%22Peschiera%22_SAMPT_missile_launch.jpg",
-      "page": "https://en.wikipedia.org/wiki/SAMP%2FT",
+      "nom": "Piorun (missile)",
+      "description": "Polish man-portable air-defense system",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Exercise_Shield_2024_%288330157%29.jpg/960px-Exercise_Shield_2024_%288330157%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Piorun_(missile)",
       "type": "platform"
      },
-     "id": "2026-12-05|Luxembourg considers €3bn procurement of two SAMP/T NG batteries",
+     "id": "2026-12-06|Lithuania and Netherlands sign orders for Polish Piorun air defence systems",
      "fr": {
-      "titre": "Le Luxembourg envisage l'acquisition de deux batteries SAMP/T NG pour 3 milliards d'euros",
-      "resume": "Le Luxembourg évalue l'achat de deux systèmes de défense sol-air SAMP/T NG, évalué à 3 milliards d'euros, afin de consolider la sécurité de l'espace aérien allié. Le projet cadre avec la trajectoire budgétaire visant à porter ses dépenses militaires à 2,1 % du PIB d'ici 2027.",
+      "titre": "La Lituanie et les Pays-Bas commandent des systèmes de défense sol-air polonais Piorun",
+      "resume": "La Lituanie et les Pays-Bas ont signé des contrats d'acquisition de systèmes de défense antiaérienne à très courte portée polonais Piorun. Ces commandes viendront renforcer les capacités de défense sol-air sur les flancs est et nord de l'OTAN.",
       "pays": [
-       "Luxembourg",
-       "France",
-       "Italie"
+       "Lituanie",
+       "Pays-Bas",
+       "Pologne"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🚀",
-     "titre": "Turkish Navy conducts qualification firing of naval SIPER-1D missile",
-     "resume": "The Turkish Navy carried out a test and qualification firing of the long-range SIPER-1D surface-to-air missile from the frigate TCG İstanbul. The launch represents a crucial step towards sovereign naval area air defence.",
+     "emoji": "🛩️",
+     "titre": "Russian bombers enter South Korean and Taiwan air defence identification zones",
+     "resume": "Russian military aircraft, including bombers, entered the air defence identification zones of South Korea and Taiwan, prompting monitoring by regional forces. The flights reflect expanding Russian joint air operations with China in the western Pacific.",
      "pourquoi": "",
      "pays": [
-      "Türkiye"
+      "Russia",
+      "South Korea",
+      "Taiwan"
      ],
-     "region": "Europe",
+     "region": "North-East Asia",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "Naval News",
-       "url": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
-       "titre": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul"
+       "source": "産経ニュース",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTU5enE2SHJzdWg5UFhROTEyOTgxN1Jpa1F1SzA5eWM3c0NPcEs2ZnBNNGdkeTg0a19rTE9BRDRIQ1dsYThyR3doWFkxUFJubHhNRFlpTzlzQTA3ckZCX2JxQWprMm13cnRLWWtxS1pVd0lRbW5US2VzZWVjTDFLZXZnQTFiekM0Nzg0dnBvNk9pb3BBMDNwT2VVUmlOcXhsTmc?oc=5",
+       "titre": "沖縄周辺の東シナ海上空に飛来した中国軍の爆撃機（H－6）＝2日（航空自衛隊撮影）"
+      },
+      {
+       "source": "Rti 中央廣播電臺",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fN0d6LUdUV09ReXVhSG1QblJ0UTEwcUFnb2VnUkRnSGoxUXNvX05NWTFtdWhHYVdTTEZDRjVkVUp6S1VPaEM2V3NHaGpiYjRIc1lMbmVRdVJqSm5aYWJpVg?oc=5",
+       "titre": "俄羅斯轟炸機入侵臺灣、日本及韓國等三國防空識別區 意欲何為？？"
+      },
+      {
+       "source": "AFP.com",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53cTVFMlZrZUs1Qkt0MGJwUFVpaGhfN3pBclJSdjcyQmx1NzlHaEdaRU5QcllzcnJaZ1lFRk9FbzlXMnFNWGNDWGszVQ?oc=5",
+       "titre": "South Korea says Russian jets entered air defence zone"
       }
      ],
      "visuel": null,
-     "id": "2026-12-05|Turkish Navy conducts qualification firing of naval SIPER-1D missile",
+     "id": "2026-12-06|Russian bombers enter South Korean and Taiwan air defence identification zones",
      "fr": {
-      "titre": "La marine turque réalise un tir de qualification du missile naval SIPER-1D",
-      "resume": "La marine turque a procédé à un tir de test et de qualification du missile antiaérien à longue portée SIPER-1D depuis la frégate TCG İstanbul. Ce tir constitue un jalon décisif vers une capacité souveraine de défense de zone navale.",
+      "titre": "Des bombardiers russes pénètrent dans les zones d'identification de défense aérienne sud-coréenne et taïwanaise",
+      "resume": "Des aéronefs militaires russes, dont des bombardiers, ont pénétré dans les zones d'identification de défense aérienne de la Corée du Sud et de Taïwan, déclenchant la surveillance des forces régionales. Ces vols témoignent de l'intensification des opérations aériennes conjointes russo-chinoises dans le Pacifique occidental.",
       "pays": [
-       "Turquie"
+       "Russie",
+       "Corée du Sud",
+       "Taïwan"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "US Army links Patriot batteries via IBCS to integrate allied air defence",
+     "resume": "The US Army stated that connecting Patriot air defence systems through the Integrated Battle Command System will enable seamless integration with allied networks. The open architecture aims to synchronise disparate sensors and effectors across multinational commands.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2UzdzQ1X2lKTkpCYzRSNy1ZYXR5TzU5SFFjYUdjd3dyMjlZcW90Y2hDS1lkeHYwSU1ka3BpNy12eVpzeHlTTXR4dnpmNEVLdk1CWmV3MlUyNmQyd250YU9VVGtPdlhkMkRpbmZadE43WmcwbjJucjBYX2VuMGVPOHVNenFmd1V3M09pN3Y5U2Vld3lUaEFKTE1Lbm1raHNRZzlPUnplQ1hTZ2F3cnJ0VkRFM0trTVBFWVBUWGstbw?oc=5",
+       "titre": "U.S. Army says Patriot systems connected through IBCS could help integrate allied air defenses"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-06|US Army links Patriot batteries via IBCS to integrate allied air defence",
+     "fr": {
+      "titre": "L'US Army interconnecte ses batteries Patriot via l'IBCS pour intégrer la défense sol-air alliée",
+      "resume": "L'US Army a déclaré que la mise en réseau des systèmes Patriot via l'Integrated Battle Command System permettra une intégration fluide aux réseaux alliés. Cette architecture ouverte a pour but de synchroniser des capteurs et effecteurs disparates au sein de commandements multinationaux.",
+      "pays": [
+       "États-Unis"
       ]
      }
     }
@@ -641,84 +649,80 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🚁",
-     "titre": "Norway selects Leonardo AW101 Merlin helicopters for future frigates",
-     "resume": "Norway has selected Leonardo UK's AW101 Merlin for anti-submarine warfare operations, procuring them via the UK. The choice supports Anglo-Norwegian collaboration surrounding a combined 13-ship Type 26 frigate fleet.",
+     "emoji": "📝",
+     "titre": "US Air Force selects seven contenders to replace MQ-9 Reaper",
+     "resume": "The US Air Force and Defence Innovation Unit selected seven vendors for the Multi-Mission Adaptive programme to develop replacements for the MQ-9 Reaper. The initiative prioritises cost-effective, adaptable uncrewed aerial platforms for contested operational environments.",
      "pourquoi": "",
      "pays": [
-      "Norway",
-      "United Kingdom"
+      "United States"
      ],
-     "region": "Europe",
+     "region": "Americas",
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates/",
-       "titre": "La Norvège commande des hélicoptères AW101 Merlin auprès du Royaume-Uni pour équiper ses futures frégates"
-      },
-      {
-       "source": "Naval News",
-       "url": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
-       "titre": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans"
+       "source": "Breaking Defense",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNWhzMElDdUFBa2YzYWk5WlQtUk5UOXU1RDU5Z2N0eTNzMFFsbk5CVXBhSndXOGZQNUUtaV9YVm1oYTF5WUgzcHljR0N3YVRkS011WjdRS3hKQjlyUXpWMDdjV2stN1BRWjlnVU02WUY3blprV1plUUxsV3ZHUDRaZFRkUk5BOF9IRS1KRVNUYlQ5dDBqM1hFR1dncmxBb1E5YXN1LTh5aDk?oc=5",
+       "titre": "Air Force, DIU pick seven contenders to replace Reaper in MMA program"
       }
      ],
      "visuel": {
-      "nom": "AgustaWestland AW101",
-      "description": "Multi-role helicopter family by AgustaWestland",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/AgustaWestland_HH-101A_Caesar_%28cropped%29.jpg/960px-AgustaWestland_HH-101A_Caesar_%28cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/AgustaWestland_AW101",
+      "nom": "General Atomics MQ-9 Reaper",
+      "description": "American unmanned aerial vehicle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/960px-MQ-9_Reaper_UAV_%28cropped%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
       "type": "platform"
      },
-     "id": "2026-12-05|Norway selects Leonardo AW101 Merlin helicopters for future frigates",
+     "id": "2026-12-06|US Air Force selects seven contenders to replace MQ-9 Reaper",
      "fr": {
-      "titre": "La Norvège sélectionne les hélicoptères Leonardo AW101 Merlin pour ses futures frégates",
-      "resume": "La Norvège a retenu l'AW101 Merlin de Leonardo UK pour ses missions de lutte anti-sous-marine, passant par un canal intergouvernemental britannique pour leur acquisition. Ce contrat soutient la coopération bilatérale autour d'un ensemble de 13 frégates de type 26.",
+      "titre": "L'US Air Force retient sept concurrents pour remplacer le MQ-9 Reaper",
+      "resume": "L'US Air Force et la Defense Innovation Unit ont sélectionné sept industriels dans le cadre du programme Multi-Mission Adaptive pour développer les successeurs du MQ-9 Reaper. L'initiative met l'accent sur des plateformes sans pilote économiques et modulaires, taillées pour les théâtres contestés.",
       "pays": [
-       "Norvège",
-       "Royaume-Uni"
+       "États-Unis"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛩️",
-     "titre": "Indonesia orders 12 next-generation Pilatus PC-21 trainer aircraft",
-     "resume": "The Indonesian Ministry of Defence signed an order for 12 enhanced Pilatus PC-21 turboprop trainers. The aircraft will modernise basic and advanced flight training for the Indonesian Air Force's combat aviators.",
+     "emoji": "💰",
+     "titre": "Hegseth urges US Congress to pass $1.5 trillion defence budget",
+     "resume": "US Defense Secretary Pete Hegseth pressed lawmakers to approve President Donald Trump's $1.5 trillion military spending request as government shutdown deadlines approach. Congressional Democrats warned that the proposed funding level is unrealistic.",
      "pourquoi": "",
      "pays": [
-      "Indonesia",
-      "Switzerland"
+      "United States"
      ],
-     "region": "South-East Asia",
+     "region": "Americas",
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzQ3eFBMbnhOdjZVZFdJNHZWbXpUVHFhaG91c1ZOLVEyNVd4SktwalIzWnJJWGNnZWNEYS1EcXNuV2lTUkJtM19MTlYxNW1YVkFBVnVIN2NndktGTHR1XzNXcmVwTVdWbGd4ejdHWGVmUEZuYVdQTGRnaG4tY0JRZDBB0gGCAUFVX3lxTE83NDd4UExueE52NlVkV0k0dlZtelRUcWFob3VzVk4tUTI1V3hKS3BqUjNacklYY2dlY0RhLURxc25XaVNSQm0zX0xOVjE1bVhWQUFWdUg3Y2d2S0ZMdHVfM1dyZXBNV1ZsZ3h6N0dYZWZQRm5hV1BMZGdobi1jQlFkMEE?oc=5",
-       "titre": "Indonesia Orders 12 Next-Generation Pilatus PC-21 Trainers"
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/us-defense-chief-presses-massive-pentagon-spending-boost",
+       "titre": "US defense chief presses for massive Pentagon spending boost"
       },
       {
-       "source": "Janes Defence Intelligence",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS0dWMlJzSGxYWkdvTUxBMHhFQk40MlMwbXRhaGFsVTJsdko3SlRKZWkzQ0VjWmlnMHBDMU56azdvMHNic3RfTzdQX0V3YnZoSkRrUk1sb2FxTHlBNmlHajlRajJUXzYxbmtZTEwyZElVR1pUejR2U29fSXJxTE1Ta1FZVWVaZW5GeW90SGVSanVuVUZybklCRUJ0TWRORUhGcWVYbU1GNGRlcFVFX1lQT2s0TGFDdktDaWJFdDZR?oc=5",
-       "titre": "Indonesia orders enhanced PC-21 trainer aircraft"
+       "source": "Breaking Defense",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSENvdEd2NG82Rk5WYXFla3BIZHVvRkZZZkhuOXNfQ2R0M3FreGtJRjhIcldLdHNLc2gwcFJFOVllUzlwOXdLSkhzSVYtYW1sc3V2S1NCWHUyZnVodTIzZTh5MElfMUhhR1NjZ0tVcHRyUTdia1lrZHJEc0RvX2FKa2YzZWs1ZUxmV2JaQm4wZU5KWEpwV2JfcUNjZFBneVJlSDE2X19tRFphWG5jdk9ucg?oc=5",
+       "titre": "OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’"
+      },
+      {
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObWt4dFZjUnRxRkpKZktSWUJmdEU0Rk96SGdScWx0RWJTa3RXYlUzT2Q4WkF5ejN0YTc5RjkyemhUemNrSXh3YUhkc2JNaWZ5S2lNUDNkNFhuNk5faTdlNTZLQUgwR3FDenJLbUtqN0x5STVPYjBiQXFjeXdxRXZSWGx4ckZuUW9mV2JNRThMQ05zMTV3dXlqcjdwNVVxYVhL0gGgAUFVX3lxTE5ta3h0VmNSdHFGSkpmS1JZQmZ0RTRGT3pIZ1JxbHRFYlNrdFdiVTNPZDhaQXl6M3RhNzlGOTJ6aFR6Y2tJeHdhSGRzYk1pZnlLaU1QM2Q0WG42Tl9pN2U1NktBSDBHcUN6ckttS2o3THlJNU9iMGJBcWN5d3FFdlJYbHhyRm5Rb2ZXYk1FOExDTnMxNXd1eWpyN3A1VXFhWEs?oc=5",
+       "titre": "Trump Urges Congress to Pass $1.5 Trillion Defense Budget"
       }
      ],
      "visuel": {
-      "nom": "Pilatus PC-21",
-      "description": "Single-engine, low-wing tandem-seat turboprop military training aircraft",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Royal_Australian_Air_Force_%28A54-032%29_Pilatus_PC-21_taking_off_for_the_RAAF_Roulettes_display_at_the_2023_Australian_International_Airshow.jpg/960px-Royal_Australian_Air_Force_%28A54-032%29_Pilatus_PC-21_taking_off_for_the_RAAF_Roulettes_display_at_the_2023_Australian_International_Airshow.jpg",
-      "page": "https://en.wikipedia.org/wiki/Pilatus_PC-21",
-      "type": "platform"
+      "nom": "Pete Hegseth",
+      "description": "American government official and television personality (born 1980)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Pete_Hegseth_Official_Portrait.jpg/960px-Pete_Hegseth_Official_Portrait.jpg",
+      "page": "https://en.wikipedia.org/wiki/Pete_Hegseth",
+      "type": "person"
      },
-     "id": "2026-12-05|Indonesia orders 12 next-generation Pilatus PC-21 trainer aircraft",
+     "id": "2026-12-06|Hegseth urges US Congress to pass $1.5 trillion defence budget",
      "fr": {
-      "titre": "L'Indonésie commande 12 avions d'entraînement Pilatus PC-21 de nouvelle génération",
-      "resume": "Le ministère indonésien de la Défense a formalisé l'acquisition de 12 turbopropulseurs d'entraînement avancé Pilatus PC-21 modernisés. La flotte permettra de refondre la formation initiale et avancée des pilotes de chasse de l'armée de l'air indonésienne.",
+      "titre": "Hegseth presse le Congrès américain d'adopter un budget de défense de 1 500 milliards de dollars",
+      "resume": "Le secrétaire américain à la Défense, Pete Hegseth, a pressé les parlementaires d'approuver l'enveloppe de 1 500 milliards de dollars réclamée par Donald Trump pour la défense, alors que se profile le risque d'un arrêt de fonctionnement du gouvernement. Les démocrates au Congrès jugent toutefois ce montant irréaliste.",
       "pays": [
-       "Indonésie",
-       "Suisse"
+       "États-Unis"
       ]
      }
     }
@@ -731,36 +735,45 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "💰",
-     "titre": "EU releases €1.79bn for Ukrainian air defence and drones",
-     "resume": "The European Union disbursed €1.79bn to finance Ukrainian acquisitions of ammunition, uncrewed aerial systems and SAMP/T surface-to-air missile systems. The funding aims to bolster Ukrainian defences following intensified Russian strikes.",
+     "emoji": "🪖",
+     "titre": "UK spy chief estimates 600,000 Russian troops killed in Ukraine",
+     "resume": "Britain's MI6 chief reported that over 600,000 Russian soldiers have died since the 2022 invasion of Ukraine. Meanwhile, French and British troops conducted NATO readiness exercises in Estonia to counter potential Russian aggression.",
      "pourquoi": "",
      "pays": [
       "Ukraine",
-      "European Union"
+      "Russia",
+      "United Kingdom",
+      "Estonia"
      ],
-     "region": "Russia-Ukraine",
+     "region": "Europe",
      "rubrique": "ukraine",
      "liens": [
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuRThCNVpGeVRQWHhaN2oxSER5X0tnLUt2ZGZ2ZXEtMEdRdHNIMmgyRGNlQUVETU1BNEtJVEM1bFdwU1BwSEFFcHUxRFg3bHd2N1hYSGNOUEZVT0Y1LWEwOVZmSWh6NlRfS3JXdEROUEdPX2luRVHSAXZBVV95cUxQbkU4QjVaRnlUUFh4WjdqMUhEeV9LZy1LdmRmdmVxLTBHUXRzSDJoMkRjZUFFRE1NQTRLSVRDNWxXcFNQcEhBRXB1MURYN2x3djdYWEhjTlBGVU9GNS1hMDlWZkloejZUX0tyV3RETlBHT19pbkVR?oc=5",
-       "titre": "EU Releases $1.9 Billion for Ukraine Drones, SAMP/T Air Defense"
+       "source": "ABC News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVRHcVhLWFJNQ1hHendDMW5uTzBzMm9lbllMQmhfWnhVdGZNTkNFUlVyMlNhZkhQTzFkTU9WeHJqdXNhRllBaUx3VjBPUDk2Q20wSExFM0xGLVRiMV81Y3RZdWlxUE5rTmVoVDI4TEdNRnVIV3lieFBxcUpRa3l5Q2w2SDY4QUJxNXFqbjk4T3VaRGF2bF95RWFaV0toaWtIRzREUWJSaXdIOGhKWVc1Z9IBtgFBVV95cUxQbHFHeTRkTjY3cXRMSUE3Q1ExT1RJR3lJV09wR19jaDJ3dngza2NSb1VEQ19xVE1FLWNpdVJnanRjMHFIQUY3RldMLVVhTDc5UHFObEdGQlpnc0VfOWJOb29XdzVvNU44Mk9mNEdCMVh5MFZucDlWM3k3Z1BmVERYbUJBT3NWdlM1V3AwYWg2WklTX1pTSGQ2SEoyZC1KRU8xb3JydUFud3NpaGNFMkNKUWNLSnhiZw?oc=5",
+       "titre": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says"
       },
       {
-       "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1BmeHNuT0xxY1pTN3YwZXFGc0htUmgwRkQ0Vml0TmY0bzRTb05FLUdrLXhySmZabXVJMl9IczFNUXgwRmFiUjZhaWlVNlZzdDA2WUtNQkMwYkptYnM0d1E5VFpSVUNkZm52aE5wYXhLdzNEa3Z0VnhoT19hWXdLd2QtMDhEN1F0Z3YxdUxwYUpGUTdjZmpRY0E3aWF3bU1Jem1ORlFqLWJ3bUtBNXBxbnZfck03Nzg?oc=5",
-       "titre": "EU pays out €1.79 billion to help Ukraine buy drones, ammunition and air defence systems"
+       "source": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNamg3OTB2VURFZ2Z2aHRWdDc3S01SLXZsTk1KS3pHbFFDcnp3Ny1La3NQTnprdllMLW8zMDdJcmotdTMzSXBEQTdPRi1tUEZOdFBuUUhBS3h5QTQxdUxEbWV3Q3FORWdsT2JqWUN1a0xRczlISVV2SVJtSWN0a09EcE9aaTBBR1d2bUJYU3VtMmJMWUxQazlIOENxeWhjYXpKMWFDenQ3T0FBTmdVVXFLTGNZUE50RXkzMWc3Q0JJQVFwNTZtX2JGMjgwS2NBTUhyWDRZREV2TXBwZXNEdnc?oc=5",
+       "titre": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan"
+      },
+      {
+       "source": "The Straits Times",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWGREcEZpLTF3M1R0YlRSVFpESmYzMWxsdkZCSllqa0FuN2NQOXZRaFlLTE9hZ19ONGIxY3JvQjFUaTVUVUo0RkJSRlVSLW1LSU9UdmlCMURidWFNTUtFVHJ0ZUluQW1kLVgzZzZfMHMzbXV0dE8zaUJ6ejE3M3N2VGNYYmRqNzYzZm9ubXdrdU5HaGRYLUZwY0dkT1BMMlBUMVRzUUhUaWxIY2Q3c241Sm9IR2dYMTlyM29ObldiYnA3ZDY5U2Fody1pZkt2SkowRFBF?oc=5",
+       "titre": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, says British spy agency chief"
       }
      ],
      "visuel": null,
-     "id": "2026-12-05|EU releases €1.79bn for Ukrainian air defence and drones",
+     "id": "2026-12-06|UK spy chief estimates 600,000 Russian troops killed in Ukraine",
      "fr": {
-      "titre": "L'UE débloque 1,79 milliard d'euros pour la défense antiaérienne et les drones en Ukraine",
-      "resume": "L'Union européenne a versé 1,79 milliard d'euros pour financer des commandes ukrainiennes de munitions, de drones et de systèmes sol-air SAMP/T. Cette enveloppe vise à fortifier le dispositif militaire ukrainien sous pression face à l'intensification des frappes russes.",
+      "titre": "Le chef du renseignement britannique estime à 600 000 le nombre de soldats russes tués en Ukraine",
+      "resume": "Le chef du MI6 britannique a indiqué que plus de 600 000 militaires russes ont péri depuis l'invasion de l'Ukraine en 2022. Parallèlement, des troupes françaises et britanniques ont mené des exercices d'alerte de l'OTAN en Estonie pour parer à toute agression russe potentielle.",
       "pays": [
        "Ukraine",
-       "Union européenne"
+       "Russie",
+       "Royaume-Uni",
+       "Estonie"
       ]
      }
     }
@@ -771,43 +784,52 @@
    "titre": "Middle East",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
+     "suite": true,
+     "remplace": "2026-12-03|Lebanese government refers Hezbollah explosives case to Judicial Council",
      "emoji": "⚠️",
-     "titre": "Israeli forces kill six armed men in southern Syria buffer zone",
-     "resume": "Israeli troops killed six armed individuals who crossed into the demilitarised buffer zone in southern Syria. The military is investigating whether the cell was linked to Iranian command structures or Islamic State operatives.",
+     "titre": "Hezbollah launches political movement and pledges indefinite protests",
+     "resume": "Hezbollah leader Naim Qassem announced a political movement and vowed indefinite street demonstrations against Lebanon's government over arms crackdowns. Violent clashes across Beirut injured more than 80 Lebanese soldiers and security officers.",
      "pourquoi": "",
      "pays": [
-      "Israel",
-      "Syria"
+      "Lebanon"
      ],
      "region": "Middle East",
      "rubrique": "moyen_orient",
      "liens": [
       {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+       "titre": "Grenade injures Lebanese security forces during Hezbollah protests"
+      },
+      {
        "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-killed-six-armed-men-south-syria-buffer-zone",
-       "titre": "Israeli military says it killed six armed men in south Syria buffer zone"
+       "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares",
+       "titre": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares"
       },
       {
-       "source": "The Times of Israel",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVMzazEtS2YzaklhWWNpbHlTRXpyb2JiLXBNM3d4Vl9XSm1KcW1IdXV6YlBkNW9aWXpQdWgwODZYRnZ4MlFRQVI4NGdfZEhLYlZiUVFBM2ZVbUZja3p2cUVvVERnMUdoc1I4OWNpUHk5UVBaYWtWWjkzZ2FCU0NxTndmUjNTYTZQMnFoQ1ZIS1M0SldUREJIMEhjM2VlUGfSAaQBQVVfeXFMT2pMTkMxSFYxY3pYZEo3LXFEZnBLdF9HeG9NdG1rcVdCTHNvUW1KV216bDYzYnA5Z2M1ZEVzOGFKbElwcU9XWVVMV1FfZndVanZhZHpkR3J5TUhiMGJjUmYtLTY1eURUX3RPQlhhenhJZ1MwV2F1RHZ6VTZvVkFqQjNFQmFXTFVjUUx0U2l4TDc2TXZPTnVEZmp0TkhmMy1UWXVRYnA?oc=5",
-       "titre": "IDF says 6 gunmen, possibly sent by Iran, killed after entering south Syria buffer zone"
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+       "titre": "Hezbollah says it is launching political movement to defend its existence"
       },
       {
-       "source": "Haaretz",
-       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPclJRVGRWQm1VQk9pUmNici1UNFI0S3h0bmw1cnZwQ1c4aUdITFNvcHdFa1BGRURxSUJiWkpLTmZ4MU5Vd3dKQmNkc1E0VW9oejZQU3hlUzF4UUtyeVpPb2U3eEVWaWtfZl9OTGhuenV2YmtYaFR6S3dvRlZLUk83RFk2YTd2OVhfVXFDR01aLTllYmVaVDNfbkJ0ZVhtVWlxR0VHOWJuX19HbnFFalpuZ1g2a09fV0o3VnpqekJ2Qk9SYy0zSmlKak90SGRWNmpucWVBRUliUjA2c2R1M3NJRldxYVdPNWxrbXNRTGR5NU40VUg2ME5fZjVRdXdTUEFvRWhOX3VLb19UajdhNE1PcV9sZmp5cGVrLVFUcnBhb2pyRFhx?oc=5",
-       "titre": "IDF Says It Killed Six Armed Men in Southern Syria After Drone Downed"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREN1LUlNMUZnMlNuMGhYbnE3WjlCZzQ3NDZ3VDZxcDNjN05kUGo0enhrbWlzdVRQY1FJeURhQ3NNSzg2VUh2a3paTEhrblE0M1hJT1Z4LVhIUGlmWVRrQkJweVY3MjhXLWUzZk1FeURWV2pTb19Da1NzTTBmQzcxdGtLN1RzZEVubC1MVTdPRnlHelNDVHNXS0NESzBYVGt20gGmAUFVX3lxTE9GbVpPM0VRdEJveHJqb0FGdkNFck53RF9oQkw3QlJfYU85MFBDeDVhTW5lbUo4UjltcVQ5LWxJUk8ycnhlN3FIaEVDLWhyb0RSbHAyX3ExYmNmbnRvOGsyazNTVzZrUTZzb3J3UXFoOVNWek5hN1lQOXpaaVVqZHJIcnJ4T0hmSEFmVk54bUlIVHBPOU4yM0tlQmNJNUxiX0dmWFgwMHc?oc=5",
+       "titre": "Lebanese Army Chief Holds Talks With Hezbollah Over Protests"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-05|Israeli forces kill six armed men in southern Syria buffer zone",
+     "visuel": {
+      "nom": "Naim Qassem",
+      "description": "Secretary-General of Hezbollah since 2024",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Naim_Qassem_Visits_Tasnim_Office_%283x4_cropped%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Naim_Qassem",
+      "type": "person"
+     },
+     "id": "2026-12-06|Hezbollah launches political movement and pledges indefinite protests",
      "fr": {
-      "titre": "Les forces israéliennes abattent six hommes armés dans la zone tampon au sud de la Syrie",
-      "resume": "L'armée israélienne a neutralisé six individus armés qui avaient franchi la zone tampon démilitarisée dans le sud de la Syrie. Les autorités militaires cherchent à déterminer si le commando relevait des réseaux iraniens ou de l'État islamique.",
+      "titre": "Le Hezbollah lance un mouvement politique et promet des manifestations à durée indéterminée",
+      "resume": "Le chef du Hezbollah, Naïm Qassem, a annoncé le lancement d'un mouvement politique et promis des manifestations de rue illimitées contre le gouvernement libanais, sur fond de restrictions sur son armement. De violents heurts à Beyrouth ont blessé plus de 80 militaires et policiers libanais.",
       "pays": [
-       "Israël",
-       "Syrie"
+       "Liban"
       ]
      }
     }
@@ -820,87 +842,29 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "💥",
-     "titre": "Blast kills five at Russian nuclear research facility in Sarov",
-     "resume": "An explosion at a munitions production facility within the VNIIEF nuclear weapons centre in Sarov killed five workers. Russian officials reported that radiation levels in the surrounding Nizhny Novgorod region remain entirely normal.",
+     "emoji": "🚢",
+     "titre": "Kership unveils SV70 DC drone carrier for naval mine warfare",
+     "resume": "French shipbuilder Kership presented its SV70 DC design at Euronaval 2026, adapting the Loire-class support hull into a dedicated uncrewed mothership. The vessel is tailored to deploy and command autonomous mine countermeasures systems.",
      "pourquoi": "",
      "pays": [
-      "Russia"
+      "France"
      ],
      "region": "Europe",
      "rubrique": "europe",
      "liens": [
       {
-       "source": "BBC World",
-       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-       "titre": "Five killed in explosion at Russian nuclear centre, officials say"
-      },
-      {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/russia-nuclear-facility-explosion-five-dead-6605751",
-       "titre": "Five dead at Russian nuclear arms research facility after ammunition explosion"
-      },
-      {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qb2kzTzdNRFlURzFxeFJLQ1BqYk12Vmp4c0hmUWlUR1hDYV9MWGVmLWp4eGFzRzlSUTFYWF92X0VseU9nVFF1RnJ3LU5JczN1cWF4ZXpQMjBWV2ZNMWgzTlZENFByTFEtQ3ktUzZfZFRaWkp4Mm9j0gF8QVVfeXFMTzA1ekNVWkU2YzRlNlpHamoyMkhUbjRoNm40Qk41ZXZxQndGNFVlQUIzOE1GbFpkY1U1emJTcTJ5U0JBN3N2TjVnZTJrY1hsYW1jeU0tSjRxME56YjlPdDVkUGlPR2s0UzhZZm5FTzh5VXNVQUl1Wk1qX1lpNA?oc=5",
-       "titre": "Blast at Russian Nuclear Weapons Center Kills Five"
-      },
-      {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/12/04/russie-un-incident-serieux-est-survenu-dans-un-centre-de-recherche-sur-les-armes-nucleaires/",
-       "titre": "Russie : Un incident sérieux est survenu dans un centre de recherche sur les armes nucléaires"
+       "source": "Naval News",
+       "url": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
+       "titre": "Video: Kership Unveils SV70 DC Drone Carrier"
       }
      ],
      "visuel": null,
-     "id": "2026-12-05|Blast kills five at Russian nuclear research facility in Sarov",
+     "id": "2026-12-06|Kership unveils SV70 DC drone carrier for naval mine warfare",
      "fr": {
-      "titre": "Une explosion fait cinq morts sur un site de recherche nucléaire russe à Sarov",
-      "resume": "Une explosion survenue dans un atelier pyrotechnique du centre de recherche sur les armes nucléaires VNIIEF, à Sarov, a coûté la vie à cinq personnes. Moscou a assuré que les niveaux de radiation demeurent strictement normaux dans l'oblast de Nijni Novgorod.",
+      "titre": "Kership dévoile le SV70 DC, son bâtiment porteur de drones dédié à la guerre des mines",
+      "resume": "Le chantier naval français Kership a présenté son concept SV70 DC à Euronaval 2026, dérivant la coque de soutien de la classe Loire en un véritable navire-mère pour drones. Le bâtiment est spécialement configuré pour mettre en œuvre et commander des systèmes autonomes de lutte contre les mines.",
       "pays": [
-       "Russie"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🤝",
-     "titre": "France and UK condemn Russian fake transcript as ambassadors summoned",
-     "resume": "Paris and London dismissed a purported diplomatic call transcript circulated by Moscow as a crude fabricated provocation. Both governments urged Russia to engage in genuine peace negotiations rather than disinformation campaigns.",
-     "pourquoi": "",
-     "pays": [
-      "France",
-      "United Kingdom",
-      "Russia"
-     ],
-     "region": "Europe",
-     "rubrique": "europe",
-     "liens": [
-      {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/france-britain-accuse-russia-stooping-new-low-over-fake-transcript-6606011",
-       "titre": "France, Britain accuse Russia of stooping to 'new low' over 'fake' transcript"
-      },
-      {
-       "source": "BBC World",
-       "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-       "titre": "Russia's claims of Burnham-Macron call 'a new low', say UK and France"
-      },
-      {
-       "source": "Le Grand Continent",
-       "url": "https://legrandcontinent.eu/fr/2026/12/04/a-partir-dun-faux-grossier-moscou-accuse-la-france-et-le-royaume-uni-de-vouloir-prolonger-la-guerre-en-ukraine/",
-       "titre": "À partir d’un faux grossier, Moscou accuse la France et le Royaume-Uni de vouloir prolonger la guerre en Ukraine"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-05|France and UK condemn Russian fake transcript as ambassadors summoned",
-     "fr": {
-      "titre": "La France et le Royaume-Uni dénoncent une retranscription russe falsifiée, les ambassadeurs convoqués",
-      "resume": "Paris et Londres ont balayé la retranscription d'un supposé entretien diplomatique diffusée par Moscou, y voyant une provocation grossièrement montée de toutes pièces. Les diplomaties française et britannique ont appelé la Russie à des négociations de paix crédibles plutôt qu'à des manœuvres de désinformation.",
-      "pays": [
-       "France",
-       "Royaume-Uni",
-       "Russie"
+       "France"
       ]
      }
     }
@@ -913,29 +877,35 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🚢",
-     "titre": "French Navy establishes SLAM-F naval drone flotilla in Brest",
-     "resume": "The French Navy stood up its Atlantic Naval Drone Flotilla alongside a Thales-built Shore Operation Centre in Brest. The unit will spearhead autonomous mine warfare operations utilising uncrewed surface and subsea systems.",
+     "emoji": "⚡",
+     "titre": "US Navy commander calls for Pentagon-wide directed-energy strategy",
+     "resume": "Admiral Daryl Caudle urged the US Department of Defense to establish an overarching directed-energy strategy to accelerate laser weapon adoption. Caudle stressed that coordinated investment is necessary to deploy scalable shipboard directed-energy defences.",
      "pourquoi": "",
      "pays": [
-      "France"
+      "United States"
      ],
-     "region": "Europe",
+     "region": "Americas",
      "rubrique": "tech",
      "liens": [
       {
-       "source": "Naval News",
-       "url": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
-       "titre": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest"
+       "source": "Breaking Defense",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzVWTG1jU3BqY1NEOWRRLTV5M2ZDRlNXb0FLQjBfM0hWVnFpb3NvUWppeUNYcHM4eC1weEVMRk1uNXVtUy1FT0lLYktaQm1rTE1VNUNCWmJkT2Y4NDdreVdndGkwQ2I3dmNWXy0wMVNuUm5rWWhnREV0ckMxdkQyTDB5YS02S1NZTHNqeU1hOHMyWWlnTTluY0ZTbXVtYjdZSGc4Yg?oc=5",
+       "titre": "Laser focused: Caudle urges Pentagon-wide directed energy strategy"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-05|French Navy establishes SLAM-F naval drone flotilla in Brest",
+     "visuel": {
+      "nom": "Daryl Caudle",
+      "description": "American admiral (born 1963)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ADM_Daryl_L._Caudle_%282%29.jpg/960px-ADM_Daryl_L._Caudle_%282%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Daryl_Caudle",
+      "type": "person"
+     },
+     "id": "2026-12-06|US Navy commander calls for Pentagon-wide directed-energy strategy",
      "fr": {
-      "titre": "La Marine nationale inaugure sa flottille de drones navals SLAM-F à Brest",
-      "resume": "La Marine nationale a mis sur pied sa Flottille de drones navals de l'Atlantique en liaison avec un centre d'opérations à terre développé par Thales à Brest. L'unité assurera la conduite des opérations de guerre des mines autonomes à l'aide de systèmes téléopérés de surface et sous-marins.",
+      "titre": "Un amiral de l'US Navy réclame une stratégie transverse du Pentagone sur les armes à énergie dirigée",
+      "resume": "L'amiral Daryl Caudle a appelé le département américain de la Défense à définir une doctrine globale relative à l'énergie dirigée afin d'accélérer l'adoption des armes laser. Selon lui, des investissements coordonnés sont indispensables pour déployer des systèmes défensifs évolutifs à bord des navires.",
       "pays": [
-       "France"
+       "États-Unis"
       ]
      }
     }
@@ -947,10 +917,10 @@
    "items": [
     {
      "suite": true,
-     "remplace": "2026-12-04|Nvidia Chief Admits AI Chip Smuggling to China During Senate Hearing",
+     "remplace": "2026-12-05|Nvidia delays quarterly filing amid probe into CEO Huang",
      "emoji": "📉",
-     "titre": "Nvidia delays quarterly filing amid probe into CEO Huang",
-     "resume": "Nvidia delayed its 10-Q filing after admitting internal control deficiencies and undisclosed executive relationships during a board investigation into CEO Jensen Huang. Lawmakers continue to examine allegations of AI chip smuggling into China.",
+     "titre": "Nvidia faces mounting legal and financial pressure after Senate testimony",
+     "resume": "Transcripts revealed Nvidia Chief Executive Jensen Huang deflected questions over 250 times regarding AI chip smuggling to China during closed-door Senate testimony. The company has delayed its quarterly SEC filing after admitting internal management weaknesses.",
      "pourquoi": "",
      "pays": [
       "United States",
@@ -960,24 +930,24 @@
      "rubrique": "economie",
      "liens": [
       {
+       "source": "The Straits Times",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVk5SHByUmZrSThxZm1aUXVNX2kwR0sxc1dKR1FRWkxpdi14QnpmTm1EeGdTaU9jRWI2T2V3WnBNaGNxTXhZbFYxQUdQWXF3QUlmdHI1S05tVk4wUE45Unh1Z2FnZEx6bDZZZFhDN29ncGhyWXVabFRIVWZZczhkQ1JQQlV5YVhJVjlianN6WlJGZF9iT3dOOUJaaG52MlBLcGNKWnFLRXdxb2wxRG4xY1MxeTExc1VRVmpkUXpVS3FjZm1ELUgxLURB?oc=5",
+       "titre": "Lawyers suing Nvidia seize ‘gold mine’ in Jensen Huang’s Senate testimony"
+      },
+      {
+       "source": "news.sbs.co.kr",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mczRYN1JaWkhtUnhIV25kSWJLT25lRzczLXkxMXEzZUlYQ184QnJKMDZfS2FwT0tGSWVZRmlPX2NRb0JZM0RoX3NZTGZ0NUUxQ21QeVFqYk1kdGFvWlJpbnl0UGxxWUNRbWlKUnBB?oc=5",
+       "titre": "\"Hardline Stance on China\" Emerges in U.S. Congress Over Nvidia... US-China Trade Truce Put to the Test"
+      },
+      {
+       "source": "毎日新聞",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqN2Z0TVRmRUVYQkg3WFVrbUhIQUNLblN5MTFSS1NmV21YemFZWG96WFlHQmZTUUg0NERnbGpqMmhCdXFCMXlDWnI4aXlWbWhYRVRtMXJWNGFYNnZpeVh3OEgyMmR6ZFRtUlg5UTVXeFlCdw?oc=5",
+       "titre": "Bill Emmott: Wrongdoing in Nvidia scandal is clear, but not the threat to US nat'l security"
+      },
+      {
        "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
-       "titre": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts"
-      },
-      {
-       "source": "Le Monde International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
-       "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang"
-      },
-      {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/nvidia-control-failures-jensen-huang-6606291",
-       "titre": "Nvidia admits control failures as Trump defends Jensen Huang"
-      },
-      {
-       "source": "Japan Times",
-       "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
-       "titre": "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices"
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+       "titre": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO"
       }
      ],
      "visuel": {
@@ -987,10 +957,10 @@
       "page": "https://en.wikipedia.org/wiki/Jensen_Huang",
       "type": "person"
      },
-     "id": "2026-12-05|Nvidia delays quarterly filing amid probe into CEO Huang",
+     "id": "2026-12-06|Nvidia faces mounting legal and financial pressure after Senate testimony",
      "fr": {
-      "titre": "Nvidia diffère ses déclarations trimestrielles sur fond d'enquête interne visant Jensen Huang",
-      "resume": "Nvidia a retardé le dépôt de son rapport financier 10-Q après avoir reconnu des failles de contrôle interne et des relations d'affaires non divulguées, ciblées par une enquête du conseil d'administration sur son directeur général, Jensen Huang. Les parlementaires américains poursuivent par ailleurs leurs investigations sur des soupçons de contournement d'embargo sur les puces d'IA vers la Chine.",
+      "titre": "Nvidia sous pression juridique et financière accrue après son audition au Sénat",
+      "resume": "Les retranscriptions révèlent que le PDG de Nvidia, Jensen Huang, a éludé plus de 250 questions relatives à la contrebande de puces d'IA vers la Chine lors d'une audition à huis clos au Sénat. Le groupe a reporté le dépôt de ses comptes trimestriels auprès de la SEC après avoir admis des faiblesses de gouvernance interne.",
       "pays": [
        "États-Unis",
        "Chine"
@@ -1002,92 +972,87 @@
  ],
  "a_surveiller": [
   {
-   "quand": "December 6 to 8",
-   "quoi": "Singapore President Tharman Shanmugaratnam makes state visit to Oman",
+   "quand": "December 6",
+   "quoi": "Constitutional deadline for Gadi Eisenkot to present an Israeli governing coalition",
    "liens": [
     {
-     "source": "CNA Singapour",
-     "url": "https://www.channelnewsasia.com/singapore/president-tharman-oman-state-visit-6606426",
-     "titre": "President Tharman to make state visit to Oman from Dec 6 to 8"
-    },
-    {
-     "source": "Straits Times Singapour",
-     "url": "https://www.straitstimes.com/singapore/president-tharman-to-visit-oman-from-dec-6-to-8",
-     "titre": "President Tharman to visit Oman from Dec 6 to 8"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+     "titre": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal"
     }
    ]
   },
   {
-   "quand": "December 10",
-   "quoi": "Nvidia CEO Jensen Huang appears before US House Intelligence Committee in closed session",
+   "quand": "December 7",
+   "quoi": "Court appearance in Ipoh for three teachers charged over Malaysian SPM examination leaks",
    "liens": [
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
-     "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang"
-    },
     {
      "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10",
-     "titre": "Nvidia's Huang to appear before US House intelligence panel on December 10"
+     "url": "https://www.straitstimes.com/asia/se-asia/three-teachers-to-be-charged-in-ipoh-on-dec-7-over-2026-spm-paper-leak",
+     "titre": "Three teachers to be charged in Ipoh on Dec 7 over 2026 SPM paper leak"
     }
    ]
   },
   {
-   "quand": "Mid-December",
-   "quoi": "G20 leaders assemble in Florida for annual summit hosted by Donald Trump",
+   "quand": "December 9",
+   "quoi": "Opening of online registration for Taiwan's expanded 2027 military reservist call-ups",
    "liens": [
     {
-     "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
-     "titre": "Putin set to skip Trump-hosted G20 summit in Florida"
+     "source": "經濟日報",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93NFFwb0lzWXlIQUFTWFd2QUdBNl9GV3M4VFNoOWRyVFFZcGxnM2ZZVEtKVkhCV2VOd3U5RjhRazRGZGVMMDVTR3lIc2xDWkh5dXVfcUhwLTlpQ0ZlNnhN0gFfQVVfeXFMT3c0UXBvSXNZeUhBQVNYV3ZBR0E2X0ZXczhUU2g5ZHJUUVlwbGczZllUS0pWSEJXZU53dTlGOFFrNEZkZUwwNVNHeUhzbENaSHl1dV9xSHAtOWlDRmU2eE0?oc=5",
+     "titre": "國防部：明年教召12/9開放上網查詢 無試行20天規劃"
     },
     {
-     "source": "CNA Monde",
-     "url": "https://www.channelnewsasia.com/world/putin-trump-g20-talks-florida-6605391",
-     "titre": "Putin not expected to attend G20 talks in Florida: Trump"
+     "source": "中央社 CNA",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YODF4aEV5bGxYWkdiUkFLRTFIeDRpV2dvTVdQNFBkRkkwbllmOHdkcnVWVTc4ZXpGRUhNR3M4UExIRm5SN3I4MGNCVWFkWXE4aU4yeXpPT19HVVRQYk5Z?oc=5",
+     "titre": "國防部：明年教召12/9開放上網查詢無試行20天規劃| 政治"
+    },
+    {
+     "source": "UDN",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1peUZhWXRhX3RVTGxLQk0zVUh4aHJ4SkU4bDV1NldkejA2blAyYlVrZjN2WW1lZlRpOTJScDhHaFFTVDlNdFR3UVlyN1JRYXRDNFHSAVdBVV95cUxObDdSUTlGVmxvZG0wSW1WakRpSkZrRFNRb2I1TEVHVld0YW5WdmRZem9QV1hHb3kwdDk1azlKVlVNYWxCbG5wNVZDYXN3aTd0UEdfbVdEck0?oc=5",
+     "titre": "獨／面對中共「戴維斯窗口」 國防部證實明年擴大教召"
     }
    ]
   },
   {
-   "quand": "January 15",
-   "quoi": "AirAsia introduces mandatory carbon surcharges across international flight network",
+   "quand": "January 11 to 18, 2027",
+   "quoi": "Rescheduled examination dates for leaked Malaysian SPM secondary papers",
    "liens": [
     {
-     "source": "CNA Asie",
-     "url": "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421",
-     "titre": "Malaysia's AirAsia to add carbon surcharge on international routes"
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/se-asia/malaysia-exam-leaks-dates-for-spm-paper-re-sits-set-for-jan-11-to-18-2027",
+     "titre": "Malaysia exam leaks: Dates for SPM paper re-sits set for Jan 11 to 18, 2027"
     }
    ]
   }
  ],
  "hebdo": null,
  "stats": {
-  "articles": 456,
+  "articles": 313,
   "sources": 53
  },
  "fr": {
   "accroche": [
-   "Crash d'un F-16 américain près du détroit d'Ormuz sur fond d'inquiétudes relatives à un tir de missile",
-   "La Chine teste un intercepteur antimissile spatial tiré depuis un satellite orbital",
-   "Singapour et la Malaisie signent un accord frontalier maritime lors d'une retraite de leurs dirigeants"
+   "L'US Pacific Command révèle un tir d'interception d'un missile audacieux depuis l'espace mené par la Chine",
+   "Le pilote d'un F-16 américain abattu secouru alors que les tensions s'enflamment dans le Golfe et en mer Rouge",
+   "Les frappes aériennes russes pilonnent les infrastructures ukrainiennes, le barrage de Kaniv visé"
   ],
   "a_surveiller": [
    {
-    "quand": "Du 6 au 8 décembre",
-    "quoi": "Le président singapourien Tharman Shanmugaratnam en visite d'État à Oman"
+    "quand": "6 décembre",
+    "quoi": "Date limite constitutionnelle pour Gadi Eisenkot pour présenter un gouvernement de coalition israélien"
    },
    {
-    "quand": "10 décembre",
-    "quoi": "Le PDG de Nvidia Jensen Huang auditionné à huis clos par la commission du renseignement de la Chambre américaine"
+    "quand": "7 décembre",
+    "quoi": "Comparution à Ipoh de trois enseignants inculpés pour des fuites lors des examens du SPM malaisien"
    },
    {
-    "quand": "Mi-décembre",
-    "quoi": "Les dirigeants du G20 réunis en Floride pour le sommet annuel présidé par Donald Trump"
+    "quand": "9 décembre",
+    "quoi": "Ouverture des inscriptions en ligne pour l'élargissement de la conscription des réservistes taïwanais de 2027"
    },
    {
-    "quand": "15 janvier",
-    "quoi": "AirAsia met en place une surcharge carbone obligatoire sur l'ensemble de son réseau international"
+    "quand": "11 au 18 janvier 2027",
+    "quoi": "Nouvelles dates retenues pour les épreuves secondaires du SPM malaisien ayant fuité"
    }
   ]
  }
