@@ -1,222 +1,183 @@
 {
- "date": "2026-12-08",
- "date_label": "Tuesday, December 8, 2026",
- "genere_le": "2026-12-08T15:55:24+08:00",
+ "date": "2026-12-09",
+ "date_label": "Wednesday, December 9, 2026",
+ "genere_le": "2026-12-09T15:13:57+08:00",
  "mode": "ia",
- "modele": "gemini-3.5-flash-lite",
+ "modele": "gemini-flash-latest",
  "accroche": [
-  "Australia arrests Sydney accountant accused of spying for China",
-  "Gadi Eisenkot forms Israeli coalition government to replace Netanyahu",
-  "Airbus faces record 161 December aircraft deliveries to meet target"
+  "Houthi missile damages Riyadh tower as US intensifies Iranian oil sanctions",
+  "AfD forms Germany's first post-war far-right state government in Saxony-Anhalt",
+  "US indicts executive over Singapore-linked Nvidia AI chip smuggling to China"
  ],
  "essentiel": [
   {
    "suite": true,
-   "remplace": "2026-12-07|Eisenkot agrees coalition to oust Netanyahu in Israel",
-   "emoji": "🛡️",
-   "titre": "Eisenkot forms coalition",
-   "resume": "Israeli opposition leader Gadi Eisenkot announced he has formed an emergency minority government. The coalition aims to replace Prime Minister Benjamin Netanyahu.",
+   "remplace": "2026-12-08|Saudi air defences intercept Houthi ballistic missile over Riyadh",
+   "emoji": "🚀",
+   "titre": "Houthi missile damages Riyadh Kingdom Tower",
+   "resume": "A Houthi strike damaged the iconic Kingdom Tower in Riyadh, injuring 13 people. Saudi air defences also intercepted ballistic missiles, while Washington announced intensified sanctions targeting Iranian oil shipping.",
    "pourquoi": "",
    "pays": [
-    "Israel"
+    "Saudi Arabia",
+    "Yemen",
+    "Iran",
+    "United States"
    ],
    "region": "Middle East",
    "rubrique": "moyen_orient",
    "liens": [
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5",
-     "titre": "Israel's Eisenkot seeks to expand support after announcing new government"
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdVlDVFJmSWMwblZfQkFUcENjMmdNdHNac0ZOYmJrNS1ScWhyMHRhSGxKTkJGRlQyOXJaVVlXZ1YyTkd6RU5INnhPSUQ5TDJITE1DaFBCQ3dWUlEtR210OUluRExTaFV1ZHRnbHdjNNIBdEFVX3lxTE1qUGQ3MkVrOTk4aVVxVDU2b0lUM0hud3ZpeW5wbWNCRFVvUHlyWmw1d2dObE8xQU9kb19KS1FNbTE2TDRnMEVPbDI2Q3dqdDZELTZZVkhBR0FDQm01MmJFWWhoNTAzU3djTHN6Z3Fkbk9BNDN2?oc=5",
+     "titre": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions"
     },
     {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfX29BUFJaZWhDaEczLU5kYVFJY3dPbFF3YUZxckhLNnJVd3pjQnF1WEtVUXkxMG5XSFpuSklUX0FjRjhOMlA2ZHMtbjJ4WWhYN1M1c1RNWFNhU0U?oc=5",
-     "titre": "Israel election: Eisenkot says he has formed a government to replace Netanyahu as Israeli PM"
-    }
-   ],
-   "visuel": {
-    "nom": "Gadi Eisenkot",
-    "description": "Israeli general and politician (born 1960)",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
-    "page": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-    "type": "person"
-   },
-   "id": "2026-12-08|Eisenkot forms coalition",
-   "fr": {
-    "titre": "Eisenkot forme une coalition",
-    "resume": "Le chef de l'opposition israélienne Gadi Eisenkot a annoncé avoir formé un gouvernement minoritaire d'urgence. Cette coalition vise à remplacer le Premier ministre Benyamin Netanyahou.",
-    "pays": [
-     "Israël"
-    ]
-   }
-  },
-  {
-   "suite": false,
-   "remplace": null,
-   "emoji": "🕵️",
-   "titre": "Sydney accountant arrested for espionage",
-   "resume": "Australian federal police arrested and charged a 40-year-old Sydney accountant accused of spying for China. He allegedly hired a private investigator to collect data on a Hong Kong democracy activist.",
-   "pourquoi": "",
-   "pays": [
-    "Australia",
-    "China"
-   ],
-   "region": "Oceania",
-   "rubrique": "asie",
-   "liens": [
-    {
-     "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/how-australias-investigation-into-an-accountant-accused-of-spying-for-china-unfolded",
-     "titre": "How Australia's investigation into an accountant accused of spying for China unfolded"
+     "source": "Tempo.co English",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHRKNk1Ja2NFMFhGLURINDlHTTZFNURYQTJJVzNfaHMxSU9FN2g1QjFpX1dUclBnSjhtMTZ2RlRaMWw0b1ZEOG1MT282aVR3MlBkUUprZllsS0k3ZkxuNGRUMUd4S0RkN2tkOHJ1VmxueTJnUG9YYmJtZzNaT3NJemdRRmJsNXdtMkk0cHJ4alN3NlZNWU5BREtRSDAyZmxGcHc?oc=5",
+     "titre": "Houthis Hit Saudi Arabia's Iconic Kingdom Tower, 13 Injuries Reported"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
-     "titre": "Australian man arrested on suspicion of spying for China"
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/",
+     "titre": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark"
     },
     {
-     "source": "BBC Asia",
-     "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
-     "titre": "Australia police arrest accountant accused of spying for China"
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/houthis-hit-saudi-landmark-after-warning",
+     "titre": "Houthis hit Saudi landmark after warning"
     }
    ],
    "visuel": null,
-   "id": "2026-12-08|Sydney accountant arrested for espionage",
+   "id": "2026-12-09|Houthi missile damages Riyadh Kingdom Tower",
    "fr": {
-    "titre": "Un comptable de Sydney arrêté pour espionnage",
-    "resume": "La police fédérale australienne a arrêté et inculpé un comptable de Sydney âgé de 40 ans, accusé d'espionnage au profit de la Chine. Il aurait engagé un détective privé pour recueillir des données sur un militant pro-démocratie de Hong Kong.",
+    "titre": "Un missile houthi endommage la Kingdom Tower de Riyad",
+    "resume": "Une frappe houthie a endommagé l'emblématique Kingdom Tower à Riyad, faisant 13 blessés. La défense antiaérienne saoudienne a également intercepté des missiles balistiques, tandis que Washington a annoncé un durcissement des sanctions ciblant le transport maritime de pétrole iranien.",
     "pays": [
-     "Australie",
-     "Chine"
-    ]
-   }
-  },
-  {
-   "suite": false,
-   "remplace": null,
-   "emoji": "✈️",
-   "titre": "Airbus faces record December delivery sprint",
-   "resume": "Airbus delivered 88 aircraft in November, leaving the planemaker needing a record 161 deliveries in December to achieve its full-year target.",
-   "pourquoi": "",
-   "pays": [
-    "France"
-   ],
-   "region": "Europe",
-   "rubrique": "airbus",
-   "liens": [
-    {
-     "source": "AeroTime",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GOW51SlU0dDE2Wmc3RzdPNjR4TWtFRTVOM2x0aUJ5cWtoaXRFWnIzMGhlbTg2RUViNnlncmphYU5OSlIzVG9ETFdEbmYyTnhCcVZiVFlyTWhUNzRUYWJYUDhselFYZzdPT3RRNncwSGEwTEFTeXNPNUJhbm95d9IBgwFBVV95cUxPWFFWX1pnaUVLRGgxV29xZWZWOGlZaXdwZms1X1BiR3RGMkhzTWhkME40UUlLVXMwTkVEUnBkTGx1QVE4QjI4TE9uc0ZWUGMxaFJVeHNkYUp3cnlMZ2dwNUlRRGZoWVdvRUdQZlhLZEJqcklkNDVqRjBmUmdtT292b0FsRQ?oc=5",
-     "titre": "Airbus needs a record 161 deliveries in December to hit year-end target"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzFYTmU0akcxMmdXaGVIcWc3eV8yYUd4QjlRb1ZDTU94VGFRMUVuMURUR2NsQjkwWTlnNG41bXdackJEZERzOEg0OURHWm9RMjBqdy12VnN6OHFSQVllUmVTWXFOYktqSFJfMFlIalRqX2NFbXRycDBZcjdpaDk0NWRzUWk5OTNkdnpiXzJfVGZRUjJScGpTekVOa0hCME9YeW5UblZrRkxrVWFzelZTSVJZTkw5STRfUzdMMnRvVHFrNG1yWHVkVA?oc=5",
-     "titre": "Airbus delivers 88 aircraft in November, facing record year-end sprint"
-    },
-    {
-     "source": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTkc2Q2lBUXVnTWhiNWNTQ2tYb3NJZ1pnYUlkaUliQl9CUWh0RktEVncxMU1YRTB5V3ppeWdIUEVGZXZlSFhmT3lpSEZEeGtTdmh0WmZsMmstRzkwQmo0SWVyVElmZ1Z3YnVFZ005Sy1lN2VOa196SE1mcWdqQ3FhYXZOZzJlTUo3cXhfdUVhVVlYUkZRR0hHdkNkRDVvODN1RGh3b3dlckN2ZFZCdkZ0MEE1cVZsVUw4?oc=5",
-     "titre": "Airbus Needs to Break Aircraft Delivery Record to Meet 2026 Target"
-    }
-   ],
-   "visuel": null,
-   "id": "2026-12-08|Airbus faces record December delivery sprint",
-   "fr": {
-    "titre": "Airbus confronté à un sprint de livraisons record en décembre",
-    "resume": "Airbus a livré 88 appareils en novembre, ce qui contraint le constructeur aéronautique à réaliser un record de 161 livraisons en décembre pour atteindre son objectif annuel.",
-    "pays": [
-     "France"
-    ]
-   }
-  },
-  {
-   "suite": false,
-   "remplace": null,
-   "emoji": "⚠️",
-   "titre": "Zelenskyy visits UK as Stoltenberg warns on Russia",
-   "resume": "Ukrainian President Volodymyr Zelenskyy visited the UK to secure additional long-range missiles. NATO Secretary General Mark Rutte noted that Russian troop deaths have reached 700,000.",
-   "pourquoi": "",
-   "pays": [
-    "Ukraine",
-    "United Kingdom",
-    "Russia"
-   ],
-   "region": "Russia-Ukraine",
-   "rubrique": "ukraine",
-   "liens": [
-    {
-     "source": "NBC News",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdWx4b1VQejNEVFEtWHNCSVhNMTJ6bHh3YkdwSXhrbUFqNFVBQ1RXZE1GZUFodEJNaFdjSXZPQzllZ1M5QkdkSFZHVW85WmY0MXcwVkI1b2M2QmxibFB5M1RyRTRXeWFacXMweEpiSjJOVEkyeVRWUjVaYmNnbkhXQkpmdW9RQmlRQ19Oel9pZGptdHMxdEJKQTNiYWdyOUEybmJSRWJMUFA0UWcxVG9Za2UydGc1VmFRdVdmeS1GNHNZeVFJ?oc=5",
-     "titre": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits"
-    },
-    {
-     "source": "France 24",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORVJnNlh4NURva0FnZTBtSmFSSHg5RWUzcExSXzZFemNsQVRydEFlclkxN1dsT2hpMTk5dVZpOVpHdHY4WTczVWM5YUU1SERCWmc2UUZCY0hWZVFobGZaNENiWklCc3hXS29aSUJ0em8zcWJjNVI2UGljVmliZjNDTkxYWjgyTURhSzNPaVg0TGFoTHp2aEcwcmF3cE1aSWZ3djlaU1YxWkp3UDVYM3FCNUt2OE45d1MyV1pEV0IweWcxZw?oc=5",
-     "titre": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles"
-    },
-    {
-     "source": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjVvX3JIdG1NWmpvQzVNSkdIVGZ5SklrYnp6d3dadlg0b0pWN283OHBOSWpGREtlajJUZFZoWHpCRHBkdUZvc1BYSktMVjJXMlRKR2NHMWJvUWROaTBOekZ6cEtuYWF3eDZZM3E4bklnNWRpdmJjZFRFM19zWnZGU3RxXzJjV1pUcE5qa25VbWJuTXFuc25mcUNuZW1pdzBZdkxQOGI1QkdpU0VOSkg2YmNBbWc?oc=5",
-     "titre": "Russian Death Toll in Ukraine Reaches 700,000, NATO’s Rutte Says"
-    }
-   ],
-   "visuel": {
-    "nom": "Volodymyr Zelenskyy",
-    "description": "President of Ukraine since 2019",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
-    "page": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
-    "type": "person"
-   },
-   "id": "2026-12-08|Zelenskyy visits UK as Stoltenberg warns on Russia",
-   "fr": {
-    "titre": "Zelensky en visite au Royaume-Uni alors que Stoltenberg met en garde contre la Russie",
-    "resume": "Le président ukrainien Volodymyr Zelensky s'est rendu au Royaume-Uni pour obtenir des missiles à longue portée supplémentaires. Le secrétaire général de l'OTAN, Mark Rutte, a souligné que les pertes humaines dans les rangs de l'armée russe avaient atteint 700 000 morts.",
-    "pays": [
-     "Ukraine",
-     "Royaume-Uni",
-     "Russie"
+     "Arabie saoudite",
+     "Yémen",
+     "Iran",
+     "États-Unis"
     ]
    }
   },
   {
    "suite": true,
-   "remplace": "2026-12-05|Nvidia delays quarterly filing amid probe into CEO Huang",
-   "emoji": "💻",
-   "titre": "Nvidia export control revelations in US Congress",
-   "resume": "Transcripts from US congressional hearings revealed details on Nvidia's vetting of customers and export control compliance. Lawmakers pressed executives over compliance regarding chip shipments to China.",
+   "remplace": "2026-12-08|Far-right AfD poised for historic regional government win",
+   "emoji": "🗳️",
+   "titre": "AfD forms Germany's first post-war far-right state government",
+   "resume": "Ulrich Siegmund was sworn in as minister-president of Saxony-Anhalt with cross-party backing. The appointment marks the first time a far-right party has taken power in a German state since World War Two.",
+   "pourquoi": "",
+   "pays": [
+    "Germany"
+   ],
+   "region": "Europe",
+   "rubrique": "elections",
+   "liens": [
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/ulrich-siegmund-afd-germany/",
+     "titre": "Ulrich Siegmund, smiling face of the AfD, set for power in German state"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+     "titre": "AfD to lead Germany's first far-right state government since World War Two"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/allemagne-pour-son-nouveau-gouvernement-d-extreme-droite-en-saxe-anhalt-le-dirigeant-de-l-afd-ulrich-siegmund-choisit-exclusivement-des-hommes_6819556_3210.html",
+     "titre": "Allemagne : pour son nouveau gouvernement d’extrême droite en Saxe-Anhalt, le dirigeant de l’AfD, Ulrich Siegmund, choisit exclusivement des hommes"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+     "titre": "Far right takes power in German state for first time since World War Two"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-09|AfD forms Germany's first post-war far-right state government",
+   "fr": {
+    "titre": "L'AfD forme le premier gouvernement régional d'extrême droite en Allemagne depuis l'après-guerre",
+    "resume": "Ulrich Siegmund a prêté serment comme ministre-président de Saxe-Anhalt avec un soutien transpartisan. Cette nomination marque la première accession au pouvoir d'un parti d'extrême droite dans un Land allemand depuis la Seconde Guerre mondiale.",
+    "pays": [
+     "Allemagne"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-08|Nvidia export control revelations in US Congress",
+   "emoji": "⚖️",
+   "titre": "US charges executive over illicit Nvidia chip exports to China",
+   "resume": "US prosecutors indicted a Chinese executive for smuggling advanced Nvidia processors into China using Singapore-based Megaspeed. The indictment alleges corporate front schemes to circumvent American export controls on artificial intelligence hardware.",
    "pourquoi": "",
    "pays": [
     "United States",
+    "Singapore",
     "China"
    ],
    "region": "Americas",
    "rubrique": "economie",
    "liens": [
     {
-     "source": "CNA Monde",
-     "url": "https://www.channelnewsasia.com/business/nvidia-lawyer-megaspeed-no-red-flags-customer-review-6625441",
-     "titre": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+     "titre": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-     "titre": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter"
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
+     "titre": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine"
     },
     {
-     "source": "CBS News",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTB1U1RaMWlCS255RThreUdhRWEyejRiNzZFcnVFOHVyTkZtOV9PV2w2dmtsT0RHRllGV0N4NHc3TWItN1dDRUJwYW9ldGM4SmxfUk1zdVFvUl9pOTE2WUwwWGFONnRtNDJwRV9xaTlQWVl2cFFuSU96Uk1Ka2pPemVIeHl1a3pJTXlVdGlPbG1VSWZuV2dpdlBGVGZfV3JkQ1ZaVHRqbHV2RlVNS05ERQ?oc=5",
-     "titre": "Nvidia had “secret agreement” with China to help evade U.S. export controls"
+     "source": "CNA Asie",
+     "url": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-charges-sam-shao-shuwei-6642001",
+     "titre": "Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "titre": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
     }
    ],
    "visuel": null,
-   "id": "2026-12-08|Nvidia export control revelations in US Congress",
+   "id": "2026-12-09|US charges executive over illicit Nvidia chip exports to China",
    "fr": {
-    "titre": "Révélations au Congrès américain sur le contrôle des exportations de Nvidia",
-    "resume": "Des comptes-rendus d'auditions au Congrès américain ont révélé des détails sur les procédures de vérification des clients de Nvidia et son respect du contrôle des exportations. Les parlementaires ont pressé les dirigeants de l'entreprise sur le respect des règles concernant les livraisons de puces vers la Chine.",
+    "titre": "Les États-Unis inculpent un dirigeant pour exportation illicite de puces Nvidia vers la Chine",
+    "resume": "La justice américaine a inculpé un dirigeant chinois accusé d'avoir exporté clandestinement en Chine des processeurs Nvidia de pointe via la société singapourienne Megaspeed. L'acte d'accusation met au jour des montages de sociétés écrans destinés à contourner les contrôles américains à l'exportation sur le matériel d'intelligence artificielle.",
     "pays": [
      "États-Unis",
+     "Singapour",
      "Chine"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "🚢",
+   "titre": "South Korea greenlights Jangbogo-N nuclear submarine acquisition strategy",
+   "resume": "South Korea's DAPA approved the Basic Acquisition Strategy for the Jangbogo-N nuclear-powered submarine programme. The project targets an initial launch in 2027 and operational commissioning in the late 2030s.",
+   "pourquoi": "",
+   "pays": [
+    "South Korea"
+   ],
+   "region": "North-East Asia",
+   "rubrique": "asie",
+   "liens": [
+    {
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
+     "titre": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-09|South Korea greenlights Jangbogo-N nuclear submarine acquisition strategy",
+   "fr": {
+    "titre": "La Corée du Sud valide la stratégie d'acquisition du sous-marin nucléaire Jangbogo-N",
+    "resume": "La DAPA sud-coréenne a approuvé la stratégie d'acquisition de base du programme de sous-marins à propulsion nucléaire Jangbogo-N. Le calendrier prévoit un premier lancement en 2027 et une admission au service actif à la fin des années 2030.",
+    "pays": [
+     "Corée du Sud"
     ]
    }
   }
@@ -229,9 +190,47 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🚁",
-     "titre": "Airbus Helicopters praises autonomous H145",
-     "resume": "Airbus Helicopters reported positive results following the maiden flight of its autonomous H145 demonstrator. The milestone advances the company's uncrewed flight control roadmap.",
+     "emoji": "📝",
+     "titre": "flydubai formalises firm order for 150 Airbus A321neos",
+     "resume": "flydubai converted a Dubai Airshow memorandum of understanding into a firm contract for 150 A321neo aircraft. The deal significantly strengthens Airbus's single-aisle backlog in the Middle East.",
+     "pourquoi": "",
+     "pays": [
+      "United Arab Emirates",
+      "France",
+      "Germany"
+     ],
+     "region": "Middle East",
+     "rubrique": "airbus",
+     "liens": [
+      {
+       "source": "AeroTime",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCOXRKMVRXRzlNaWtlaVhib1hOLU80QVo5bF9RR2prNV9QdTZkQVBlcGF0Z2ptZk4wQzU1VFBRVlRNdnVwMGxSMkgwMHhFMkNncnFRNzRJRDFxYnVqTFBoUjNrUEFSM1RqVFVRdHB5d1NaQTg0NVRDYmRzNVbSAYIBQVVfeXFMTzdnZ2F2MXB5enJmQUVuNkU0N3ZYOHZTMUphY1lvNmZ3TTBJbW5tZ1VDcXdMalRoM2RwMzVJak05Mk4wa0cydS1SNFdqU2d4SHp6cktGX0dmOGhnbkVfSWxXSjlrZkN3WkEwT01JdDRhS0RLZk90WFVrYnN5b1RGZTd2dw?oc=5",
+       "titre": "flydubai formalizes Dubai Airshow MoU with 150 Airbus A321neo order"
+      },
+      {
+       "source": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZzJjU3VUQ2xzNnIwMHNIaVFkM05JNGFmalRIYUV0UGZPTjd3M19jYjV6VFcxN00wNnJWQ0ZFYjNWU2dLR043S0ZUQTVLWkRidVE5SDNVZHIxb19PYjlIeFV3OGpzWGtSZ1I5N01TTWJsTFhSSExnbHVwVkFENmVnQjY0cUJoNWUtdE1EdGw3djJOdnVTcVFEOHpkaWRRbmhhRFdraWJ3TXNvRFRMRUVhSmlwY3U2VXNPVGJnREtKdkJEd1ZhTWJFaFhjM2ZyX1JsSm1oUGpETXM?oc=5",
+       "titre": "Airbus décroche une commande ferme de 150 A321neo auprès de flydubai"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-09|flydubai formalises firm order for 150 Airbus A321neos",
+     "fr": {
+      "titre": "flydubai formalise une commande ferme de 150 Airbus A321neo",
+      "resume": "flydubai a transformé le protocole d'accord signé lors du Dubaï Airshow en commande ferme pour 150 A321neo. Ce contrat conforte nettement le carnet de commandes monocouloir d'Airbus au Moyen-Orient.",
+      "pays": [
+       "Émirats arabes unis",
+       "France",
+       "Allemagne"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Airbus adapts Tiger attack helicopter for counter-drone missions",
+     "resume": "Airbus has integrated new counter-drone mission capabilities onto the Tiger combat helicopter. The upgrade allows flight crews to detect, track, and engage hostile uncrewed aerial systems in tactical airspace.",
      "pourquoi": "",
      "pays": [
       "France",
@@ -241,61 +240,25 @@
      "rubrique": "airbus",
      "liens": [
       {
-       "source": "FlightGlobal",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2xfRmJfX2xKNlVWWkNsOGFzbUx2eHdOb1FTWmxtWHdrZ0tjUHRJR21ObkpTMFJYRi12bWI0eXBYNHo0SXllaXNOdW42SW9CU0tqNk9PNXpocUxyeDg2ckZaTXRWUXhGWUN1VVZJVGg0X2lkUzRsemZZbXRNbzdTQWNLTGdLUy1tUklyNVBSVVhGQUtVQVVyZTJMbl9HVkhXbkpMVi16QVRrNTRQTkF0bnRzVTFjN0dQRmZGWTQ5aw?oc=5",
-       "titre": "Airbus Helicopters praises autonomous H145 after ‘positive’ first flight"
+       "source": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSEgydFRyeDZkQTdDcDRDRXN0bmNhTHlKdEtvNUFWRjBaRmlZTWZpWExsNzJQZjJHTXdhYjBRSlZDRFpVQklGZkVmZjhHZDZqcEl1dlBlaDA5QkdOOXkyUWUwbGo0Y1pUZ3BzUjg3eHZjU09uR2VwRGZuZDZIbmhGbFdJVXFOcXZEM1ZTRF9wZDd4aGpQTjdQZ3E5QWo5WUVwbTg3SVFzTWlhNThPUUVV?oc=5",
+       "titre": "A new counter-drone mission for the Airbus Tiger helicopter"
       }
      ],
      "visuel": {
-      "nom": "Eurocopter EC145",
-      "description": "Twin-engine light utility helicopter",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Stanford_EC145.jpg/960px-Stanford_EC145.jpg",
-      "page": "https://en.wikipedia.org/wiki/Eurocopter_EC145",
+      "nom": "Eurocopter Tiger",
+      "description": "European attack helicopter",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/20170810034242%21Eurocopter_EC-665_Tiger_UHT%2C_Germany_-_Army_AN1547188_%282%29.jpg/960px-20170810034242%21Eurocopter_EC-665_Tiger_UHT%2C_Germany_-_Army_AN1547188_%282%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Eurocopter_Tiger",
       "type": "platform"
      },
-     "id": "2026-12-08|Airbus Helicopters praises autonomous H145",
+     "id": "2026-12-09|Airbus adapts Tiger attack helicopter for counter-drone missions",
      "fr": {
-      "titre": "Airbus Helicopters salue les performances du H145 autonome",
-      "resume": "Airbus Helicopters a fait part de résultats positifs après le vol inaugural de son démonstrateur H145 autonome. Cette étape fait progresser la feuille de route de l'entreprise en matière de commandes de vol sans pilote.",
+      "titre": "Airbus adapte l'hélicoptère d'attaque Tigre aux missions de lutte antidrone",
+      "resume": "Airbus a intégré de nouvelles capacités de lutte antidrone sur l'hélicoptère de combat Tigre. Cette modernisation permet aux équipages de détecter, poursuivre et engager des systèmes aériens sans pilote hostiles dans l'espace aérien tactique.",
       "pays": [
        "France",
        "Allemagne"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "📦",
-     "titre": "Satair expands Guangzhou parts footprint",
-     "resume": "Airbus subsidiary Satair is expanding its footprint in China by establishing a new logistics centre in Guangzhou. The facility will broaden regional support capabilities.",
-     "pourquoi": "",
-     "pays": [
-      "France",
-      "China"
-     ],
-     "region": "Global",
-     "rubrique": "airbus",
-     "liens": [
-      {
-       "source": "Airbus",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSkdwSmpUejItYklWeTBBd3FRX0kwWGcwcVZNXzR2UmJxZHp3QmU3NXZCX3h4ZGg5M0xsWjJJVmpVSDBtaERPU20zaEFZN2dJY2U5WmlXbThPd29pS3k2YTRVSHd4SlJRYktQTlFubGI5QzFTQUV0UnkwdEZ4c0NkMklUTHpnTWtYQkhZbGZ6STlIS3FqV3lIYmF1UURxR2xNRGQ2d2p3WHE2bmhiRS1sc0tucDFqTEtPUXdjSE5jY3U0dVJubnVaVA?oc=5",
-       "titre": "Satair to expand China footprint with new logistics centre in Guangzhou"
-      },
-      {
-       "source": "Aviation Week",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWxlcDBfa2F1YU9Jd3J4VlpveDl2ZHFLYnUycXFSalJzSXBsTnFyTElaSTdoMFZ1c0dTdEg1MUtYRFQzZEcyN0cwbWIzdmxGY09fQjdMclFxZ0hvZUN1Uzhyb1VoOTBSQ3NkVnl4MzlMdG02NFpnNEczMUxid0ktUEQtTmRNWVV3c0tjSnJpZ09DRnBnMkpiOW9QUDdfZV9UbjJWdGs3RkI?oc=5",
-       "titre": "Satair To Expand Guangzhou Parts Footprint, Broadens Gameco Support"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-08|Satair expands Guangzhou parts footprint",
-     "fr": {
-      "titre": "Satair renforce sa présence dans les pièces détachées à Guangzhou",
-      "resume": "Satair, filiale d'Airbus, développe sa présence en Chine avec l'implantation d'un nouveau centre logistique à Guangzhou. Ce site renforcera ses capacités de soutien régional.",
-      "pays": [
-       "France",
-       "Chine"
       ]
      }
     }
@@ -304,37 +267,7 @@
   {
    "id": "monde",
    "titre": "World",
-   "items": [
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🏛️",
-     "titre": "UN Security Council holds 11th poll for next chief",
-     "resume": "Diplomats confirmed the UN Security Council will conduct its eleventh informal poll to select the next secretary-general. Emirati candidate Lana Nusseibeh has gained momentum in recent rounds.",
-     "pourquoi": "",
-     "pays": [
-      "United Arab Emirates"
-     ],
-     "region": "Global",
-     "rubrique": "monde",
-     "liens": [
-      {
-       "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/security-council-plans-11th-poll-effort-agree-new-un-chief",
-       "titre": "Security Council plans 11th poll in effort to agree on new UN chief"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-08|UN Security Council holds 11th poll for next chief",
-     "fr": {
-      "titre": "Le Conseil de sécurité de l'ONU procède à un 11e vote pour le prochain secrétaire général",
-      "resume": "Des diplomates ont confirmé que le Conseil de sécurité de l'ONU procéderait à un onzième vote informel pour désigner le prochain secrétaire général. La candidate émiratie Lana Nusseibeh a gagné du terrain lors des derniers tours.",
-      "pays": [
-       "Émirats arabes unis"
-      ]
-     }
-    }
-   ]
+   "items": []
   },
   {
    "id": "asie",
@@ -343,157 +276,38 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🚢",
-     "titre": "Australia orders locally produced Naval Strike Missiles",
-     "resume": "Kongsberg completed factory acceptance tests in Australia alongside a new A$175 million full-rate production order for domestic Naval Strike Missiles. The capability bolsters local defence manufacturing.",
+     "emoji": "🇸🇬",
+     "titre": "ST Engineering deploys smart training systems at Singapore's SAFTI City",
+     "resume": "ST Engineering integrated smart capabilities at SAFTI City to enhance urban warfare training for the Singapore Armed Forces. Upcoming Phase 2 developments will expand advanced high-density battlefield simulation infrastructure.",
      "pourquoi": "",
      "pays": [
-      "Australia",
-      "Norway"
-     ],
-     "region": "Oceania",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "Janes Defence Intelligence",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ2swNkJIOVN4U2YxN0ctUVpWVEdmaFVybHFrSUdCZHlaLXl3Y2hkSmFxUVVGSC1TN0hNMXFOTjVJVE5CNEpuUDN1elhDZ3g1ekd1SDRCbE9HLW5ndk9pNmN3RUZPUVNpX3VZZUdsR0VsenZkWVVQOUxHcDl1azZSOWhuZHJYT29DNlpnQ29tLWowYzVGVVhhVlVLa2R6a0plMXhsaEVlbE1JMTZrOUxxLURnYW4zdk1zSjhhdEFNUGpQODVlOGdV?oc=5",
-       "titre": "Australia orders locally produced Naval Strike Missiles"
-      },
-      {
-       "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTndNOWRKZFJ0VzBaN0RGa3UzVjcxQ3R5RFVfOENRNTJWb3FHNXNCaWl1aWpCU0V2YmxsVW9kN0kwNVVSY1NLalRTUkdWMkViUGsyNW5JQ3pJRFRyeTU1U2lwNnllVHdRdHdyUUE4Nmh5M2p4cXYwN0pWbkhySXZUeHBzWm1QdXNWYmJJS29NV0lBNjdwdVpqclpoRFNzaEM2UVgta1BsOXc0aHRRV01mUWFWTmR2R2xBN0JuR182YXRnUkZvT3h1dTROUFJMd3hkX2thNA?oc=5",
-       "titre": "Kongsberg says Australia signs A$175 million full-rate production order for locally made Naval Strike Missiles"
-      },
-      {
-       "source": "Naval News",
-       "url": "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order/",
-       "titre": "Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order"
-      }
-     ],
-     "visuel": {
-      "nom": "Naval Strike Missile",
-      "description": "Anti-ship or land attack cruise missile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Naval_Strike_Missile_launch.png/960px-Naval_Strike_Missile_launch.png",
-      "page": "https://en.wikipedia.org/wiki/Naval_Strike_Missile",
-      "type": "platform"
-     },
-     "id": "2026-12-08|Australia orders locally produced Naval Strike Missiles",
-     "fr": {
-      "titre": "L'Australie commande des missiles Naval Strike produits localement",
-      "resume": "Kongsberg a terminé les essais de recette en usine en Australie, en parallèle d'une nouvelle commande de production à plein régime de 175 millions de dollars australiens pour des missiles Naval Strike produits localement. Cette capacité renforce l'industrie de défense locale.",
-      "pays": [
-       "Australie",
-       "Norvège"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "✈️",
-     "titre": "Taiwan acquires advanced US reconnaissance drones",
-     "resume": "The Taiwan Air Force acquired two advanced US reconnaissance drones to enhance surveillance capabilities across the Taiwan Strait. The deployment aims to strengthen early warning operations.",
-     "pourquoi": "",
-     "pays": [
-      "Taiwan",
-      "United States"
-     ],
-     "region": "North-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "news.sbs.co.kr",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSR1pzb18tYm5VdE8wVHFVSnpWR255aGpLWjI0UkNOaS1Ydkc4RFhQcHYtazZ4anlMaTdkdTFETzlZVTRHLVp5U1JmZWFPOEFVTjNieU5MUVEwblJUaDkyQnRSWEVjYWpmWFZHNlF3?oc=5",
-       "titre": "Taiwan Air Force Acquires Two Advanced US Drones to Boost Taiwan Strait Reconnaissance"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-08|Taiwan acquires advanced US reconnaissance drones",
-     "fr": {
-      "titre": "Taïwan acquiert des drones de reconnaissance américains avancés",
-      "resume": "L'armée de l'air taïwanaise a fait l'acquisition de deux drones de reconnaissance américains avancés afin de renforcer ses capacités de surveillance dans le détroit de Taïwan. Ce déploiement vise à consolider les opérations d'alerte précoce.",
-      "pays": [
-       "Taïwan",
-       "États-Unis"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🇮🇩",
-     "titre": "Indonesian military evacuates thousands from Wamena",
-     "resume": "The Indonesian military deployed C-130 Hercules aircraft to evacuate over 3,600 civilians from riot-hit Wamena in Papua. Evacuees were relocated to Java, Sulawesi, and other parts of Papua.",
-     "pourquoi": "",
-     "pays": [
-      "Indonesia"
+      "Singapore"
      ],
      "region": "South-East Asia",
      "rubrique": "asie",
      "liens": [
       {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946",
-       "titre": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says"
-      },
-      {
-       "source": "Kompas.com",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcjBHRzRtNGpYQVRFYW5kalU3MnZRNUQ4T3RRbG1VekVGZUd4TFVVdlJ0enY1eXVBTlhndkdkWmxrOFRpNnF5bEI0VTdUaFgxbjVucTh1VXJ4ZU5WYlMtQnZwb1pWejd4dGQ1T01PdElGOEhiM1BVdjA0Tll5SmxySXY0c0R2Wkp6SzVobURwTDQ1a2RrZXJialFubUltb3hudjhLRVNNd3RkbE5Sc0VTTnBB?oc=5",
-       "titre": "TNI AU Evakuasi 3.489 Orang dari Wamena Pakai C-130 Hercules"
-      },
-      {
-       "source": "CNN Indonesia",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNDhrRC0tbGtfYWpsR2JrckhTbmdJdWFlaWhTa0dxN2NKXzU5Z1M5ZDhHY0htVmFHY2dma21NMExqTlZWYVNVeTMtanlrN2JYUjRTUENvZ2RWVlB3SFpsck5XOTQ4dHl6Mlc2QjZnUzE4RE1mUE9lWkNsWFZMZVNIemFILUhwbDRwbHROdmhaM2g3V3NNVkJtSnBxVUZwcmZMRDV1LWxYelpURjZvQ2ozellueXRKWG1OMUlCY1laOVAxWU5yUnBn?oc=5",
-       "titre": "VIDEO: TNI AU Bantu Proses Pengantaran Jenazah Korban Kerusuhan Wamena"
+       "source": "Asian Military Review",
+       "url": "https://www.asianmilitaryreview.com/2026/12/st-engineering-integrates-smart-training-capabilities-at-safti-city-foc/",
+       "titre": "ST Engineering integrates smart training capabilities at SAFTI City"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|Indonesian military evacuates thousands from Wamena",
+     "id": "2026-12-09|ST Engineering deploys smart training systems at Singapore's SAFTI City",
      "fr": {
-      "titre": "L'armée indonésienne évacue des milliers de personnes de Wamena",
-      "resume": "L'armée indonésienne a déployé des avions C-130 Hercules pour évacuer plus de 3 600 civils de Wamena, en Papouasie, secouée par des émeutes. Les personnes évacuées ont été réinstallées à Java, aux Célèbes et dans d'autres régions de Papouasie.",
+      "titre": "ST Engineering déploie des systèmes d'entraînement intelligents à SAFTI City à Singapour",
+      "resume": "ST Engineering a intégré des technologies intelligentes à SAFTI City pour optimiser l'entraînement au combat urbain des forces armées singapouriennes. La phase 2 à venir étendra l'infrastructure de simulation avancée dédiée aux zones de combat à forte densité.",
       "pays": [
-       "Indonésie"
+       "Singapour"
       ]
      }
     },
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🚀",
-     "titre": "China showcases upgraded military helicopter and missiles",
-     "resume": "Russian state arms manufacturers displayed advanced missile systems and an upgraded military helicopter at China's Zhuhai air show. The exhibit underscores expanding defence industrial cooperation.",
-     "pourquoi": "",
-     "pays": [
-      "China",
-      "Russia"
-     ],
-     "region": "North-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth",
-       "titre": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-08|China showcases upgraded military helicopter and missiles",
-     "fr": {
-      "titre": "La Chine présente un hélicoptère militaire modernisé et des missiles",
-      "resume": "Des industriels publics russes de l'armement ont exposé des systèmes de missiles avancés et un hélicoptère militaire modernisé lors du salon aéronautique de Zhuhai, en Chine. Cette présentation illustre l'accroissement de la coopération industrielle de défense.",
-      "pays": [
-       "Chine",
-       "Russie"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "⚡",
-     "titre": "Pakistani airstrikes kill three in Afghanistan's Nimroz",
-     "resume": "Afghan authorities stated that Pakistani airstrikes killed three security personnel and wounded four in Nimroz province. The strikes follow cross-border security tensions.",
+     "suite": true,
+     "remplace": "2026-12-08|Pakistani airstrikes kill three in Afghanistan's Nimroz",
+     "emoji": "⚔️",
+     "titre": "Afghanistan carries out retaliatory airstrikes inside Pakistan",
+     "resume": "Afghanistan's Defence Ministry launched airstrikes against an Inter-Services Intelligence facility in Pakistan's Balochistan province, killing or wounding 24 personnel. The strike followed Pakistani cross-border raids prompted by the Reko Diq mine attack.",
      "pourquoi": "",
      "pays": [
       "Afghanistan",
@@ -503,29 +317,109 @@
      "rubrique": "asie",
      "liens": [
       {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/afghan-authorities-say-pakistani-airstrike-kills-3-security-personnel-6631821",
-       "titre": "Afghan authorities say Pakistani airstrike kills 3 security personnel"
+       "source": "France 24 Asie",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-lance-frappes-aeriennes-sur-pakistan-defense-represailles-renseignements",
+       "titre": "L'Afghanistan dit avoir lancé des frappes de représailles sur le Pakistan"
       },
       {
-       "source": "RFI Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261208-afghanistan-kaboul-accuse-le-pakistan-d-avoir-tu%C3%A9-trois-membres-de-ses-forces-de-s%C3%A9curit%C3%A9-dans-une-frappe",
-       "titre": "L'Afghanistan accuse le Pakistan d'avoir tué trois membres de ses forces de sécurité dans un bombardement"
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html",
+       "titre": "L’Afghanistan annonce avoir mené des frappes de représailles « meurtrières » au Pakistan"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/afghanistan-says-retaliatory-strikes-pakistan-intelligence-site-killed-or-wounded",
+       "titre": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24"
       },
       {
        "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/pakistani-airstrikes-kill-at-least-3-security-personnel-in-afghanistans-nimroz-province",
-       "titre": "Pakistani airstrikes kill at least 3 security personnel in Afghanistan's Nimroz province"
+       "url": "https://www.straitstimes.com/asia/south-asia/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes",
+       "titre": "Afghanistan says it struck targets in Pakistan’s Balochistan in retaliation for air strikes"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|Pakistani airstrikes kill three in Afghanistan's Nimroz",
+     "id": "2026-12-09|Afghanistan carries out retaliatory airstrikes inside Pakistan",
      "fr": {
-      "titre": "Des frappes aériennes pakistanaises font trois morts dans la province afghane de Nimroz",
-      "resume": "Les autorités afghanes ont déclaré que des frappes aériennes pakistanaises avaient tué trois membres des forces de sécurité et en avaient blessé quatre dans la province de Nimroz. Ces frappes surviennent dans un contexte de tensions sécuritaires transfrontalières.",
+      "titre": "L'Afghanistan mène des frappes aériennes de représailles au Pakistan",
+      "resume": "Le ministère afghan de la Défense a mené des frappes aériennes contre une installation de l'Inter-Services Intelligence dans la province pakistanaise du Baloutchistan, faisant 24 morts ou blessés parmi le personnel. Cette opération fait suite à des raids transfrontaliers pakistanais déclenchés par l'attaque de la mine de Reko Diq.",
       "pays": [
        "Afghanistan",
        "Pakistan"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚖️",
+     "titre": "South Korean ruling party moves to impeach Supreme Court Chief Justice",
+     "resume": "The Democratic Party submitted an impeachment motion against Supreme Court Chief Justice Jo Hee-de. Lawmakers accuse him of constitutional violations during judicial proceedings following Yoon Suk Yeol's 2024 martial law declaration.",
+     "pourquoi": "",
+     "pays": [
+      "South Korea"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
+       "titre": "South Korea’s governing party files motion to impeach chief justice"
+      },
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551",
+       "titre": "South Korea's ruling party moves to impeach top judge over martial law fallout"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice",
+       "titre": "South Korea’s ruling party moves to impeach chief justice"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-09|South Korean ruling party moves to impeach Supreme Court Chief Justice",
+     "fr": {
+      "titre": "Le parti au pouvoir en Corée du Sud engage la destitution du président de la Cour suprême",
+      "resume": "Le Parti démocrate a déposé une motion de destitution visant le président de la Cour suprême, Jo Hee-de. Les parlementaires l'accusent d'infractions constitutionnelles lors des procédures judiciaires qui ont suivi la proclamation de la loi martiale par Yoon Suk Yeol en 2024.",
+      "pays": [
+       "Corée du Sud"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🪨",
+     "titre": "Australia launches legal action against Chinese rare earths investors",
+     "resume": "The Australian government initiated federal court proceedings to compel China-linked investors to divest stakes in domestic rare earths mining companies. Canberra cited national security grounds and risks to critical mineral supply chains.",
+     "pourquoi": "",
+     "pays": [
+      "Australia",
+      "China"
+     ],
+     "region": "Oceania",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "The Star",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSm9GTUJKR2xyZjkwWklVdjRtVllDazJXdFhZTkZOTmNpTW0xWnZuSkQtTXFfTTR3ZVFXdHpEeWphTEtvQWVvSjEyOVlZUzNobDBOSkNNeGVlY3Z4Q0RLV1dmcnpKdm1HZWV6Mm1ocnpLVWFBWEYtUmxZenZCWmFTM3JPWlJJeW1TTFU3Vll6MGhoV0M4VjVEYURzbV9ESTdFVVh3ZlZ4R2t6UVIzQWdQQ0pBTXYtdW1ScjNNWjlXZw?oc=5",
+       "titre": "Australia in rare earths court action against China investors"
+      },
+      {
+       "source": "ABC News & Headlines",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0pUajd1OWhIenlNWk9sbVRONE9GVE9MUjlXa0IwS1g5cXItNXdtVy1NOVBYdEFJODJBZXRUN01uNldWNnpmajgtbUhJUUhoS1V2aE51OGdZN2dsRUFpOWlQb1QtX293UGltV1QxajFsNTE2ODRXb1pZbGZCQ29nWjU3ekpCbUpsb0xzaTdCYUZTRFVVTktrRHJnS3dRcFdWaHlOMG14Z0JBNF9veWNVVg?oc=5",
+       "titre": "Australia sues China-linked rare earths investors on national security grounds"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-09|Australia launches legal action against Chinese rare earths investors",
+     "fr": {
+      "titre": "L'Australie engage des poursuites contre des investisseurs chinois dans les terres rares",
+      "resume": "Le gouvernement australien a saisi la justice fédérale pour contraindre des investisseurs liés à la Chine à céder leurs parts dans des compagnies minières locales de terres rares. Canberra invoque des impératifs de sécurité nationale et la vulnérabilité des chaînes d'approvisionnement en minéraux critiques.",
+      "pays": [
+       "Australie",
+       "Chine"
       ]
      }
     }
@@ -539,38 +433,78 @@
      "suite": false,
      "remplace": null,
      "emoji": "🗳️",
-     "titre": "Far-right AfD poised for historic regional government win",
-     "resume": "The Alternative for Germany party is on the verge of securing its first regional government leadership in Saxony-Anhalt. Mainstream parties continue to maintain political firewalls against the group.",
+     "titre": "Indonesian MPR convenes deliberation to select Vice President",
+     "resume": "Indonesia's People's Consultative Assembly opened deliberations to elect a new vice president to serve with President Prabowo Subianto. Coalition parties are seeking consensus between candidates Amran Sulaiman and Sugiono before voting.",
      "pourquoi": "",
      "pays": [
-      "Germany"
+      "Indonesia"
      ],
-     "region": "Europe",
+     "region": "South-East Asia",
      "rubrique": "elections",
      "liens": [
       {
-       "source": "Le Monde International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/08/en-saxe-anhalt-l-afd-sur-le-point-de-faire-rentrer-l-extreme-droite-allemande-aux-portes-du-pouvoir-d-une-region-pour-la-premiere-fois_6819157_3211.html",
-       "titre": "En Saxe-Anhalt, le parti d’extrême droite AfD sur le point d’accéder à la tête d’un gouvernement régional pour la première fois"
-      },
-      {
-       "source": "Japan Times",
-       "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/german-far-right-state-power/",
-       "titre": "German far right moves to take state power in historic test"
-      },
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
-       "titre": "German parties back unified candidate in state vote to block far-right AfD"
+       "source": "Kompas.com",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmVtY0J1NkFxaVNOUnZUVXpBcHIyeldUeFZhU2RLTjRhM2pINTgxbzVKUVBySVNEX1lXWWFFSDFucmZQR201SGMzd3NCdU8tZUdzbXByXzB1OFBxeVZ4azRScl9fLUw1UzJWX3llRDhOZ2Rjb08xd0lmNnNHZU5VWmVYTzRzcHo5RXVFa3ZKLXFMSHg1cV9lV01pMURwSVFLVFR1a3hLbmN2eDNrcTNucWlZZzdpeXpyakJfcW40S0tFREx3aWc?oc=5",
+       "titre": "Ahead of the Vice Presidential Election, Dasco Says Government Coalition Parties Are Still Consolidating"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|Far-right AfD poised for historic regional government win",
+     "id": "2026-12-09|Indonesian MPR convenes deliberation to select Vice President",
      "fr": {
-      "titre": "L'AfD d'extrême droite en passe de remporter une victoire historique à la tête d'un gouvernement régional",
-      "resume": "Le parti Alternative pour l'Allemagne est sur le point d'accéder pour la première fois à la tête d'un gouvernement régional, en Saxe-Anhalt. Les partis traditionnels maintiennent leur cordon sanitaire politique face à cette formation.",
+      "titre": "L'Assemblée délibérative du peuple indonésienne se réunit pour désigner un vice-président",
+      "resume": "L'Assemblée consultative du peuple indonésienne a entamé ses délibérations afin d'élire un nouveau vice-président aux côtés du président Prabowo Subianto. Les partis de la coalition cherchent à dégager un consensus entre les candidats Amran Sulaiman et Sugiono avant de passer au vote.",
       "pays": [
-       "Allemagne"
+       "Indonésie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🗳️",
+     "titre": "Alexandria Ocasio-Cortez launches 2028 US Senate bid",
+     "resume": "Representative Alexandria Ocasio-Cortez confirmed she will run for the US Senate in New York to succeed retiring Minority Leader Chuck Schumer. The decision removes her from the 2028 Democratic presidential primary contest.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYnFjV3NYQW1scFBKR0RTRlI1SDBzRWJZVk5jTi1KTHY1c3V6S2JXOEsta2RaREUxUXdVaUk4VEg5OUgwSUdLZmFyeEE0eWVGWG9LbnZPTW5ZUHEtMFZwU0JUQm13dUdqbml4clU1ZURXenJ4MWdXTUF1QlNIMGkyY3hqVFhtRnE3cU5TLV8xUHRWSThRdTY4OThnbGpBdTJQdjFzbkJVVXRyTHR0bW9jX3hKZnhKUWxQcEE4YU9rb01TUQ?oc=5",
+       "titre": "Without Ocasio-Cortez, US progressives scramble to find a 2028 presidential candidate"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-democrate-alexandria-ocasio-cortez-renonce-a-l-election-presidentielle-et-vise-le-senat_6819725_3210.html",
+       "titre": "Aux Etats-Unis, la démocrate Alexandria Ocasio-Cortez renonce à l’élection présidentielle et vise le Sénat"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+       "titre": "Alexandria Ocasio-Cortez to run for Senate in 2028"
+      },
+      {
+       "source": "CNA Monde",
+       "url": "https://www.channelnewsasia.com/world/us-senate-ocasio-cortez-aoc-democrats-presidential-field-6642166",
+       "titre": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field"
+      }
+     ],
+     "visuel": {
+      "nom": "Alexandria Ocasio-Cortez",
+      "description": "American politician and activist (born 1989)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/960px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+      "page": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+      "type": "person"
+     },
+     "id": "2026-12-09|Alexandria Ocasio-Cortez launches 2028 US Senate bid",
+     "fr": {
+      "titre": "Alexandria Ocasio-Cortez brigue un siège au Sénat américain pour 2028",
+      "resume": "La représentante Alexandria Ocasio-Cortez a confirmé sa candidature au Sénat américain à New York afin de succéder au chef de la minorité Chuck Schumer, sur le départ. Cette décision l'écarte de la course aux primaires présidentielles démocrates de 2028.",
+      "pays": [
+       "États-Unis"
       ]
      }
     }
@@ -584,32 +518,133 @@
      "suite": false,
      "remplace": null,
      "emoji": "🛡️",
-     "titre": "NATO upgrades Baltic integrated air and missile shield",
-     "resume": "NATO upgraded Baltic air defence architecture into an integrated shield against drones, aircraft, and missiles. The initiative enhances deterrence along the alliance's eastern flank.",
+     "titre": "Sweden deploys Patriot air defence systems to Poland",
+     "resume": "The Swedish Armed Forces deployed Patriot surface-to-air missile units to Poland for the first time. The detachment relieves Dutch units protecting NATO's Rzeszow logistics hub delivering military aid to Ukraine.",
      "pourquoi": "",
      "pays": [
-      "Estonia",
-      "Latvia",
-      "Lithuania"
+      "Sweden",
+      "Poland",
+      "Ukraine"
      ],
      "region": "Europe",
      "rubrique": "defense_aerienne",
      "liens": [
       {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-suede-a-deploye-pour-la-premiere-fois-son-systeme-de-defense-aerienne-patriot-en-pologne_6818765_3210.html",
+       "titre": "EN DIRECT, guerre en Ukraine : la Suède a déployé pour la première fois son système de défense aérienne Patriot en Pologne"
+      },
+      {
        "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmZOUUZsalZUMkVnSjJNQ1RIZWpIaEJmcGZzN2ZQV3V5UkNqX0psa0tfTVhmLXBxUDRpRUhJVVpQTFBVcHRCYmVSa3hYNnF2TzlwOWtPQmZuZmlTR2RWemFsWmYwYWNtSzVKV0xGaGd2bnlKbE1WWlB0UEpRNkdBV2h2UF9raFBnQzZ6aU1WVG9ablVudmVkcUF6SzJqQkR4ZkVPZWtUWFRuRnFhSUNkalh4VmJxcS15NFZmcEVB?oc=5",
-       "titre": "NATO upgrades Baltic air defence into integrated shield against drones, aircraft and missiles"
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbFRDVGRqT1RaMG1zNXFTNTRELWpQN085ZDkxLU90bS1VbXhrelROU21mVXc1VHN2eGNRUTFpcEo4azlJVWVlcEFLTjU1V1I5WFp6SHhOaTNwTUFYV1NMOW5oX2R4NWU0V1d6TzFpdmY5aF84blI5OWs1VlRoeXprS1J5QWxoSDRtQ2Nndnh2WWhQM0FUcmV0aHIwUkpZTVI0Y1JPMlotUVBaMVdnazdweThyajJqQ184VGtUUWptZ0k3UQ?oc=5",
+       "titre": "Sweden deploys Patriot air and missile defense system to Poland, shielding NATO's Ukraine aid hub"
+      },
+      {
+       "source": "Defence24.com",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3hDTlNFT2s0ZExGTDFuMGtUTW9nVnpWa1VrNjR0c3lfOVBxTTM5c1A0Rl9FMUFUMUktLUtmM0xRLXRJU2hycW5rU0hIamRtaWJSNG1BZWRxdkZEVGs4aWZRSkFlMmQ3WDctWE1sTFhKOE5ldWNOcTlsSE1mSkhLaGJxOEIyU1Bxdnc?oc=5",
+       "titre": "Swedish MoD: Patriot systems are now in Poland"
+      }
+     ],
+     "visuel": {
+      "nom": "MIM-104 Patriot",
+      "description": "American surface-to-air missile system since 1981",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+      "page": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+      "type": "platform"
+     },
+     "id": "2026-12-09|Sweden deploys Patriot air defence systems to Poland",
+     "fr": {
+      "titre": "La Suède déploie des systèmes antiaériens Patriot en Pologne",
+      "resume": "Les forces armées suédoises ont déployé pour la première fois des unités de missiles sol-air Patriot en Pologne. Ce détachement relève des unités néerlandaises assignées à la protection du hub logistique de l'OTAN à Rzeszow, dédié à l'aide militaire pour l'Ukraine.",
+      "pays": [
+       "Suède",
+       "Pologne",
+       "Ukraine"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "German Army officially revives dedicated air defence branch",
+     "resume": "The Bundeswehr formally reconstituted its dedicated Army air defence branch 14 years after its disbandment in 2012. The initiative aims to provide organic protection for mobile ground formations against escalating drone and missile threats.",
+     "pourquoi": "",
+     "pays": [
+      "Germany"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Zone Militaire",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yM0N0YmdHVmcxTDZROFJQakJxNkxnTVlZUFVHTUM4cGNMVmtCZHNjem1oRHEyNXA3dWdXc2tmb1hsZ3I3Z0NlaFhYME81X0R6dUNybDZKM3F2Nm54OVRJb296LTZtWm1RT19rbGVoWkxvUQ?oc=5",
+       "titre": "Force terrestre de défense aériennepagesepsitename%%"
+      },
+      {
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/08/larmee-allemande-a-reactive-sa-force-terrestre-de-defense-aerienne/",
+       "titre": "L’armée allemande a réactivé sa force terrestre de défense aérienne"
+      },
+      {
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
+       "titre": "Germany restores Army air defense unit 14 years after disbanding the branch"
+      },
+      {
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1BnMG9odThadzVxaXJ5aFNJdTNITnZENVdBMllyaVg3QkN6ZlZycEk4SzRTblotbmJTaDN1VVdEYzI0Q0ZLc09RS21BZU43a0NNMl9jd284b3o3N1AwVm45YUhCMnk2SWhLRG1BaHBDT1luN0hjRnR5UHRDUkptS0U0VWhGcWNQeEFKX2VBbnJLTVlLMm84Y3F2NHg?oc=5",
+       "titre": "Germany Revives Army Air Defense Branch Disbanded in 2012"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|NATO upgrades Baltic integrated air and missile shield",
+     "id": "2026-12-09|German Army officially revives dedicated air defence branch",
      "fr": {
-      "titre": "L'OTAN modernise le bouclier intégré de défense aérienne et antimissile des pays baltes",
-      "resume": "L'OTAN a fait évoluer l'architecture de défense aérienne balte vers un bouclier intégré contre les drones, les aéronefs et les missiles. Cette initiative renforce la dissuasion le long du flanc oriental de l'Alliance.",
+      "titre": "L'armée de terre allemande réactive officiellement sa défense antiaérienne",
+      "resume": "La Bundeswehr a officiellement recréé l'arme de défense antiaérienne de son armée de terre, quatorze ans après sa dissolution en 2012. Cette mesure vise à doter les unités terrestres mobiles d'une couverture organique face à la menace accrue des drones et des missiles.",
       "pays": [
-       "Estonie",
-       "Lettonie",
-       "Lituanie"
+       "Allemagne"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "📡",
+     "titre": "LIG Nex1 and Epirus partner on high-power microwave counter-drone tech",
+     "resume": "South Korea's LIG Nex1 partnered with US firm Epirus to jointly develop high-power microwave counter-drone systems. The collaboration seeks to neutralise uncrewed aerial swarms and expand joint international C-UAS sales.",
+     "pourquoi": "",
+     "pays": [
+      "South Korea",
+      "United States"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "The Korea Times",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNGRXd2ZYWk85UGZ1djkzYW9lUnRJOVhDQk5vOE8xdWMtb1NGUWpaLXBYaGhxOE1hQzE1QlV4Q0RUWWtCYXhvcThrekFOc0NYRHBYcUpKVGVDMzhlYllaNVBaeVljd2pQUUxOdVBUTzg3UDZ4VHllTE9hdlpjRU4tS1FJdW9jUDZLTWV4aHpGSk1UTVlHZk00R0d5cDRvUXFEb2pDM0VoWUVwRGVxSzI1V1p4c0hmMXlOdndlTU43UQ?oc=5",
+       "titre": "LIG D&A, Epirus team up on next-generation counter-drone technology"
+      },
+      {
+       "source": "Korea JoongAng Daily",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmF5TW54MmhhNmdhQ29qN2R4TnpRQW03aTlBOGtyN3RBcWljeEoyUjVGNmFoeTBlSzc3X2J4RHctV3o4ek9jbVRTcjVtWVZvOUI3akl4VXp0ZGhTa3pRcVJZU3lVYWxpMjhwa0lnU2FqU0lTcEM3Nmtwal9Yam5LY3FfTk85V3IwS0tVc2VhTXhiVk1ra091RG5zMURjcnJ4TlZZazZkaEpFQVhhNEJRYTZIYkxYMTZvRFNZcExn?oc=5",
+       "titre": "LIG D&A, Epirus partner on high-power microwave counterdrone technology"
+      },
+      {
+       "source": "The Korea Herald",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00QWZCeVdMWjVPRE1oeVYyazN0eEhWWEQ1M1g2R0x6clpBMVhHN0FRRzFjeXd2QzNMYVExSzZYZ3dESk1ySWZzNUxrSDdGVzlHWGhQcU9hSQ?oc=5",
+       "titre": "LIG D&A, US defense firm Epirus to jointly develop HPM-based counter-drone tech"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-09|LIG Nex1 and Epirus partner on high-power microwave counter-drone tech",
+     "fr": {
+      "titre": "LIG Nex1 et Epirus s'allient dans la lutte antidrone par micro-ondes de forte puissance",
+      "resume": "Le sud-coréen LIG Nex1 s'est associé à l'américain Epirus pour codévelopper des systèmes de lutte antidrone par micro-ondes de forte puissance. Ce partenariat vise à contrer les attaques en essaim et à développer des débouchés conjoints à l'export sur le marché du C-UAS.",
+      "pays": [
+       "Corée du Sud",
+       "États-Unis"
       ]
      }
     }
@@ -620,84 +655,69 @@
    "titre": "Defence Industry & Contracts",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-07|Global arms revenue reaches record $766bn in 2025",
-     "emoji": "💰",
-     "titre": "Global arms industry revenues reach record highs",
-     "resume": "Global arms manufacturing revenues reached record levels in 2025 driven by rising military budgets worldwide. Turkish defence revenues also surged to $14.5 billion amid expanding exports.",
+     "suite": false,
+     "remplace": null,
+     "emoji": "🤝",
+     "titre": "MBDA and Safran partner with Hanwha on long-range surface strike",
+     "resume": "MBDA and Safran established a strategic alliance with South Korea's Hanwha Aerospace covering land-based long-range strike systems. The partnership builds upon growing European acquisitions of the K239 Chunmoo multiple rocket launcher.",
      "pourquoi": "",
      "pays": [
-      "Turkey"
+      "France",
+      "South Korea"
      ],
-     "region": "Global",
+     "region": "Europe",
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/turkeys-arms-revenues-hit-record-145b-growth-tops-israel-uae",
-       "titre": "Turkey’s arms revenues hit record $14.5B as growth tops Israel, UAE"
-      },
-      {
        "source": "Opex360",
-       "url": "https://www.opex360.com/2026/12/07/les-revenus-des-principaux-industriels-de-larmement-dans-le-monde-ont-atteint-un-niveau-record-en-2025/",
-       "titre": "Les revenus des principaux industriels de l’armement dans le monde ont atteint un niveau record en 2025"
-      },
-      {
-       "source": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUR0bE1FbW5wcDNZTjZLRXBPc0NNT25lMWdVN2FVRHp3TDBLWkNoN0l4b3JKMFNpa0x4SUwyVDJidWN5aEo0NF80T3B0MkxFWl9ETmhsWGtDdm1XVm1WQXJ5QjJjNXhHRjd6SDRMTXJCQ0NXWUxHMVg1ZWJEUEFFZXA5YWEzcEwyQ1FzWmRpcXFzaUdTU0lqUC1GdHZhR1FZTU4wUXB3UkljOGlZamxrY25TQQ?oc=5",
-       "titre": "Global arms industry revenues reach record high, with military AI companies growing fastest"
+       "url": "https://www.opex360.com/2026/12/08/mbda-et-safran-sallient-avec-le-sud-coreen-hanwha-dans-le-domaine-des-systemes-terrestres-de-frappe-a-longue-portee/",
+       "titre": "MBDA et Safran s’allient avec le sud-coréen Hanwha dans le domaine des systèmes terrestres de frappe à longue portée"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|Global arms industry revenues reach record highs",
+     "id": "2026-12-09|MBDA and Safran partner with Hanwha on long-range surface strike",
      "fr": {
-      "titre": "Les revenus de l'industrie mondiale de l'armement atteignent des sommets historiques",
-      "resume": "Les revenus mondiaux de la fabrication d'armes ont atteint des niveaux records en 2025, tirés par la hausse des budgets militaires à l'échelle globale. Les revenus de la défense turque ont également bondi pour atteindre 14,5 milliards de dollars, dans un contexte de forte croissance des exportations.",
+      "titre": "MBDA et Safran s'associent à Hanwha dans les frappes terrestres à longue portée",
+      "resume": "MBDA et Safran ont conclu une alliance stratégique avec le sud-coréen Hanwha Aerospace sur les systèmes de frappe sol-sol à longue portée. L'accord capitalisera sur le succès commercial croissant du lance-roquettes multiple K239 Chunmoo en Europe.",
       "pays": [
-       "Turquie"
+       "France",
+       "Corée du Sud"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "📝",
-     "titre": "China Southern selects CFM engines for Airbus jets",
-     "resume": "China Southern Airlines selected CFM International LEAP-1A engines to power more than 60 new Airbus A320neo family aircraft. The order reinforces CFM's footprint in the Chinese market.",
+     "emoji": "🎯",
+     "titre": "Hanwha Systems and Leonardo join forces on laser defence systems",
+     "resume": "Hanwha Systems agreed to collaborate with Italy's Leonardo to develop and market directed-energy laser weapon systems globally. The initiative addresses surging demand for precision counter-drone and short-range air defence solutions.",
      "pourquoi": "",
      "pays": [
-      "China",
-      "France",
-      "United States"
+      "South Korea",
+      "Italy"
      ],
-     "region": "North-East Asia",
+     "region": "Global",
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "FlightGlobal",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOak11SXBPVFJlVVN0QVJTc0o2UFpuYTI5My00TUJMUHdzTFgyX0xsY3VyWFBWUG1BX1V0blp4d3RFeTJ1MGNzZktwX2pGTEs3SVZsUkhIa08yb0hXbDdNcUN3VVhDQnNKWVB6c2tUbk1DSFYwMDNPdTBSbk1KbFBJZVdVV3FDSnI1RDBDNzV6TE9XNUZVMVptcTd6dHlmTjlsZk1ZR3pVLU9oeC1pdlE?oc=5",
-       "titre": "China Southern picks CFM to power new A320neo-family aircraft"
+       "source": "Korea JoongAng Daily",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXNIUHpiOHhrTE9SYndvOXdJQm0wbGlIa3plSkxLMTlKbEhLVTl4VDd1UEwxWDlRN3hhYXF5TlRxZTAwYUxwQ0xickxvTzhKYVNnVUx0N1ByTWFpS3REM2w2NE42TnF2YWZHMUtlQkVIVWZVMk8tZkp5QVM1S2xWdUFxeE9CQ2RXNng1YV9Bd2lHcThiRkpxY3UtTFJvQQ?oc=5",
+       "titre": "Hanwha, Leonardo join forces on laser defense"
       },
       {
-       "source": "AeroTime",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT1d0ZXMtc2pjazRiS2sydFNwNE9FdFdNcnJWTlRuclN2d2gtckNsU3Z4TG1iVEpFX3NvaUtSQXNTNGF6RXlkaW5hdVZ3ZXRRdll6ZkZHenpkS0xOenBlOFRRWnEzVXdkT2JnWkEzWlFfMWh4QWhXOXVoazhGM3FYX3g2Q3ViVmlGZ0ZTXy1TQXhkaEXSAZgBQVVfeXFMUE1TUGZ5S0JHWVJ3NnpCY1JkVDA1SXcycjhtVEVQSUlWZWlCT0pqdWE1dTZ6MmRUQmdDOXUwQWI2cjd6RVZLZUZPUGtoRFIyRzlfRjQ5bzZpc2xVTDhKeU95SmpiUGZzUE12SnBVbDlZeXg4TTZYQWZIX0pkQ0pKUWxiREhhdDhJOXhaaERuLVNNdlIwb0hPUFY?oc=5",
-       "titre": "China Southern picks CFM engine to power 63 new Airbus A320neo family aircraft"
-      },
-      {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ01jZ01JQ3BaQ0dFOXdDNWNzYjBBTkZJSUVXQ1h6cWpFdzVHcUl0ZDlNNzdrVEs3c05hazI2YmtXQTg3MjdrVjlCU25vRUFrZzhoSkFISm9wRW1zVU5lTHdYN3VWcEhFd1pxSkJ2bE45bHRrMWhYeWtTM1pMaGNmVDcyVmR5RGNkQ2xHeHdLRUpTQTFKVDRGQ3JVdlBEcjFQWkNta0RpZTJDV0V5alA2YkllOVpKWGVJUmpYZHNR?oc=5",
-       "titre": "Jet engine maker CFM says China Southern picks LEAP engines for more than 60 Airbus aircraft"
+       "source": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMThmdkVYMUtUam82VVZaUFNXcGw0dHJ4LUxCdDkxc0U4ZnJKNUt6SllCU0tYNTUyVHhJaTZybXRqV2NLRXBGRVhzTWRnNVlqWi1XOVB5Qm1uOEFYUXhTRUZHbmVrRlZqeGU1bFdSLXRUUC1mb3c2TWNpbE4tbmZGNnB5aks3VGpRWXQ1NThaSGtsVE1MY0HSAZYBQVVfeXFMTjE4ZnZFWDFLVGpvNlVWWlBTV3BsNHRyeC1MQnQ5MXNFOGZySjVLekpZQlNLWDU1MlR4SWk2cm10aldjS0VwRkVYc01kZzVZalotVzlQeUJtbjhBWFF4U0VGR25la0ZWanhlNWxXUi10VFAtZm93Nk1jaWxOLW5mRjZweWpLN1RqUVl0NTU4WkhrbFRNTGNB?oc=5",
+       "titre": "Hanwha Systems partners with Leonardo to expand laser weapon exports"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|China Southern selects CFM engines for Airbus jets",
+     "id": "2026-12-09|Hanwha Systems and Leonardo join forces on laser defence systems",
      "fr": {
-      "titre": "China Southern choisit les moteurs CFM pour ses avions Airbus",
-      "resume": "China Southern Airlines a sélectionné les moteurs LEAP-1A de CFM International pour équiper plus de 60 nouveaux appareils de la famille Airbus A320neo. Cette commande renforce l'emprise de CFM sur le marché chinois.",
+      "titre": "Hanwha Systems et Leonardo s'associent dans les armes de défense laser",
+      "resume": "Hanwha Systems s'est accordé avec l'italien Leonardo pour concevoir et commercialiser conjointement des armes laser à énergie dirigée au niveau mondial. Cette initiative entend répondre à la forte demande de solutions de précision pour la lutte antidrone et la défense antiaérienne à courte portée.",
       "pays": [
-       "Chine",
-       "France",
-       "États-Unis"
+       "Corée du Sud",
+       "Italie"
       ]
      }
     }
@@ -710,37 +730,43 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🚀",
-     "titre": "UK to supply additional long-range Storm Shadow missiles",
-     "resume": "British officials announced a significant new military package for Ukraine featuring additional Storm Shadow long-range cruise missiles. The announcement coincided with President Zelenskyy's visit to London.",
+     "emoji": "💰",
+     "titre": "Netherlands pledges $380m in US weapons as shutdown threatens Ukraine aid",
+     "resume": "The Netherlands committed $380 million to procure US-manufactured weapons for Ukraine. Meanwhile, a Pentagon memo indicated military assistance to Kyiv will halt immediately if Congress fails to pass a budget by December 11.",
      "pourquoi": "",
      "pays": [
+      "Netherlands",
       "Ukraine",
-      "United Kingdom"
+      "United States"
      ],
-     "region": "Russia-Ukraine",
+     "region": "Europe",
      "rubrique": "ukraine",
      "liens": [
       {
-       "source": "Euronews.com",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUDJ2X2hHaFBITHVmUjNTX2dSS01pc2pLQjdaR2FXakc2eVlKMlYxSmxKNG5VWjhtbEprMGs5UnAzSDNXRGl6NnhSV0JkS3lPS0s3UktXQktvUDA1OEkwOVZTZ0ViY2RmTm9Sck91dUNaZ3g0UTZ1cFJTMDZDY0RPanYwZlo2ZjVZckVVeWctMC10YmJEbEFqdVBUZ0lhcEpQQS1fNWhxcGZPXzFrMVpuVw?oc=5",
-       "titre": "UK to provide Ukraine with 'significant' package of Storm Shadows"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qRnl6ckpJdS0xUG04eWRRZGdEMnFtS04wM1BLQzJ5cDIxR2tkM2hJd0UydkYyazV2eXlNTlM0cVIzOVhCcGs4cy15NlV6Y2JTeVU0aDFTLUhjYnRGakRHeTRvUFhyMUczMUd5UXRUTGd1Y19wT3pncQ?oc=5",
+       "titre": "Netherlands Pledges $380 Million for US Weapons for Ukraine"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
+       "titre": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+       "titre": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
       }
      ],
-     "visuel": {
-      "nom": "Storm Shadow",
-      "description": "Franco-British cruise missile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/RAF_Museum%2C_Colindale%2C_London_-_DSC06025.JPG/960px-RAF_Museum%2C_Colindale%2C_London_-_DSC06025.JPG",
-      "page": "https://en.wikipedia.org/wiki/Storm_Shadow",
-      "type": "platform"
-     },
-     "id": "2026-12-08|UK to supply additional long-range Storm Shadow missiles",
+     "visuel": null,
+     "id": "2026-12-09|Netherlands pledges $380m in US weapons as shutdown threatens Ukraine aid",
      "fr": {
-      "titre": "Le Royaume-Uni va fournir des missiles à longue portée Storm Shadow supplémentaires",
-      "resume": "Les autorités britanniques ont annoncé un nouveau paquet d'aide militaire majeur pour l'Ukraine, comprenant des missiles de croisière à longue portée Storm Shadow supplémentaires. Cette annonce a coïncidé avec la visite du président Zelensky à Londres.",
+      "titre": "Les Pays-Bas promettent 380 millions de dollars d'armes américaines sur fond de risque de « shutdown »",
+      "resume": "Les Pays-Bas ont engagé 380 millions de dollars pour acquérir des armements de fabrication américaine au profit de l'Ukraine. Parallèlement, une note interne du Pentagone avertit que le soutien militaire à Kiev sera immédiatement interrompu si le Congrès n'adopte pas de budget d'ici au 11 décembre.",
       "pays": [
+       "Pays-Bas",
        "Ukraine",
-       "Royaume-Uni"
+       "États-Unis"
       ]
      }
     }
@@ -751,38 +777,48 @@
    "titre": "Middle East",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-07|Houthi drone strikes Al Faisaliah Tower in Riyadh",
-     "emoji": "🚀",
-     "titre": "Saudi air defences intercept Houthi ballistic missile over Riyadh",
-     "resume": "Saudi air defences intercepted a Houthi ballistic missile targeting Riyadh. The interception follows retaliatory Saudi airstrikes in Yemen that reportedly killed nine people.",
+     "suite": false,
+     "remplace": null,
+     "emoji": "📜",
+     "titre": "US Congress drops Israel military integration provisions from defence bill",
+     "resume": "Congressional negotiators removed legislative clauses designed to deepen US-Israeli military integration and intelligence sharing from the upcoming defence policy bill. The deletion reflects bipartisan compromises and regional tensions.",
      "pourquoi": "",
      "pays": [
-      "Saudi Arabia",
-      "Yemen"
+      "United States",
+      "Israel"
      ],
      "region": "Middle East",
      "rubrique": "moyen_orient",
      "liens": [
       {
-       "source": "thenationalnews.com",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5",
-       "titre": "Middle East latest: Air defences intercept Houthi ballistic missile targeting Riyadh"
+       "source": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmFrOURfRHA2OUtqX2sxTzBBdF9mdlZ4Z1dVOTAxMG5XUXYxMWl5aGMwdjJWYnFZT0MxS2ZDRktpTVoxWmFVOU1wc1JUai1uTWFPeWJYSS1WSUVBaWFHUDFXOTNRQ1BBcldTRVppaE9nVjdaRXdMUlFkc1BIdy05VXRUclhTZ01iNGhJTzVUOFlvN0QxNldJcEVCb0NhQVRERFZsTGZ3WW5XRk8xT0NNNGNrVWE4VnhTWXFzTA?oc=5",
+       "titre": "Netanyahu-backed proposal cut from Pentagon policy bill"
       },
       {
        "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
-       "titre": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit"
+       "url": "https://www.al-monitor.com/originals/2026/12/us-israel-integration-measures-dropped-defense-bill-sources-say",
+       "titre": "US-Israel integration measures dropped from defense bill, sources say"
+      },
+      {
+       "source": "The Straits Times",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlduTUpWWU9Db1Jwb1hFUUk0WmVhM2h1SU9OS3hkX0dJM1AybzdzNFBIQzhtLUhDUTJ1WFVHeWVsTUYzaFNEbWt0aTV6MU1Qd01GdUtCOEpaSHRMd2N1R3pUM3pEdERNMzdFc05iRmR4b3IzS3pnMXJ3LXVlT0JvbGZBTUJWSGx4Z1hxMlNXbi1qWWR1Ym8tekJPdmt5ZjBld09Rby13?oc=5",
+       "titre": "US-Israel integration measures dropped from defence Bill, sources say"
+      },
+      {
+       "source": "Haaretz",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMDlYaVYxMHlKN2c3NnpWbV9DbWVWNzc1LS1jWkVqZU9zYUJKQ2tUNUpKSzBQR2hId3ZPNVN4NkRvUXJzTFdlMHZLTXEyTUNMMEZKSFRRWHQzYUR2NzBVak92Y2xqLVg1TVZ1dlh6NWRyYmFfajRKSkpuNUM2VDVtcU1GYVJ0N1NlZU9VdnZNLTJpUkh2MGUtVUxXOXVhTGN2d2prY3B1enpkSWRvYTJVYUFhc3Q1RmRWdFlXWG5hWmRjbXlKeTVmMHBnNDZ3Y25oVkVta0RjNm9zV3NsQlJrR2w5X2t3dkUxWm5iX3daWmc5S2lEWTVwbVF0Nm1PZWdN?oc=5",
+       "titre": "U.S. Defense Bill Drops Contentious Measures to Deepen Military Ties With Israel"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|Saudi air defences intercept Houthi ballistic missile over Riyadh",
+     "id": "2026-12-09|US Congress drops Israel military integration provisions from defence bill",
      "fr": {
-      "titre": "La défense aérienne saoudienne intercepte un missile balistique houthi au-dessus de Riyad",
-      "resume": "La défense aérienne saoudienne a intercepté un missile balistique houthi visant Riyad. Cette interception fait suite à des frappes aériennes saoudiennes de représailles au Yémen, qui auraient fait neuf morts.",
+      "titre": "Le Congrès américain retire le volet d'intégration militaire avec Israël de la loi de défense",
+      "resume": "Les négociateurs du Congrès ont retiré du futur projet de loi sur la politique de défense les dispositions visant à approfondir l'intégration militaire et le partage de renseignement avec Israël. Cet arbitrage traduit des compromis bipartisans sur fond de tensions régionales.",
       "pays": [
-       "Arabie saoudite",
-       "Yémen"
+       "États-Unis",
+       "Israël"
       ]
      }
     }
@@ -795,36 +831,60 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🤝",
-     "titre": "French and German far-right leaders meet in Rome",
-     "resume": "Marine Le Pen and Giorgia Meloni met in Rome to discuss potential European Union reforms. Discussions highlighted ongoing strategic differences among nationalist factions regarding European integration.",
+     "emoji": "💶",
+     "titre": "France receives €2.3bn from European Commission security facility",
+     "resume": "The European Commission disbursed €2.3 billion to France under its Acting for European Security loan mechanism. The funds support France's 2024-2030 Military Programming Law, which relies on €15 billion in total EU loans.",
      "pourquoi": "",
      "pays": [
       "France",
-      "Italy"
+      "European Union"
      ],
      "region": "Europe",
      "rubrique": "europe",
      "liens": [
       {
-       "source": "Le Monde.fr",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnNzR0JYeGtUNWZqcWhPQURubVVlTS1iaktDdURpQzFnYTRRaFU2d0l2ZktJcXZTMGxuSEsxN3Z4cHMyRGtMdHlOT3JtSVpCUmE0MmVxRVZmUl9sUHl0TWJ4a2VJU0YtTjE5ekkydFF3d2VYTFBzcnlSZ1NscFBjUEwtTzU2TGVRTEhSTWhnUGR3ZVdOZV9QWVk1MjIyRFBENHVSZ3RMWVhtejNZRTYxMW4xWU9PbVlQUk9YcEZiNG1nTDA?oc=5",
-       "titre": "No warmth between Le Pen and Meloni at rare meeting"
-      },
-      {
-       "source": "조선일보",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3dIVklpaEEyS2laMkQ2TmoxLVMySVdkRVRTX1B6NGotRnZFb3R1SFR5bHVTNHRfYVVlQjJvbGxHeWI5UXIzdDk2bU9uZjdPeFEtcWFVQkUxd1FOeTYzUFFnR1lJcGhOMFBxWDBhQWx3cFFSSElzaDhvdldxQV9zb3lCMHg?oc=5",
-       "titre": "Le Pen and Meloni Meet in Rome to Discuss EU Reform"
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/08/la-commission-europeenne-a-verse-23-milliards-deuros-a-la-france-au-titre-du-dispositif-agir-pour-la-securite-de-leurope/",
+       "titre": "La Commission européenne a versé 2,3 milliards d’euros à la France au titre du dispositif «Agir pour la sécurité de l’Europe»"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|French and German far-right leaders meet in Rome",
+     "id": "2026-12-09|France receives €2.3bn from European Commission security facility",
      "fr": {
-      "titre": "Des leaders de l'extrême droite française et allemande se rencontrent à Rome",
-      "resume": "Marine Le Pen et Giorgia Meloni se sont rencontrées à Rome pour discuter d'éventuelles réformes de l'Union européenne. Les échanges ont mis en évidence les divergences stratégiques persistantes entre les factions nationalistes concernant l'intégration européenne.",
+      "titre": "La France reçoit 2,3 milliards d'euros du mécanisme de sécurité de la Commission européenne",
+      "resume": "La Commission européenne a versé 2,3 milliards d'euros à la France dans le cadre du mécanisme de prêt « Acting for European Security ». Cette enveloppe vient appuyer la loi de programmation militaire 2024-2030, financée à hauteur de 15 milliards d'euros par des prêts européens.",
       "pays": [
        "France",
-       "Italie"
+       "Union européenne"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🔒",
+     "titre": "NATO adopts first-ever research security policy",
+     "resume": "NATO adopted its first Research Security Policy to safeguard allied technological and scientific research against foreign interference and intellectual property theft. The framework introduces common baseline standards for member states.",
+     "pourquoi": "",
+     "pays": [
+      "Global"
+     ],
+     "region": "Europe",
+     "rubrique": "europe",
+     "liens": [
+      {
+       "source": "North Atlantic Treaty Organization",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUxkUmxiSVBOclphWEpFYjhNcDg3cy1QcXJHV3BlbDNwMTBRTXRLQTMxSDZRcEpqa2JSdWVlclA1LUxQRlRIMGxJVHdRazljdk5FQzdZMmpvMkNpNTJLMTNBN2FMRVZnbHlzZFBRcGFDYzYxM014SUxNV3ZEd3ZuRjB6TExtTFotOTV5ZE9haWhTWXgwYk5FeWVwd21jVkU3M0FUOFVBMkJsQ0M1WHdMbXFB?oc=5",
+       "titre": "L’OTAN adopte sa première politique sur la sécurité de la recherche"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-09|NATO adopts first-ever research security policy",
+     "fr": {
+      "titre": "L'OTAN adopte sa première politique de sécurité de la recherche",
+      "resume": "L'OTAN a approuvé sa toute première politique de sécurité de la recherche pour protéger la R&D scientifique et technologique des Alliés contre l'espionnage économique et les ingérences étrangères. Ce dispositif instaure des normes minimales communes pour l'ensemble des pays membres.",
+      "pays": [
+       "International"
       ]
      }
     }
@@ -837,34 +897,77 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛰️",
-     "titre": "NASA releases first images from Roman Space Telescope",
-     "resume": "NASA published the first high-resolution images captured by the Nancy Grace Roman Space Telescope. The data reveal unprecedented views of the Milky Way's core and distant galaxies.",
+     "emoji": "🚀",
+     "titre": "Pentagon orders second Australian Hypersonix aircraft after Mach 5 flight",
+     "resume": "The US Department of Defense ordered an additional hypersonic test vehicle from Australia's Hypersonix Launch Systems. The award follows successful Mach 5 scramjet flight trials under collaborative US-Australian hypersonic testing programmes.",
      "pourquoi": "",
      "pays": [
+      "Australia",
       "United States"
+     ],
+     "region": "Oceania",
+     "rubrique": "tech",
+     "liens": [
+      {
+       "source": "Asia Pacific Defence Reporter",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdC1FRjhqODd2QTZLNkZoci1Id3RPNFRpSFN2Q2hRZmg1cEdqaW9Wbld0MGR4NjNQSFo2cXhfTEZQaWhKNEhjVU0wY1JHZ3dVQXRsVFdyNWoxUWZiMWNfcXR5N0U2SFdUSlNDbXRNb1JuVGhBdzlFX2FudEN0enNHV21jNGVpWnpUaklpVE84TzJ6SjNORDY0?oc=5",
+       "titre": "Hypersonix Launch Systems wins new deal with US"
+      },
+      {
+       "source": "The War Zone",
+       "url": "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts",
+       "titre": "Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts"
+      },
+      {
+       "source": "AeroTime",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZm1lakJpMDBFdXRUVWJJSFFUQVlwXzFMcDVCZnZqZy1GcThXMjdoMmxqeWZjWkhwZ3psY3FndWZ4MGRIQ1pIamFaS1VGQWFpWlN1YmN6WGxEMm0yN0ZSOGRWdTkwS1lRdHdEZkFVYnRLcjFDRHdLRlpLd3QtZ0pFOGpTQVdRNEtCM2fSAY8BQVVfeXFMTUdIRlZoUUg3ODJpMmtuLWpxNGxmNExTSnl4Vkx2Q25tdm5JT3RCSHlGNEpXYWVDd3U0Q1Q4cm4yN2cxbWZVenh6STY2TUp3WDZCM1p3aDZ1VG1NaWRiczhqS0hfRnEyejdlTU1ieGUzdjlJRUJlU2ZSUks5RGY2RERMdHhWa2d2UmZnOGpnUWM?oc=5",
+       "titre": "Pentagon orders second Australian hypersonic aircraft after Mach 5 test"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-09|Pentagon orders second Australian Hypersonix aircraft after Mach 5 flight",
+     "fr": {
+      "titre": "Le Pentagone commande un second appareil à l'australien Hypersonix après un essai à Mach 5",
+      "resume": "Le département américain de la Défense a commandé un véhicule d'essai hypersonique supplémentaire auprès de la société australienne Hypersonix Launch Systems. Cette commande fait suite aux essais en vol concluants d'un superstatoréacteur à Mach 5 dans le cadre des programmes conjoints d'expérimentation hypersonique.",
+      "pays": [
+       "Australie",
+       "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛰️",
+     "titre": "US Air Force confirms space weapons testing amid Chinese acceleration",
+     "resume": "Air Force Secretary Troy Meink confirmed the US military has initiated tests of orbital weapons systems to protect space infrastructure. The disclosure comes amid concerns over accelerated Chinese counter-space and orbital interceptor development.",
+     "pourquoi": "",
+     "pays": [
+      "United States",
+      "China"
      ],
      "region": "Global",
      "rubrique": "tech",
      "liens": [
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-       "titre": "NASA reveals breathtaking first images from Roman Space Telescope"
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+       "titre": "US Air Force confirms space weapons testing amid China’s own acceleration"
       },
       {
-       "source": "BBC World",
-       "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-       "titre": "Nasa publishes first images of the Universe from new space telescope"
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR3FMWmhUNF9MUXNIQTdxQ1Z1YUFZdWpIb2JmdW9KTkxFNzFmSWFrWTFGUDVLOWkwY3JEckM2cXVLeGluaWp1ZnVpRndVcXR1c2ozZmNBcXdIcTBNNUNveW03SkF1SFJuNWtYNWdwejliZkM2bnQ4cHJwU3E4MTlxVHBnVVpQbGtOY0RyQ2t1OXAzbFUxcmoySkdnWG5MNWVZRDdKYlVDX1Vrc1FmbFYwd3RwU0F3RHltNk5qRGNuUkV6TlZvYU0yRzZHXzQ2SmlDcFNr?oc=5",
+       "titre": "China says it opposes 'groundless hyping' of its military threat in space"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|NASA releases first images from Roman Space Telescope",
+     "id": "2026-12-09|US Air Force confirms space weapons testing amid Chinese acceleration",
      "fr": {
-      "titre": "La NASA publie les premières images du télescope spatial Roman",
-      "resume": "La NASA a publié les premières images haute résolution capturées par le télescope spatial Nancy Grace Roman. Ces données révèlent des vues inédites du cœur de la Voie lactée et de galaxies lointaines.",
+      "titre": "L'US Air Force confirme des essais d'armes spatiales face aux avancées chinoises",
+      "resume": "Le secrétaire à l'Air Force, Troy Meink, a confirmé que l'armée américaine procédait à des essais de systèmes d'armes orbitales pour sécuriser son infrastructure spatiale. Cette annonce intervient sur fond d'inquiétudes face à l'accélération chinoise dans le développement d'intercepteurs orbitaux et d'armes antisatellites.",
       "pays": [
-       "États-Unis"
+       "États-Unis",
+       "Chine"
       ]
      }
     }
@@ -877,33 +980,37 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "💰",
-     "titre": "China trade surplus reaches record US$1.16 trillion",
-     "resume": "China's trade surplus hit a record $1.16 trillion as strong exports, driven by global demand for artificial intelligence hardware, cushioned the domestic economy from sluggish consumer spending.",
+     "emoji": "📉",
+     "titre": "US Congress prepares stricter export curbs on Nvidia and ASML",
+     "resume": "US lawmakers advanced measures mandating tighter export controls on Nvidia AI processors and ASML lithography equipment. The legislation aims to close third-party diversion channels supplying advanced semiconductor capabilities to China.",
      "pourquoi": "",
      "pays": [
+      "United States",
+      "Netherlands",
       "China"
      ],
-     "region": "North-East Asia",
+     "region": "Americas",
      "rubrique": "economie",
      "liens": [
       {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-       "titre": "China's trade surplus hits record $1.16 trillion as AI demand powers exports"
+       "source": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRWtaLUxLX0dSSjhHX01NWEVzeU9Db1VKS1psdmdHVklSSUY2UGFUUEpEVDRvUGY0VnZTaXFzbFhiOGRONUNQeWt3UUdpNm03WXdJZ0dVTWZTSEhFQzlxU0k2T29WUjAtOHVDWlNKNWdZRVl6MkRHVGw5aWo1RkllcjBTVG5GaUJ3NWR2NTRRT3VKQlV0WV9sYTY3UGJLUjBWMHR3M1ZZSU1XbzBtTEE?oc=5",
+       "titre": "CSIS expects more export controls as U.S.-China competition intensifies"
       },
       {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/east-asia/china-trade-record-surplus-exports-strong-6621086",
-       "titre": "China's trade surplus hits record US$1.16 trillion as exports stay strong"
+       "source": "Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
+       "titre": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress"
       }
      ],
      "visuel": null,
-     "id": "2026-12-08|China trade surplus reaches record US$1.16 trillion",
+     "id": "2026-12-09|US Congress prepares stricter export curbs on Nvidia and ASML",
      "fr": {
-      "titre": "L'excédent commercial de la Chine atteint le record de 1 160 milliards de dollars",
-      "resume": "L'excédent commercial de la Chine a atteint le niveau record de 1 160 milliards de dollars, la solidité des exportations, tirée par la demande mondiale de matériel d'intelligence artificielle, ayant amorti l'impact de l'atonie de la consommation intérieure sur l'économie du pays.",
+      "titre": "Le Congrès américain prépare un durcissement des restrictions d'exportation visant Nvidia et ASML",
+      "resume": "Les parlementaires américains font avancer des mesures imposant un contrôle renforcé des exportations de processeurs pour l'IA de Nvidia et d'équipements de lithographie d'ASML. Le texte entend tarir les filières de contournement via des pays tiers alimentant Pékin en composants avancés.",
       "pays": [
+       "États-Unis",
+       "Pays-Bas",
        "Chine"
       ]
      }
@@ -913,14 +1020,9 @@
  ],
  "a_surveiller": [
   {
-   "quand": "December 11, 2026",
-   "quoi": "US federal government funding deadline risking potential shutdown and Pentagon budget freezes",
+   "quand": "December 11",
+   "quoi": "US congressional deadline to pass funding stopgap to avert government shutdown and military aid freeze",
    "liens": [
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-l-administration-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
-     "titre": "EN DIRECT, guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
@@ -929,36 +1031,71 @@
    ]
   },
   {
-   "quand": "December 17, 2026",
-   "quoi": "European Central Bank interest rate decision and assessment of member state fiscal plans",
+   "quand": "March 1, 2027",
+   "quoi": "Singapore introduces lowered legal alcohol limits for drink-driving offences",
    "liens": [
     {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html",
-     "titre": "« Une intervention de la Banque centrale européenne ne se justifie pas en cas d’absence de plan budgétaire solide en France », estime Philip Lane, chef économiste de la BCE"
+     "source": "CNA Singapour",
+     "url": "https://www.channelnewsasia.com/singapore/lower-prescribed-alcohol-limits-drink-driving-edwin-tong-6618111",
+     "titre": "‘Lives at serious risk’: Singapore to lower alcohol limits for drink-driving from Mar 1, 2027, says Edwin Tong"
+    },
+    {
+     "source": "Straits Times Singapour",
+     "url": "https://www.straitstimes.com/singapore/courts-crime/lower-alcohol-limits-to-curb-drink-driving-will-start-march-1-2027-edwin-tong",
+     "titre": "Lower alcohol limits to curb drink driving will start on March 1, 2027: Edwin Tong"
+    }
+   ]
+  },
+  {
+   "quand": "Spring 2027",
+   "quoi": "French presidential election as regional candidates launch national campaigns",
+   "liens": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+     "titre": "French right-winger Lisnard shakes up presidential race and challenges front-runners"
+    }
+   ]
+  },
+  {
+   "quand": "2027",
+   "quoi": "Targeted construction start of South Korea's Jangbogo-N nuclear-powered submarine",
+   "liens": [
+    {
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
+     "titre": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine"
     }
    ]
   }
  ],
  "hebdo": null,
  "stats": {
-  "articles": 416,
+  "articles": 431,
   "sources": 53
  },
  "fr": {
   "accroche": [
-   "L'Australie arrête un comptable de Sydney accusé d'espionnage au profit de la Chine",
-   "Gadi Eisenkot forme un gouvernement de coalition israélien pour remplacer Netanyahou",
-   "Airbus doit réaliser un record de 161 livraisons d'avions en décembre pour atteindre son objectif"
+   "Un missile houthi endommage une tour à Riyad tandis que Washington durcit les sanctions sur le pétrole iranien",
+   "L'AfD prend la tête du premier gouvernement régional d'extrême droite en Allemagne d'après-guerre en Saxe-Anhalt",
+   "Washington inculpe un cadre pour trafic vers la Chine de puces IA Nvidia via Singapour"
   ],
   "a_surveiller": [
    {
-    "quand": "11 décembre 2026",
-    "quoi": "Échéance pour le financement du gouvernement fédéral américain, risquant un shutdown et le gel du budget du Pentagone"
+    "quand": "11 décembre",
+    "quoi": "Date limite pour l'adoption d'un budget provisoire par le Congrès américain pour parer au « shutdown » et au gel de l'aide militaire"
    },
    {
-    "quand": "17 décembre 2026",
-    "quoi": "Décision de la Banque centrale européenne sur les taux d'intérêt et évaluation des plans budgétaires des États membres"
+    "quand": "1er mars 2027",
+    "quoi": "Entrée en vigueur à Singapour d'un abaissement du taux légal d'alcoolémie au volant"
+   },
+   {
+    "quand": "Printemps 2027",
+    "quoi": "Élection présidentielle en France alors que les figures politiques locales lancent leur campagne nationale"
+   },
+   {
+    "quand": "2027",
+    "quoi": "Mise en chantier ciblée du sous-marin nucléaire sud-coréen Jangbogo-N"
    }
   ]
  }
