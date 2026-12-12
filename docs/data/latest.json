@@ -1,149 +1,57 @@
 {
- "date": "2026-12-11",
- "date_label": "Friday, December 11, 2026",
- "genere_le": "2026-12-11T19:49:38+08:00",
+ "date": "2026-12-12",
+ "date_label": "Saturday, December 12, 2026",
+ "genere_le": "2026-12-12T20:00:03+08:00",
  "mode": "ia",
- "modele": "gemini-3.6-flash",
+ "modele": "gemini-flash-latest",
  "accroche": [
-  "Gadi Eisenkot ousted Netanyahu to become Israel's new prime minister",
-  "Indonesian parliament elects Agriculture Minister Amran Sulaiman as new vice-president",
-  "North Korea rejects denuclearisation following two days of missile testing"
+  "Japan approves record 410 billion dollar five-year defence plan",
+  "Lethal strikes rock Ukraine as Trump floats holiday ceasefire",
+  "Deadly explosion hits Serbian defence munitions plant injuring hundreds"
  ],
  "essentiel": [
   {
-   "suite": true,
-   "remplace": "2026-12-10|Israeli parliament prepares vote of confidence to replace Netanyahu with Eisenkot",
-   "emoji": "🗳️",
-   "titre": "Gadi Eisenkot becomes Israel's new prime minister",
-   "resume": "Former military chief Gadi Eisenkot has taken office after the Knesset approved his minority government, ending Benjamin Netanyahu's 19-year tenure. Netanyahu called for public protests while President Trump offered congratulations.",
+   "suite": false,
+   "remplace": null,
+   "emoji": "💰",
+   "titre": "Japan unveils record $410bn five-year defence spending plan",
+   "resume": "Tokyo has approved a 66.3 trillion yen five-year defence plan, marking a 54% increase over previous allocations. The spending prioritises counterstrike capabilities, though it falls short of Washington's 3.5% GDP target.",
    "pourquoi": "",
    "pays": [
-    "Israel"
-   ],
-   "region": "Middle East",
-   "rubrique": "elections",
-   "liens": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-     "titre": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on"
-    },
-    {
-     "source": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX3V6TmMydHJIQUpQNjhNOE8tX0JjOEVEeV9GZUpWWkVQYXpDN2hTVENhY2h3MUJMTjk0eUZwcXBsWTFteV80QURIM0E3aklSVl9lRTNscWhpbFo0M0NVZm5rTkhZSGxOYmdQbnpMSGNhUnhrUjduekFpcjI0TTJ0SENMVWVHMnEx?oc=5",
-     "titre": "5 Things to Know About Gadi Eisenkot, Israel’s Next Leader"
-    },
-    {
-     "source": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-rallies",
-     "titre": "New Israel PM Eisenkot vows to turn page as Netanyahu urges rallies"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-     "titre": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government"
-    }
-   ],
-   "visuel": {
-    "nom": "Gadi Eisenkot",
-    "description": "Prime Minister of Israel since 2026",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
-    "page": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-    "type": "person"
-   },
-   "id": "2026-12-11|Gadi Eisenkot becomes Israel's new prime minister",
-   "fr": {
-    "titre": "Gadi Eisenkot devient le nouveau Premier ministre d'Israël",
-    "resume": "L'ancien chef d'État-Major Gadi Eisenkot a pris ses fonctions après l'approbation par la Knesset de son gouvernement minoritaire, mettant fin aux 19 ans de mandat de Benyamin Netanyahou. Ce dernier a appelé à des manifestations publiques, tandis que le président Trump lui a adressé ses félicitations.",
-    "pays": [
-     "Israël"
-    ]
-   }
-  },
-  {
-   "suite": true,
-   "remplace": "2026-12-10|Indonesian parliament prepares to elect new Vice President",
-   "emoji": "🗳️",
-   "titre": "Indonesian parliament selects Andi Amran Sulaiman as Vice-President",
-   "resume": "The People's Consultative Assembly elected Agriculture Minister Andi Amran Sulaiman as Vice-President to succeed Gibran Rakabuming Raka. The appointment ends weeks of political uncertainty following Gibran's resignation.",
-   "pourquoi": "",
-   "pays": [
-    "Indonesia"
-   ],
-   "region": "South-East Asia",
-   "rubrique": "elections",
-   "liens": [
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGY0enZpRE9qSmpJTGMzakZCT0RZZDRKeEtkbnhCV0lmZ0FUWnBDWmV2cWV3eXBfTk85SXhmTUo5MDRzcC1obTRKRk5pc0VMTnB3TUVaNUx5TTRoYTVHMFhiVWYxaVdqaWoxNzZ2aVdQY2VydFFtcnZlS04ydng5Z0lxSFVzWTBUWXhTanNxaTdTd1czaEx2eWJjM3duZ0M5WUYwbUp5SWozZlRkOHl6cnBJUzhDc1F6RDJJQWo0NmZFQQ?oc=5",
-     "titre": "Indonesian parliament picks agriculture minister as new vice president"
-    },
-    {
-     "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
-     "titre": "Indonesia picks Agriculture Minister Amran as new vice-president after Sugiono withdraws"
-    },
-    {
-     "source": "CNA Asie",
-     "url": "https://www.channelnewsasia.com/asia/indonesia-vice-president-andi-amran-sulaiman-6683521",
-     "titre": "Agriculture Minister Amran picked as Indonesia’s new vice-president"
-    },
-    {
-     "source": "ANTARA News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPenBzdHh3eklHYjBrUWRvQjZaaWVJSFU3WFFGM002Z29PTHE4Nk1MaWYzSXU3MllxQXp6TVNMRF85Sk9sUE1Vb1B3XzRGZy0tOVBzSUtEVE9BdHVQRm4tZWhpTFdMUS1HRkx3UnU0ZlN4c0RsR1FBVm5abmNUS3VMZGtJbUVqWGstNDVDUEhSZHJDMmZQcnZrQ3ppSUk2LS1Memh2a0lQONIBrAFBVV95cUxPaWtmd3l3cGtwdWdKU0NlZFlDT19XSzVpb0FNNkZHQ0pubi1IbDM0OXIzX19ZZ0dDY2pNcXFDOGgwUGtxQXFSZFZlVmV2cmo1WmgtcTU4S1lmQkctX1UxZ05uX1k4WThnYTdCLVNhTndnSXhTQWVyVFdCUnJyWDZnaG5JYlNPakNCWjdUb1lCZXQ3UUJUTlFyMTVqZTRLNXA4eXFSQzQxY0tfdkFP?oc=5",
-     "titre": "Indonesias MPR opens VP election session with near-full attendance"
-    }
-   ],
-   "visuel": {
-    "nom": "Andi Amran Sulaiman",
-    "description": "Vice President of Indonesia since 2026",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Andi_Amran_Sulaiman_-_Wakil_Presiden_Republik_Indonesia.jpg/960px-Andi_Amran_Sulaiman_-_Wakil_Presiden_Republik_Indonesia.jpg",
-    "page": "https://en.wikipedia.org/wiki/Andi_Amran_Sulaiman",
-    "type": "person"
-   },
-   "id": "2026-12-11|Indonesian parliament selects Andi Amran Sulaiman as Vice-President",
-   "fr": {
-    "titre": "Le Parlement indonésien choisit Andi Amran Sulaiman comme vice-président",
-    "resume": "L'Assemblée délibérative du peuple a élu le ministre de l'Agriculture, Andi Amran Sulaiman, au poste de vice-président pour succéder à Gibran Rakabuming Raka. Cette nomination met fin à des semaines d'incertitude politique consécutives à la démission de ce dernier.",
-    "pays": [
-     "Indonésie"
-    ]
-   }
-  },
-  {
-   "suite": true,
-   "remplace": "2026-12-10|North Korea conducts second consecutive day of ballistic missile tests",
-   "emoji": "⚠️",
-   "titre": "North Korea declares nuclear status permanent and rejects denuclearisation",
-   "resume": "Following two consecutive days of ballistic missile tests, Pyongyang stated its nuclear status will remain permanent. North Korea condemned US-South Korean deterrence talks and labelled denuclearisation calls an unpardonable provocation.",
-   "pourquoi": "",
-   "pays": [
-    "North Korea",
-    "South Korea",
+    "Japan",
     "United States"
    ],
    "region": "North-East Asia",
    "rubrique": "asie",
    "liens": [
     {
-     "source": "Yonhap (Corée du Nord)",
-     "url": "https://en.yna.co.kr/view/AEN20261211000651315",
-     "titre": "(LEAD) N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy"
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
+     "titre": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead"
     },
     {
      "source": "CNA Asie",
-     "url": "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031",
-     "titre": "Pyongyang warns US, South Korea ‘will pay dearly’ for calls to drop nuclear programme"
+     "url": "https://www.channelnewsasia.com/east-asia/japan-410-billion-defence-plan-military-6710676",
+     "titre": "Japan sets US$410 billion defence plan as US presses allies for more"
+    },
+    {
+     "source": "Inquirer.net",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2k1Uy02RDFzbzdQdDhzWnpqUm92UTBCakNDRVI4R0xVZmZqbTE5b2xXVDlfRHpUbEpVUkwzWkliNmVUSlJ1elNPWXB3ajh6OEM5blBIb3MzdXpXQkkzQ2ZMOXYzb2szU1haUVR2QUNkTklEY0wxM2c0NGRWMTNPNGpPR0NNNUdoUnd5YjFUbzNzWVRLamRVam1DMVVVRWdYam5fY1h30gGrAUFVX3lxTE9GU0prMTFfMElhTjBNVzVJQ25jbURGcndySTZIRl9hMWRqdmI2amJHeVU4bi15RFBoNmlNM2xQU2FkRHIxLXZxd2czRVdfWnh0MVphOHhMWW1ra3d6ZW1aVG16dXY3NGFyLV9PUkhGaERYR3owaTdYeHNPVkFyTWRweVctM1hnTTctWXJhckNOcFBWcVM4OGVxcl9zVGNJVkxubEFaSmg3bEZEaw?oc=5",
+     "titre": "Japan announces record military buildup amid regional tensions"
+    },
+    {
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more",
+     "titre": "Japan sets $410 billion defence plan as US presses allies for more"
     }
    ],
    "visuel": null,
-   "id": "2026-12-11|North Korea declares nuclear status permanent and rejects denuclearisation",
+   "id": "2026-12-12|Japan unveils record $410bn five-year defence spending plan",
    "fr": {
-    "titre": "La Corée du Nord rend son statut nucléaire permanent et rejette la dénucléarisation",
-    "resume": "Après deux jours consécutifs de tir de missiles balistiques, Pyongyang a déclaré que son statut nucléaire resterait permanent. La Corée du Nord a condamné les discussions de dissuasion entre les États-Unis et la Corée du Sud, qualifiant les appels à la dénucléarisation de provocation impardonnable.",
+    "titre": "Le Japon dévoile un plan quinquennal record de 410 milliards de dollars pour sa défense",
+    "resume": "Tokyo a approuvé un plan quinquennal de défense de 66 300 milliards de yens, en hausse de 54 % par rapport aux dotations précédentes. Ces dépenses accordent la priorité aux capacités de contre-attaque, tout en restant en deçà de l'objectif de 3,5 % du PIB fixé par Washington.",
     "pays": [
-     "Corée du Nord",
-     "Corée du Sud",
+     "Japon",
      "États-Unis"
     ]
    }
@@ -151,29 +59,163 @@
   {
    "suite": false,
    "remplace": null,
-   "emoji": "🚀",
-   "titre": "France orders NCM Mk2 naval cruise missile from MBDA",
-   "resume": "France's DGA signed a development and production contract with MBDA for the NCM Mk2 naval cruise missile. Deliveries of the upgraded deep-strike weapon are scheduled to begin in 2030.",
+   "emoji": "💥",
+   "titre": "Lethal strikes hit Ukraine as Trump proposes holiday ceasefire",
+   "resume": "Russian missile strikes on buses in Zaporizhzhia killed 25 civilians, while a car bombing in Kyiv assassinated a senior commander. Donald Trump claimed Vladimir Putin agreed in principle to a holiday ceasefire and prisoner swap.",
    "pourquoi": "",
    "pays": [
-    "France"
+    "Ukraine",
+    "Russia",
+    "United States"
    ],
-   "region": "Europe",
-   "rubrique": "industrie",
+   "region": "Russia-Ukraine",
+   "rubrique": "ukraine",
    "liens": [
     {
-     "source": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
-     "titre": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA"
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-a-zaporijia-le-bilan-s-alourdit-avec-27-personnes-tuees-dont-un-enfant-apres-le-bombardement-d-un-car-et-d-un-minibus_6818765_3210.html",
+     "titre": "EN DIRECT, guerre en Ukraine : à Zaporijia, le bilan s’alourdit avec 27 personnes tuées, dont un enfant, dans le bombardement d’un car et d’un minibus"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+    },
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+     "titre": "Russia’s Putin agrees to a holiday ceasefire in Ukraine"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
+     "titre": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes"
     }
    ],
    "visuel": null,
-   "id": "2026-12-11|France orders NCM Mk2 naval cruise missile from MBDA",
+   "id": "2026-12-12|Lethal strikes hit Ukraine as Trump proposes holiday ceasefire",
    "fr": {
-    "titre": "La France commande le missile de croisière naval NCM Mk2 auprès de MBDA",
-    "resume": "La DGA a signé avec MBDA un contrat de développement et de production pour le missile de croisière naval NCM Mk2. Les livraisons de cette arme de frappe dans la profondeur modernisée doivent débuter en 2030.",
+    "titre": "Frappes meurtrières en Ukraine tandis que Trump propose un cessez-le-feu pour les fêtes",
+    "resume": "Des frappes de missiles russes sur des bus à Zaporijjia ont tué 25 civils, tandis qu'un attentat à la voiture piégée à Kiev a coûté la vie à un haut commandant. Donald Trump a affirmé que Vladimir Poutine avait donné son accord de principe à un cessez-le-feu pour les fêtes et à un échange de prisonniers.",
     "pays": [
-     "France"
+     "Ukraine",
+     "Russie",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "🏭",
+   "titre": "Deadly blasts rip through Serbian defence explosives facility",
+   "resume": "Multiple detonations devastated the Prva Iskra defence explosives factory southwest of Belgrade, killing several people and injuring roughly 700. A blast inside an explosives drying unit triggered secondary explosions, prompting widespread town evacuations.",
+   "pourquoi": "",
+   "pays": [
+    "Serbia"
+   ],
+   "region": "Europe",
+   "rubrique": "europe",
+   "liens": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+     "titre": "'It's a catastrophe': Moment blast rips through Serbia explosives factory"
+    },
+    {
+     "source": "Le Figaro",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMGZNNWVFQ3c5QWN1eWNZWnJEcXZVem94U2lsbXhzRDFMemIzS1RvS0dVX3FxNmNZck4yaW1SMnRzcVBEbDdnX2NHSWdZRmZhSUt1d29iWXB1QnpNNUZUS2JPWG55WDBHQi1XTVNOMWlCMG5vQjM5VjVITm42OVYxcjYwTXhSdUE2b19PUEZLdktYa2JNNkRCUmlFZEY5ckdCb2ZvQzZGZUwwcVpTN0xxQXJPcTNaQjJmX1I2Vkl0X0NwblBpVHg2bG5sMERxZkw0ZVRYdlN5Mm9oeWh1czM0R2pON1hwMmJ2WWdPTjA3ZE1wSjhw?oc=5",
+     "titre": "Bombardée par l’Otan, endeuillée en 2006 : l’histoire mouvementée de Prva Iskra, l’usine d’explosifs dévastée en Serbie"
+    },
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
+     "titre": "Blasts at Serbia factory injure hundreds and force evacuations"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+     "titre": "Large blasts in explosives factory near Belgrade"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-12|Deadly blasts rip through Serbian defence explosives facility",
+   "fr": {
+    "titre": "Des explosions meurtrières ravagent une usine d'explosifs militaires en Serbie",
+    "resume": "De multiples détonations ont dévasté l'usine d'explosifs militaires Prva Iskra, au sud-ouest de Belgrade, faisant plusieurs morts et environ 700 blessés. Une explosion dans une unité de séchage a provoqué des déflagrations secondaires, entraînant l'évacuation massive de la ville.",
+    "pays": [
+     "Serbie"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-09|Houthi missile damages Riyadh Kingdom Tower",
+   "emoji": "🛡️",
+   "titre": "Saudi air defences intercept Houthi missile and drone assault on Riyadh",
+   "resume": "Saudi-led coalition air defences intercepted several Houthi ballistic missiles and attack drones launched towards Riyadh. The strikes followed Houthi warnings urging the immediate evacuation of towers in the capital's financial district.",
+   "pourquoi": "",
+   "pays": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "region": "Middle East",
+   "rubrique": "defense_aerienne",
+   "liens": [
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-riyadh",
+     "titre": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-12|Saudi air defences intercept Houthi missile and drone assault on Riyadh",
+   "fr": {
+    "titre": "La défense aérienne saoudienne intercepte une attaque de missiles et de drones houthis contre Riyad",
+    "resume": "La défense aérienne de la coalition menée par Riyad a intercepté plusieurs missiles balistiques et drones d'attaque houthis tirés vers Riyad. Ces frappes font suite à des avertissements des Houthis intimant l'évacuation immédiate de tours du quartier financier de la capitale.",
+    "pays": [
+     "Arabie saoudite",
+     "Yémen"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "⚖️",
+   "titre": "Catalan leader Carles Puigdemont returns to Spain after nine-year exile",
+   "resume": "Former Catalan president Carles Puigdemont returned to Spain after fleeing to Belgium following the 2017 independence referendum. His return comes after Spain's Supreme Court granted him amnesty, clearing remaining arrest warrants.",
+   "pourquoi": "",
+   "pays": [
+    "Spain"
+   ],
+   "region": "Europe",
+   "rubrique": "elections",
+   "liens": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+     "titre": "Catalan separatist Puigdemont returns to Spain after nine years of exile"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html",
+     "titre": "Carles Puigdemont, le retour en Catalogne d’un indépendantiste en quête de revanche"
+    }
+   ],
+   "visuel": {
+    "nom": "Carles Puigdemont",
+    "description": "Politician and journalist from Catalonia, Spain (born 1962)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Carles_Puigdemont_2024.jpg/960px-Carles_Puigdemont_2024.jpg",
+    "page": "https://en.wikipedia.org/wiki/Carles_Puigdemont",
+    "type": "person"
+   },
+   "id": "2026-12-12|Catalan leader Carles Puigdemont returns to Spain after nine-year exile",
+   "fr": {
+    "titre": "Le dirigeant catalan Carles Puigdemont rentre en Espagne après neuf ans d'exil",
+    "resume": "L'ancien président catalan Carles Puigdemont est rentré en Espagne après s'être réfugié en Belgique au lendemain du référendum d'indépendance de 2017. Son retour intervient après la décision du Tribunal suprême espagnol de lui accorder l'amnistie, levant ainsi les mandats d'arrêt encore actifs.",
+    "pays": [
+     "Espagne"
     ]
    }
   }
@@ -184,119 +226,70 @@
    "titre": "Airbus News",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-09|Airbus adapts Tiger attack helicopter for counter-drone missions",
-     "emoji": "🚁",
-     "titre": "Airbus begins flight tests of Tiger Mark III and promotes drone-killer role",
-     "resume": "Airbus Helicopters has commenced flight testing of the Tiger Mark III. Airbus is actively promoting the upgraded combat helicopter's counter-drone capabilities following operational success in the Middle East.",
-     "pourquoi": "",
-     "pays": [
-      "France"
-     ],
-     "region": "Europe",
-     "rubrique": "airbus",
-     "liens": [
-      {
-       "source": "Airbus",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWllOM2FmOEdZQWpPNDJvSUxjX3lmdnVkTTV1Q0NZR011Z2wtZ0RPdVBSWmxJSnNXaUV1OU5iRnJncm92OTJEVVZELWZXMVJmVDFPbWpMak5tYmI2Uk00amVnbGY0ZDM3cDVRZjB1cm5WLVd3eDRSaWFmME1NemZGT0F6RW1vdnhjT1B5aHpReVA2TU84NG4zazJpSEY4azRaVndxSVB6eDdhY0RsTmtDaWRYTU9ROXBoX3U4?oc=5",
-       "titre": "Tiger Mark III helicopter starts flight testing"
-      },
-      {
-       "source": "Breaking Defense",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkItX1VWTDFTeXRzZ2tqd1p2Nk5HZ3RSblAtYXlaZFFjNm1RdnZOVnFNTHpvbTJBVDBOdE9ZUHZDRWpFZTJTaEFQMlJ4MzRBRktyd3JEUjhaOVcwb2stVk9JVTdBNWNVdC01UEk2MmJtN1FQcW9XUlR1ZTV2TTRsamhERW83cGc4SW9IWlZ0THVLeXdmOFRhOGxpRFk5UjNmZERpNXlPYXM1ZlBCbzlXSTYzblY1b0s2MHdn?oc=5",
-       "titre": "Airbus pushes drone-killer role for Tiger helo after French success in Middle East"
-      }
-     ],
-     "visuel": {
-      "nom": "Eurocopter Tiger",
-      "description": "European attack helicopter",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/20170810034242%21Eurocopter_EC-665_Tiger_UHT%2C_Germany_-_Army_AN1547188_%282%29.jpg/960px-20170810034242%21Eurocopter_EC-665_Tiger_UHT%2C_Germany_-_Army_AN1547188_%282%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Eurocopter_Tiger",
-      "type": "platform"
-     },
-     "id": "2026-12-11|Airbus begins flight tests of Tiger Mark III and promotes drone-killer role",
-     "fr": {
-      "titre": "Airbus débute les essais en vol du Tigre Mark III et promeut son rôle de destructeur de drones",
-      "resume": "Airbus Helicopters a commencé les essais en vol du Tigre Mark III. Airbus promeut activement les capacités anti-drones de cet hélicoptère de combat modernisé à la suite de succès opérationnels au Moyen-Orient.",
-      "pays": [
-       "France"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🤝",
-     "titre": "Vietnam's Viettel signs helicopter partnership with Airbus unit",
-     "resume": "Vietnamese defence conglomerate Viettel signed a strategic cooperation agreement with Airbus Helicopters. The partnership aims to enhance domestic helicopter maintenance, industrial capabilities, and regional aerospace support.",
-     "pourquoi": "",
-     "pays": [
-      "Vietnam",
-      "France"
-     ],
-     "region": "South-East Asia",
-     "rubrique": "airbus",
-     "liens": [
-      {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRldMTVVnWl95RWJOQlFKNmlIZ1RGQi00aktHanRkYmVZdkgtUEJ3ZzV0ZVpmZHBUc0xkZngzbV8tMDlTWjNWMHRMOGlyOGpiYVJhbFY5ZTZEb0VDM2FRWDBrNWwyRDV6SlpuLVItSTBmdlMzOXN6ZUw2LW1Jd2JNYi1vUzFtbXpXM09VVlo0WW1peG50S09rajBMay1DemYzYjB5Q1ZkMVczVVY2ejBwU1FQNG02ajIyZTA1X0VlMkRQYU1Pc016eA?oc=5",
-       "titre": "Vietnam's Viettel signs helicopter industry cooperation deal with Airbus unit"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-11|Vietnam's Viettel signs helicopter partnership with Airbus unit",
-     "fr": {
-      "titre": "Le groupe vietnamien Viettel signe un partenariat hélicoptères avec une filiale d'Airbus",
-      "resume": "Le conglomérat de défense vietnamien Viettel a signé un accord de coopération stratégique avec Airbus Helicopters. Ce partenariat vise à renforcer la maintenance nationale des hélicoptères, les capacités industrielles et le soutien aéronautique régional.",
-      "pays": [
-       "Viêt Nam",
-       "France"
-      ]
-     }
-    },
-    {
      "suite": false,
      "remplace": null,
      "emoji": "🛩️",
-     "titre": "EASA approves AeroShark drag-reducing film for Airbus A330",
-     "resume": "The European Union Aviation Safety Agency granted approval for Lufthansa Technik's AeroShark surface film on Airbus A330 aircraft. The riblet film reduces aerodynamic drag and lowers fuel consumption.",
+     "titre": "American Airlines evaluates maiden Airbus A350 widebody order",
+     "resume": "American Airlines is in active talks to purchase Airbus A350 widebody jets as part of a split long-haul fleet order. The procurement would introduce Airbus twin-aisle aircraft to the carrier's currently all-Boeing long-range fleet.",
      "pourquoi": "",
      "pays": [
-      "Germany",
-      "Europe"
+      "United States",
+      "France",
+      "Germany"
+     ],
+     "region": "Americas",
+     "rubrique": "airbus",
+     "liens": [
+      {
+       "source": "Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjVGaXhlTS1wZHB0bUpEN3VRbkg0QWlYY2czUkRlSXpjRmdUTm5VVGxCSFpOUExpN3VadGJpbnkza2VSN3JpRGthaEdqaFhoM3NWbE1yUV84R1dlVDlONEtaY1M1bUxMNlJZZGtkMUZJM3dmMDJ2X0JlWWtBT2E2OFNNMzNNdWs3Y1RMUElTS0RKWUp3X2VuQkhoSGMwUWN5Z24tVldacGpSZGtuQUdjNHdrX08zZw?oc=5",
+       "titre": "American Air Eyes First Airbus A350 Deal in Split Widebody Order"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-12|American Airlines evaluates maiden Airbus A350 widebody order",
+     "fr": {
+      "titre": "American Airlines étudie sa première commande de gros-porteurs Airbus A350",
+      "resume": "American Airlines mène des pourparlers actifs pour acquérir des gros-porteurs Airbus A350 dans le cadre d'une commande partagée pour sa flotte long-courrier. Ce contrat introduirait des bi-couloirs Airbus au sein d'une flotte long-courrier aujourd'hui exclusivement composée de Boeing.",
+      "pays": [
+       "États-Unis",
+       "France",
+       "Allemagne"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🇬🇧",
+     "titre": "UK commits nearly £4bn to Eurofighter Typhoon fleet sustainment",
+     "resume": "The Royal Air Force has committed nearly 4 billion pounds to maintain its fleet of 111 Eurofighter Typhoons. The investment secures engineering support, ensuring the platform remains the backbone of British combat aviation.",
+     "pourquoi": "",
+     "pays": [
+      "United Kingdom"
      ],
      "region": "Europe",
      "rubrique": "airbus",
      "liens": [
       {
-       "source": "FlightGlobal",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmptbEZrVnI5TGZMMEpndzhLazNEZkltSE0yWXF1dzhEVnBISGJRS0RoNUtqZFVmal91X0JOYVp1WHJYbGx0NGJ6Rnpxbkl5bmpyRnh3Uk9PZ1NNZGd2TGJKQXFlWExXNmtVQU8zMG9uNEhMRml3emV6ODViTmZkbGc5SktyR1R2MUVBQktadGJsZ2lZaTlfckNNSndVU1c4aEFETVN3?oc=5",
-       "titre": "EASA approves AeroShark film for A330 applications"
-      },
-      {
-       "source": "Aviation Week",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX19DNlhVNGtKRkhHd0ZRTzJ1M25DRGRGRUx4czlZOXp0c2JLMGYyVkNJUjk1aVJRbUlGVDFoeXFBTUVwVGhmb2VZYllhUWFtMnE0MG51M0xJZWhBRmlNdVI2clI4U3R0QzJVQkJOeF84ZEJJemtHXzVoR29oQWR5NUhhOEhmbmVTVy05NUxLTFZPaHdmbWtMV1VHOGxCT0NnY01tMlIxZTFPVFFkQW1vU1d1cXNyOFpKNGNxbFN3azZwdw?oc=5",
-       "titre": "Lufthansa Technik's Aeroshark Film Receives EASA Nod On Airbus A330"
-      },
-      {
-       "source": "AeroTime",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdElOVUl6X0RZWUlqcWh0dWM2Ynl1OWZjU1hmZlVCZDYzSzEwS1F6VmRXX1d2dmJHdXQ4U3BYYTZaT21ON2plNjNkVGhmM1RHcmZEb2xmOS02ODlmekstNnRBTzFrSjN6SGJackpMRnprelY4cXpCOFZSQ1d0eWlSSdIBhgFBVV95cUxNZm1nR0hNaEtuUDB1VFhXUFloanh3S0NPQVdxcUhWRDlLQkdwQUQ5TUh5N2dpVmtSRTZBSWhNVGI4dEhibnUxQWRIUW9jQWJCVFJHcW5KNzlZTWxQUUM2OGxMakdFRzJLNW9VZDAzUkNZcDNyMXhiTV9pV1ltbzVLdU9wVkdKQQ?oc=5",
-       "titre": "EASA approves fuel-saving ‘sharkskin’ for Airbus A330s"
-      },
-      {
-       "source": "Aviation International News",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEpQblFkNkVqQ3ZKY1I3M1FpRlNvU2N3WXozd1hLYjhKTTh3Z0k5UXprc3Rvbmo3MnpGTTJTYXktWEk2RmxEN2NzMGpqNEt0NkRFZDFxT1c2dnZycl9TMW5ZQnhBbGV2aUJ1SWQ1blBjNmdxLVcxZm1pWGxLUFVqSEtOVy1GQzdqQzRKQ3dDelluMS1lV3Yxd01aMlpkWi11bEp6eG1IblVZM1hIREU3cTFvSEFwWWM?oc=5",
-       "titre": "EASA Approves Lufthansa Technik’s AeroShark Aerodynamic Coating for A330s"
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/11/la-royal-air-force-investit-pres-de-4-milliards-de-livres-sterling-pour-la-maintenance-de-ses-eurofighter-typhoon/",
+       "titre": "La Royal Air Force investit près de 4 milliards de livres sterling pour la maintenance de ses Eurofighter Typhoon"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-11|EASA approves AeroShark drag-reducing film for Airbus A330",
+     "visuel": {
+      "nom": "Eurofighter Typhoon",
+      "description": "1994 multi-role combat aircraft family by Eurofighter",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg/960px-RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
+      "page": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+      "type": "platform"
+     },
+     "id": "2026-12-12|UK commits nearly £4bn to Eurofighter Typhoon fleet sustainment",
      "fr": {
-      "titre": "L'AESA approuve le film AeroShark réducteur de traînée pour l'Airbus A330",
-      "resume": "L'Agence européenne de la sécurité aérienne a accordé son homologation pour le film de surface AeroShark de Lufthansa Technik sur les Airbus A330. Ce film rainuré réduit la traînée aérodynamique et diminue la consommation de carburant.",
+      "titre": "Le Royaume-Uni engage près de 4 milliards de livres pour le maintien de sa flotte d'Eurofighter Typhoon",
+      "resume": "La Royal Air Force a engagé près de 4 milliards de livres sterling pour entretenir sa flotte de 111 Eurofighter Typhoon. Cet investissement garantit le soutien d'ingénierie, permettant à l'appareil de demeurer la colonne vertébrale de l'aviation de combat britannique.",
       "pays": [
-       "Allemagne",
-       "Europe"
+       "Royaume-Uni"
       ]
      }
     }
@@ -307,85 +300,43 @@
    "titre": "World",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
+     "suite": true,
+     "remplace": "2026-12-11|Indian Prime Minister Modi visits Canada to rebuild trade ties",
      "emoji": "🤝",
-     "titre": "Canada to establish its first dedicated foreign intelligence agency",
-     "resume": "Prime Minister Mark Carney announced Canada will create its first dedicated foreign human intelligence service. The initiative will close a gap among G7 nations and bolster trade and diplomatic intelligence.",
+     "titre": "Canada and India seal free trade agreement to heal diplomatic rift",
+     "resume": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi signed an ambitious bilateral free trade agreement. The pact cements a formal diplomatic reconciliation following months of bitter dispute over Sikh separatist assassinations.",
      "pourquoi": "",
      "pays": [
-      "Canada"
+      "Canada",
+      "India"
      ],
      "region": "Americas",
      "rubrique": "monde",
      "liens": [
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/video/2026/12/12/video-narendra-modi-recu-au-canada-pour-signer-un-accord-de-libre-echange-ambitieux_6821160_3210.html",
+       "titre": "VIDÉO. Narendra Modi reçu au Canada pour signer un accord de libre-échange ambitieux"
+      },
       {
        "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/canada-foreign-spy-service-gather-intelligence-trade-diplomacy-6708401",
-       "titre": "Canada will create foreign spy service to gather intelligence on trade and diplomacy"
+       "url": "https://www.channelnewsasia.com/world/narendra-modi-new-momentum-india-canada-ties-6711716",
+       "titre": "Indian PM hails 'new momentum' in Canada ties in Toronto stadium speech"
       },
       {
-       "source": "Japan Times",
-       "url": "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/",
-       "titre": "Canada to launch foreign intel service, Carney says"
-      },
-      {
-       "source": "BBC World",
-       "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-       "titre": "Canada has been quietly building its first ever foreign spy service, Carney says"
+       "source": "BBC Asia",
+       "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+       "titre": "How Canada's Carney and India's Modi are mending ruptured ties"
       }
      ],
      "visuel": null,
-     "id": "2026-12-11|Canada to establish its first dedicated foreign intelligence agency",
+     "id": "2026-12-12|Canada and India seal free trade agreement to heal diplomatic rift",
      "fr": {
-      "titre": "Le Canada va créer son premier service de renseignement extérieur dédié",
-      "resume": "Le Premier ministre Mark Carney a annoncé que le Canada allait créer son premier service dédié au renseignement humain extérieur. Cette initiative comblera un retard par rapport aux autres pays du G7 et renforcera le renseignement commercial et diplomatique.",
+      "titre": "Le Canada et l'Inde scellent un accord de libre-échange pour solder leur crise diplomatique",
+      "resume": "Le Premier ministre canadien Mark Carney et son homologue indien Narendra Modi ont signé un accord ambitieux de libre-échange. Ce pacte entérine une réconciliation diplomatique formelle après des mois de vives tensions nées de l'assassinat de séparatistes sikhs.",
       "pays": [
-       "Canada"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🚢",
-     "titre": "US Navy establishes 9th Fleet to command nuclear submarine deterrence",
-     "resume": "The US Navy established U.S. 9th Fleet in Norfolk to command strategic nuclear deterrence assets. The new fleet will oversee ballistic missile submarines, E-6B communications aircraft, and associated naval facilities.",
-     "pourquoi": "",
-     "pays": [
-      "United States"
-     ],
-     "region": "Americas",
-     "rubrique": "monde",
-     "liens": [
-      {
-       "source": "Janes Defence Intelligence",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU0RGME92S2x5SWR5VUY3ekpKdENVeThsLUJwZEtJQktSQzVDSGZNV3NYSXNrTERud3JNanlMelpRRllQaVBvUWFDajMzSXdoNk5yZ0JiNkZiOUN0WHp4c1c0UDdHQXlRZ1pSR1UxMTZnUjcxOU9rVDZtN2JTRkJxSDQ1MnRoSC1GdE5KQ3dWbmxWMlZoRldiZkNOQ29WVUtiT2pWZGlnQWdka0hDamVTclNZTXE5Z1ZqbzNGVU02TVpYMk1UYUVPbkVyRWVvRmJkMFJ2NnNnMzlaQ25aMzdR?oc=5",
-       "titre": "US Navy establishes US 9th Fleet to oversee ballistic-missile submarine force"
-      },
-      {
-       "source": "Naval News",
-       "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/",
-       "titre": "U.S. Navy Establishes 9th Fleet to Command Strategic Nuclear Deterrence Forces"
-      },
-      {
-       "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanU1TXRXbFpKWlA5V1p6cVg2eHN6QzRiYXRXSXRwZzFud212b041c3ZPaHl1UWw0X1BJUU9TU3kwS1N6eTVaSTd3dUJaT0FtWFNUSWI4Z05GNm9QT2ZkbVBiRl9lRzBKc2p4SlJFc0NsLVlTMVpobjdIamVCQzNGbGtZdmszenZoZFlyZmJFY3doQmF5YVJUUXlJVS0xX09qdmJsVm81Rk93Y1l6QmlOU1ctLTZOVjBLZmZyM2lEQ0NoOFFyTEV3?oc=5",
-       "titre": "U.S. Navy says new 9th Fleet will command ballistic missile submarines and nuclear deterrence forces"
-      },
-      {
-       "source": "Defense News",
-       "url": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-       "titre": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-11|US Navy establishes 9th Fleet to command nuclear submarine deterrence",
-     "fr": {
-      "titre": "La US Navy crée la 9e Flotte pour commander la dissuasion sous-marine nucléaire",
-      "resume": "La US Navy a créé la 9e Flotte américaine à Norfolk pour commander les moyens de dissuasion nucléaire stratégique. La nouvelle flotte supervisera les sous-marins nucléaires lanceurs d'engins, les avions de communication E-6B et les installations navales associées.",
-      "pays": [
-       "États-Unis"
+       "Canada",
+       "Inde"
       ]
      }
     }
@@ -398,151 +349,108 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🇸🇬",
-     "titre": "Sea to build S$1.2bn AI data centre on Singapore's Jurong Island",
-     "resume": "Singapore tech firm Sea announced plans to invest over S$1.2 billion in a new AI data centre on Jurong Island. Operational by 2029, the facility will support advanced computing infrastructure.",
+     "emoji": "🚀",
+     "titre": "Japan deploys long-range glide missiles on Hokkaido facing Russia",
+     "resume": "Japan has deployed a new long-range glide missile system on Hokkaido, prompting immediate diplomatic objections from Moscow. The operational fielding follows successful firing tests of upgraded ship-launched Type 12 anti-ship missiles near Iwo Jima.",
      "pourquoi": "",
      "pays": [
-      "Singapore"
+      "Japan",
+      "Russia"
      ],
-     "region": "South-East Asia",
+     "region": "North-East Asia",
      "rubrique": "asie",
      "liens": [
       {
-       "source": "CNA Singapour",
-       "url": "https://www.channelnewsasia.com/singapore/sea-ai-data-centre-jurong-island-6689991",
-       "titre": "Tech giant Sea to invest over S$1.2 billion in AI data centre on Jurong Island"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-11|Sea to build S$1.2bn AI data centre on Singapore's Jurong Island",
-     "fr": {
-      "titre": "Sea va construire un centre de données IA de 1,2 milliard de SGD sur l'île de Jurong à Singapour",
-      "resume": "L'entreprise technologique singapourienne Sea a annoncé son intention d'investir plus de 1,2 milliard de dollars de Singapour dans un nouveau centre de données IA sur l'île de Jurong. Opérationnel d'ici 2029, le site soutiendra des infrastructures de calcul avancé.",
-      "pays": [
-       "Singapour"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🇸🇬",
-     "titre": "Singapore's Punggol Digital District launches with dedicated robot precinct",
-     "resume": "Singapore opened the Punggol Digital District at over 70% occupancy, featuring the country's first robot precinct. Over 50 autonomous robots will handle estate cleaning, security patrols, and wayfinding from 2027.",
-     "pourquoi": "",
-     "pays": [
-      "Singapore"
-     ],
-     "region": "South-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "CNA Singapour",
-       "url": "https://www.channelnewsasia.com/singapore/punggol-digital-district-jobs-robots-pm-wong-6709146",
-       "titre": "Punggol Digital District to support about 10,000 jobs from 2027, says PM Wong"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnc2LXZjUHZaTE0tb0hVUzFXVG1yQWtTYUVNenoxbXJYSnM2X3NldzczdXFDdkZXVEtuN0NtSzBsUldhMXdiRVprbTVEZ0xRb0ZjNWZDVGtQSmNUV3k4clIwbUNnNWh0Y0x3eXRpN2s0OXB2NWF0LWVYVnJYZmpGVkVRd3NZWXp1RkNGNURvdHEzbE5fdjVvRnRxa01raU03ekxjV2JzT18?oc=5",
+       "titre": "Japan Nears Completion of Ship-Launched Type 12 Long-Range Missile"
       },
       {
-       "source": "Straits Times Singapour",
-       "url": "https://www.straitstimes.com/tech/over-50-robots-to-patrol-clean-and-guide-in-punggols-new-robot-precinct-from-early-2027",
-       "titre": "Over 50 robots to patrol, clean and guide in Punggol’s new Robot Precinct from early 2027"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-11|Singapore's Punggol Digital District launches with dedicated robot precinct",
-     "fr": {
-      "titre": "Le Punggol Digital District de Singapour est inauguré avec une zone dédiée aux robots",
-      "resume": "Singapour a inauguré le Punggol Digital District avec un taux d'occupation de plus de 70 %, abritant la première zone robotisée du pays. Plus de 50 robots autonomes y assureront le nettoyage du site, les patrouilles de sécurité et l'orientation des visiteurs à partir de 2027.",
-      "pays": [
-       "Singapour"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🤝",
-     "titre": "Indian Prime Minister Modi visits Canada to rebuild trade ties",
-     "resume": "Indian Prime Minister Narendra Modi arrived in Canada for his first bilateral visit in over a decade. Discussions with Prime Minister Mark Carney will focus on finalising a trade agreement.",
-     "pourquoi": "",
-     "pays": [
-      "India",
-      "Canada"
-     ],
-     "region": "South Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests",
-       "titre": "Modi to seek trade deal in Canada as Carney skips rally and Sikhs plan protests"
-      },
-      {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/india-modi-canada-visit-mark-carney-trade-deal-6710086",
-       "titre": "Modi’s Canada visit marks new chapter in ties as countries seek trade deal"
-      },
-      {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/modi-visits-canada-critics-accuse-carney-appeasement-6709656",
-       "titre": "Modi visits Canada, critics accuse Carney of 'appeasement'"
+       "source": "Naval News",
+       "url": "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/",
+       "titre": "Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima"
       },
       {
        "source": "RFI Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-le-premier-ministre-indien-en-visite-au-canada-un-rapprochement-qui-inqui%C3%A8te-la-diaspora-sikhe",
-       "titre": "Le Premier ministre indien en visite au Canada, un rapprochement qui inquiète la diaspora sikhe"
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-japon-le-d%C3%A9ploiement-de-missiles-%C3%A0-hokkaido-ravive-les-tensions-avec-la-russie",
+       "titre": "Japon: le déploiement de missiles à Hokkaido ravive les tensions avec la Russie"
       }
      ],
-     "visuel": {
-      "nom": "Narendra Modi",
-      "description": "Prime Minister of India since 2014",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
-      "page": "https://en.wikipedia.org/wiki/Narendra_Modi",
-      "type": "person"
-     },
-     "id": "2026-12-11|Indian Prime Minister Modi visits Canada to rebuild trade ties",
+     "visuel": null,
+     "id": "2026-12-12|Japan deploys long-range glide missiles on Hokkaido facing Russia",
      "fr": {
-      "titre": "Le Premier ministre indien Modi se rend au Canada pour relancer les liens commerciaux",
-      "resume": "Le Premier ministre indien Narendra Modi est arrivé au Canada pour sa première visite bilatérale depuis plus d'une décennie. Les discussions avec le Premier ministre Mark Carney porteront sur la finalisation d'un accord commercial.",
+      "titre": "Le Japon déploie des missiles planants à longue portée à Hokkaido face à la Russie",
+      "resume": "Le Japon a déployé un nouveau système de missiles planants à longue portée sur l'île d'Hokkaido, suscitant de vives protestations diplomatiques de Moscou. Cette mise en service opérationnelle fait suite à des tirs d'essai réussis d'une version modernisée du missile antinavire Type 12 tiré depuis un navire près d'Iwo Jima.",
       "pays": [
-       "Inde",
-       "Canada"
+       "Japon",
+       "Russie"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🇸🇬",
-     "titre": "Malaysia to block foreign vehicles with unpaid fines at Singapore borders",
-     "resume": "Malaysia announced that foreign vehicles with outstanding traffic summonses will be barred from leaving the country starting January 4. Initial enforcement will target the two land checkpoints with Singapore.",
+     "emoji": "🇨🇳",
+     "titre": "Reports indicate China opening third overseas military base in Laos",
+     "resume": "Reports reveal China has established its third overseas military installation in neighbouring Laos. The facility broadens Beijing's regional logistics network and deepens its strategic military reach across continental South-East Asia.",
      "pourquoi": "",
      "pays": [
-      "Malaysia",
-      "Singapore"
+      "China",
+      "Laos"
      ],
      "region": "South-East Asia",
      "rubrique": "asie",
      "liens": [
       {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/se-asia/singapore-vehicles-with-unpaid-fines-to-be-barred-from-leaving-malaysia-from-jan-4",
-       "titre": "Singapore vehicles with unpaid fines to be barred from leaving Malaysia from Jan 4"
-      },
-      {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/foreign-vehicles-unpaid-traffic-fines-be-barred-leaving-malaysia-jan-4-6709491",
-       "titre": "Foreign vehicles with unpaid traffic fines to be barred from leaving Malaysia from Jan 4"
+       "source": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVERHalZPNGc1LWtwcTVvV3V6YmpXYi1MeHJBSEg4bGtHczR3XzR2MzNsSjIzYkRFVHZvNWxQUm9mWGpoVzF1NFZhRGVrWHpoRTRsNzZUckh5MU1pNjdDTU5aOGNpSklHR1ZtTVVUVzlaRnJISVZZWlVidVpSOU5YOWJZbnM?oc=5",
+       "titre": "Exclusive: China Opens Third Overseas Military Base in Laos"
       }
      ],
      "visuel": null,
-     "id": "2026-12-11|Malaysia to block foreign vehicles with unpaid fines at Singapore borders",
+     "id": "2026-12-12|Reports indicate China opening third overseas military base in Laos",
      "fr": {
-      "titre": "La Malaisie bloquera les véhicules étrangers ayant des amendes impayées aux frontières avec Singapour",
-      "resume": "La Malaisie a annoncé que les véhicules étrangers ayant des amendes routières impayées se verraient interdire la sortie du territoire à compter du 4 janvier. L'application ciblera dans un premier temps les deux postes-frontières terrestres avec Singapour.",
+      "titre": "La Chine ouvrirait sa troisième base militaire à l'étranger au Laos",
+      "resume": "Selon plusieurs sources, la Chine a établi sa troisième installation militaire à l'étranger au Laos voisin. Ce site étend le réseau logistique régional de Pékin et renforce son influence militaire stratégique à travers l'Asie du Sud-Est continentale.",
+      "pays": [
+       "Chine",
+       "Laos"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚆",
+     "titre": "Malaysia commences operations on $18bn East Coast Rail Link",
+     "resume": "Malaysia has started passenger operations on its 18 billion dollar China-backed East Coast Rail Link connecting Gombak to Kota Bharu. The flagship project establishes vital transport links between Peninsular Malaysia's east and west coasts.",
+     "pourquoi": "",
+     "pays": [
+      "Malaysia",
+      "China"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826",
+       "titre": "Once cancelled, Malaysia's US$18 billion East Coast Rail Link takes maiden trip"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/se-asia/malaysias-new-china-financed-railway-east-coast-rail-link-launches-maiden-journey",
+       "titre": "Malaysia’s China-backed East Coast Rail Link begins operations"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-12|Malaysia commences operations on $18bn East Coast Rail Link",
+     "fr": {
+      "titre": "La Malaisie met en service la ligne East Coast Rail Link à 18 milliards de dollars",
+      "resume": "La Malaisie a lancé l'exploitation commerciale voyageurs de sa ligne ferroviaire East Coast Rail Link, financée à hauteur de 18 milliards de dollars avec l'appui de la Chine et reliant Gombak à Kota Bharu. Ce projet d'envergure crée une liaison de transport vitale entre les côtes orientale et occidentale de la péninsule malaise.",
       "pays": [
        "Malaisie",
-       "Singapour"
+       "Chine"
       ]
      }
     }
@@ -556,39 +464,43 @@
      "suite": false,
      "remplace": null,
      "emoji": "🗳️",
-     "titre": "Thai Prime Minister Anutin wins parliamentary vote of confidence",
-     "resume": "Thai Prime Minister Anutin Charnvirakul and 17 cabinet ministers resoundingly defeated a parliamentary no-confidence motion. The victory solidifies the ruling coalition's legislative position.",
+     "titre": "Ruling GPS coalition heads for sweeping win in Sarawak state election",
+     "resume": "Polling closed in Sarawak with the incumbent Gabungan Parti Sarawak coalition projected to claim an overwhelming majority across 53 contested seats. The administration campaigned strongly on enhancing state autonomy and retaining resource revenues.",
      "pourquoi": "",
      "pays": [
-      "Thailand"
+      "Malaysia"
      ],
      "region": "South-East Asia",
      "rubrique": "elections",
      "liens": [
       {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDBJRjB0N0Z4TWFSWXBPRUVaSnV0RzRBbUMtaWswbGpnQUJ1NzExbXR1VFloTkJKbVJxb3VQRXFncG5LUjZmZVNBZzRKazl5YmZWQlBDNHkwemU5M2UtQ0oyTVVHakxpb0tZc2VpdzVKY1BlRjlMeGowUDFHeFZibzFJUnZ1NHpYN1NXVjNSU1haY1c5aEhBeHE3UnNRQ2R6M2VoNzYtT1RnYlVCb1o2d3lRM01LRlFWMFZIMnVhSThZZEZ1NVE?oc=5",
-       "titre": "Thai PM Anutin, 17 ministers win parliamentary confidence vote"
+       "source": "Malay Mail",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONlg4djRrSE9Vd0tsM2dMd1Q5U1J5QVdpamFNWlVvd0V5dV9RT2tNMXRUdVhYMi04YUd6SGs4LTBaeG1Mc19PbmdFUTA3V1NSR2JnY09Wa1NtVWczTEl4emlqUDl2NlJDUjhFTFYtZE05bXRqT2U1aFBESXQtVHNER0QwYURJQzJaeWtmUEhpcW9jYzNzam5yUm9CLUVSejVza2RIYzk3MEpZenJ3WTc3Z0QyRHRobVU0OWJ2bjlTYU16Sk51Z3fSAcsBQVVfeXFMTjRpZC1RRTBfYkE1b0dfSjl1eFRtMGpQcFVaazVmcXR0VE1wS0U4LUlUcHBhc3Bwd2k3VDFVRExvTWlMVDZVWWhfSE9WeWd0U211blFxWnphVWNTYi0yZE9wUEsyTlowTXR2Ym9ZRDluUFRJY3dxUjk2RTdfQzNSSzN1a1NzV0hQOW0yOC1HdTUxWnRKdFE3OXdzR09wV2c4TDQzWVRjbG94RXh0Z3BKczJvR2NBZEFFZmhkOEVpNFhaUFdUZi1fS2xwejg?oc=5",
+       "titre": "Live update: Early unofficial counts put GPS ahead in 36 Sarawak seats"
       },
       {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446",
-       "titre": "Thailand's prime minister Anutin wins parliamentary no-confidence vote"
+       "source": "South China Morning Post",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNXzdpbC13cUo5S1FQNjlLdGg4N0EyeWZ5SGhreHVQWGFFX0dSNHFTOVIxc0M0T1hTWG92SW1GMzljSVhmZW5PTDRzdmZKSGF5QTVEVzRYM2JxSG9SeEV2NHpDdjI2ZGx0OGEwQTF4dkZlUjg5ZkhSTTFDWDVMQWVPMDVuTVJCU2IxS1BUMy1XQjBoc0tVM0w4S3JNV1ZrOG9acjk3bmhvV19TVDdhQjVmVjVRd25JWkFWSTd4V0JiUWpEcnd0d2Rr0gHHAUFVX3lxTE1PS1Nfb0VQXzFMdW1hU0RYMmhlV3BSVGJoYnJHbTBkTFlpUzczSkVncDNXWnh1cDVHTk85OTJzaUV6UF94TnYwMnozdndVZ3dFMjlrZWs2OGg5Y3FHcTFsaldWVGh5bFhRMGtaMkxjX0dKdFdrcTdTUFBieC1qampQY1JxZV9ac2dOYmE1RUlWUFVRMFZEbW1Cb2tQcjBCeWlaSl9ZcEpZNjJob1A4Z3ViQ2tTWWhxUU9rYTQ0em5fRndpRzBYOE0?oc=5",
+       "titre": "Polls close at Malaysia’s oil-rich Sarawak as ruling coalition eyes landslide"
+      },
+      {
+       "source": "NST Online",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFd5a3JSLWlCOWluMmhjM0gyZVZYcWRieFBkT055aEpoR2pjTlgyOFhhenJvd0lnb2twRURQR25pZGdGMERDUWNUU1d1RkF0bVFYX0pTVENqQUpQREFmdHZSejMtOFROTDNDUS0xWkVmSGR5Y0xSQXVRMzhLX2pKMHQ1dU0zU19VNGlfVTBrbGp5MGFsd1ZvS3Nya3BnMTVvX2hSQWFfU2pGU0Y2SGhuNlRfTFhTUdIBuwFBVV95cUxQS0VNNWppdVF5NEd5YUVOWEJLX05lc2hwYW1XSjEyVlRfWWZ0bXJ0VXBmOHkzRkp6Z3NYZi1SZFBqUDloazBmOGV2RW5HbHltTVcwcEFKcUtyeHpCaEREU1hDNl9hRlBOREZVQnlJUHNvc3BLWXdESHJtZE02WFRpM2lGaDBibnNWNkdCR0o5Wk1wSU45WHBoQ3I1bDFtSHhPQ1NyaFE2UDB4UUZBRWpVR19MeWRSYlFRUmZ3?oc=5",
+       "titre": "[LIVE] Sarawak polls: PBM's Datuk Larry Sng edges ahead in tight Pelagus contest"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/se-asia/sarawak-election-polls-close-as-gps-seeks-another-sweeping-mandate",
+       "titre": "Sarawak election: 50% votes cast near polls close as GPS seeks another sweeping mandate"
       }
      ],
-     "visuel": {
-      "nom": "Anutin Charnvirakul",
-      "description": "Prime Minister of Thailand since 2025",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Anutin_Charnvirakul_September_2026_%28cropped%29.jpg/960px-Anutin_Charnvirakul_September_2026_%28cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Anutin_Charnvirakul",
-      "type": "person"
-     },
-     "id": "2026-12-11|Thai Prime Minister Anutin wins parliamentary vote of confidence",
+     "visuel": null,
+     "id": "2026-12-12|Ruling GPS coalition heads for sweeping win in Sarawak state election",
      "fr": {
-      "titre": "Le Premier ministre thaïlandais Anutin remporte un vote de confiance au Parlement",
-      "resume": "Le Premier ministre thaïlandais Anutin Charnvirakul et 17 ministres ont largement rejeté une motion de censure parlementaire. Cette victoire renforce la position législative de la coalition au pouvoir.",
+      "titre": "La coalition au pouvoir GPS en voie de remporter un large succès aux élections du Sarawak",
+      "resume": "À la fermeture des bureaux de vote au Sarawak, la coalition sortante Gabungan Parti Sarawak est projetée largement vainqueur sur l'ensemble des 53 sièges disputés. La majorité sortante a fait campagne sur le renforcement de l'autonomie régionale et la préservation des revenus issus des ressources naturelles.",
       "pays": [
-       "Thaïlande"
+       "Malaisie"
       ]
      }
     }
@@ -601,50 +513,98 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛡️",
-     "titre": "German Army prepares to test Boxer-based mobile air defence missile system",
-     "resume": "Rheinmetall unveiled a functional model of a Boxer 8x8 mobile air defence missile vehicle equipped with IRIS-T SLS missiles. Developed for the reconstituted Army air defence branch, a prototype is expected by May 2029.",
+     "emoji": "📡",
+     "titre": "Germany advances BMD radar deployments in Poland and Romania",
+     "resume": "Berlin is moving forward with plans to station early-warning ballistic missile defence radars in Poland and Romania. The installations aim to significantly enhance NATO's integrated air and missile defence posture along the eastern flank.",
      "pourquoi": "",
      "pays": [
-      "Germany"
+      "Germany",
+      "Poland",
+      "Romania",
+      "Russia"
      ],
      "region": "Europe",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "Defense News",
-       "url": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
-       "titre": "Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch"
+       "source": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5M1NVYVEyVkNhZ2hEdGZ0R3hKb2ozTmFwSVJjMTFrYWgyMUl0X2dzcl9TbmFzNVBIcGtGVm5zTEVBSHpFcXR5UXI3NGFsc1psQWJ4S0FqLUdGb3PSAWBBVV95cUxQRkIzbHpacHJKSkZ1cmNZa2VuZHduQlA0WjlMT2ZsZlR4WWFrMWlqRldnNVpxOEJBbHl0a2VHS25VMjE4azJ4cm9OVi1PazE4TW5nZk9KcmZRZng1V3F4TS0?oc=5",
+       "titre": "\"독일, 폴란드·루마니아에 탄도미사일 방어용 레이더 배치 추진\""
       },
       {
-       "source": "Breaking Defense",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmY4VnlYTkZKYzdXTTZaRUU4QkU4dm12RXJPMW1RTWd5eHRtQlRGQnMxODJVVlRPeGFkRXh5MlM2WFNHaVdzaFdfVGlnSXhGc1o5MWlaT3UwbVVMa1RrQjhSYnZyVElGZGRHU2xOOUFZRUc3RE9IX1E2aUItNGw0dEVrX05qa0FMcFd2d1VfTXNMbkQ5LU9yVEg2Z2lFYV9vTHB5c1BodlZBSWJ3UDl4Uw?oc=5",
-       "titre": "Rheinmetall unveils mock-up of Germany’s future air defense missile vehicle"
-      },
-      {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDJ1NWJZVURzaWQ1ZnBHZlNWS2NRYnpWM1Z3cnlfV1RUYmozb0JYV1RSMTJpcHBDeWpOMm9QbG45VHFfRWd1eWhmZ1FLb2tXWHpkYWdFdDhFOUU0Z1dQVTV4MklaeEI3T2pLSk5sTmpucndBQ0xvaml6ZUppODdqbmxoOFEwa0NFaGtiQmF6SzFaeVpXZDJ1UTBteDNKdWI0ck9TQTdvRGFLQQ?oc=5",
-       "titre": "Germany Gets First Look at Army’s Future Missile Air Defense Vehicle"
-      },
-      {
-       "source": "AeroTime",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmNGcUhtU1d2cDdQM0V6ZGV0ODJZcTZWU3Z4TjktTVlXSG5TZF9XdTVyRjhzNUcxaTVhZWppNTJsWW5QcXlzWWpMd1F3NkdGSXEwTkg5d3JHdjU5RmtzazlGY25IYWRHNjVpMjZqaHRhbUkyNHNLUXBPeXpyU0ZVakJwOGVQSm9ZX0p1dV9VN0VOQdIBlwFBVV95cUxPckJaa3BySVhQejE3d29jYjFRYzFtenNSYlVqNEM0SnFrazhsLUdLNDlpRFNYZ1o4RjhPd0VDVWJOSmk2V2VmOU1VcHFobGUyNkxhU0szUFNyRG5UT29KLXZ4WG55N2x5R3BnMjlnUkdRWkZXaXF4QlBwOVAwb1RkcmxSdG5NOU1TMVROTmhzRXFIck1rTWFR?oc=5",
-       "titre": "Rheinmetall unveils Boxer-based IRIS-T mobile air defense system for Germany"
+       "source": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BN3lpakF2WnpaVEFCTFhQcm5iT3JpTlNLbHBmazdBSXpUZ2FkNU9pZ3d3SVJHMlp1ajhvY2JXMWg5aTRRR19KZk9ndmxqRHpFTkk4?oc=5",
+       "titre": "\"獨, 나토 동부 전선에 러 탄도미사일 탐지 레이더 배치 추진\""
       }
      ],
-     "visuel": {
-      "nom": "Boxer (armoured fighting vehicle)",
-      "description": "Multinational wheeled armoured fighting vehicle",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/DSCN7330-crop_-_Copy.jpg/960px-DSCN7330-crop_-_Copy.jpg",
-      "page": "https://en.wikipedia.org/wiki/Boxer_(armoured_fighting_vehicle)",
-      "type": "platform"
-     },
-     "id": "2026-12-11|German Army prepares to test Boxer-based mobile air defence missile system",
+     "visuel": null,
+     "id": "2026-12-12|Germany advances BMD radar deployments in Poland and Romania",
      "fr": {
-      "titre": "L'armée de Terre allemande s'apprête à tester un système de missiles antiaériens mobiles sur châssis Boxer",
-      "resume": "Rheinmetall a dévoilé un modèle fonctionnel d'un véhicule de défense antiaérienne mobile Boxer 8x8 équipé de missiles IRIS-T SLS. Développé pour la branche de défense antiaérienne reconstituée de l'armée de Terre, un prototype est attendu d'ici mai 2029.",
+      "titre": "L'Allemagne avance sur le déploiement de radars antimissiles en Pologne et en Roumanie",
+      "resume": "Berlin poursuit ses projets d'implantation de radars d'alerte précoce pour la défense antimissile balistique en Pologne et en Roumanie. Ces équipements visent à muscler sensiblement la posture de défense aérienne et antimissile intégrée de l'OTAN sur son flanc oriental.",
       "pays": [
-       "Allemagne"
+       "Allemagne",
+       "Pologne",
+       "Roumanie",
+       "Russie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🎯",
+     "titre": "Lockheed tests 30-drone autonomous swarm and Stinger successor",
+     "resume": "Lockheed Martin successfully demonstrated a single operator directing an autonomous swarm of more than 30 small uncrewed aircraft. The company also executed a guided flight test for its candidate to replace the Stinger missile.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+       "titre": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-12|Lockheed tests 30-drone autonomous swarm and Stinger successor",
+     "fr": {
+      "titre": "Lockheed teste un essaim autonome de plus de 30 drones et le successeur du Stinger",
+      "resume": "Lockheed Martin a démontré avec succès le guidage par un seul opérateur d'un essaim autonome de plus de 30 micro-drones. L'industriel a également procédé à un essai en vol guidé de son missile candidat au remplacement du Stinger.",
+      "pays": [
+       "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "US Army opens competition for soldier-portable counter-drone systems",
+     "resume": "The US Army launched an industry competition to procure lightweight, soldier-portable counter-drone systems. The effort seeks rapidly deployable handheld or wearable devices to safeguard dismounted troops against small adversary uncrewed aerial systems.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Unmanned airspace",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR242eEtLWnV2RHJ0RGF6bHVOcnQ3ZjRrM3FfbHZfalZtc014amlXbUtWZTU2UnpUSGEteEJVSjZnUFc1U3JUQUZLWERjRnpSSW9fbFZQZEU0OVBBMnhBdDZHaEk5NHlvSUhZbXUtWUs0VHhkbjljcHQ1Ykc5Mkw0aTlRSzNPd1kxelhqT21ZUC1oZ0lNc0YzSDFFQzE4bUpuVUQzRHR1cWdLRDlvQlhpUTR4ZDkyNmZrYWNlMkJDNVRTMkJyeXZESEhWSmQ1ZnQ4?oc=5",
+       "titre": "New competition launched to find soldier-portable C-UAS for US Army"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-12|US Army opens competition for soldier-portable counter-drone systems",
+     "fr": {
+      "titre": "L'US Army lance une compétition pour des systèmes antidrones portables",
+      "resume": "L'US Army a lancé une consultation auprès des industriels pour acquérir des systèmes de lutte antidrone légers et portables par le fantassin. L'initiative vise des équipements de poing ou corporels, rapidement déployables pour prémunir les troupes débarquées contre les petits drones adverses.",
+      "pays": [
+       "États-Unis"
       ]
      }
     }
@@ -658,40 +618,65 @@
      "suite": false,
      "remplace": null,
      "emoji": "📝",
-     "titre": "UK selects Anduril for Apache drone wingman programme",
-     "resume": "The British Army awarded Anduril UK a contract under Project Nyx to develop autonomous uncrewed wingman drones. The platforms will pair with AH-64E Apache attack helicopters to extend operational reach.",
+     "titre": "German parliament clears €3bn arms package led by Patriot missiles",
+     "resume": "The German parliament's budget committee approved 3 billion euros in military purchases, headlined by additional Patriot air defence interceptors. The procurement replenishes Bundeswehr inventories following heavy surface-to-air missile transfers to Ukraine.",
      "pourquoi": "",
      "pays": [
-      "United Kingdom",
+      "Germany",
       "United States"
      ],
      "region": "Europe",
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "Breaking Defense",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWhmajlmZzdscW9pYkxXVENwZXJOOFZUUXVVbXgtOWRQOW9RZ3U2SGptWGt4OEZhbjNEZ29RWWdlSi1KUXNySkNNN0ZSVmwxc29hTEU3S0ZhYXphUjhSd3NjOGNUVGN2WGdiT0xUZXpwTlRiWUpxV24ybm84MHJVcGcxMmNRSThjZDlZNXdZYkNfQQ?oc=5",
-       "titre": "UK selects Anduril for Apache drone wingman project"
-      },
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+       "titre": "German parliament approves €3 billion in military purchases, mostly Patriot missiles"
+      }
+     ],
+     "visuel": {
+      "nom": "MIM-104 Patriot",
+      "description": "American surface-to-air missile system since 1981",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+      "page": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+      "type": "platform"
+     },
+     "id": "2026-12-12|German parliament clears €3bn arms package led by Patriot missiles",
+     "fr": {
+      "titre": "Le Parlement allemand valide un plan d'armement de 3 milliards d'euros centré sur les missiles Patriot",
+      "resume": "La commission du budget du Bundestag a donné son feu vert à 3 milliards d'euros d'achats militaires, portant principalement sur des intercepteurs sol-air Patriot supplémentaires. Cette commande reconstitue les inventaires de la Bundeswehr après d'importantes cessions de missiles sol-air à l'Ukraine.",
+      "pays": [
+       "Allemagne",
+       "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚢",
+     "titre": "South Korea approves additional Haeryong tactical missile production",
+     "resume": "Seoul's defence acquisition committee approved further serial production of the indigenous Haeryong tactical ship-to-surface guided missile. The precision weapon equips naval frigates to strike land-based coastal batteries and tactical targets.",
+     "pourquoi": "",
+     "pays": [
+      "South Korea"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "industrie",
+     "liens": [
       {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/12/10/la-british-army-retient-anduril-uk-pour-concevoir-un-drone-cense-accompagner-ses-helicopteres-ah-64e-apache/",
-       "titre": "La British Army retient Anduril UK pour concevoir un drone censé accompagner ses hélicoptères AH-64E Apache"
-      },
-      {
-       "source": "The War Zone",
-       "url": "https://www.twz.com/air/british-ah-64-apaches-to-get-andurils-autonomous-wingmen-reports",
-       "titre": "British AH-64 Apaches To Get Anduril’s Autonomous Wingmen (Updated)"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5bld4dF9wTEV3cG5aRF9zbG94V0k3MTlrN2FDRWQ4QzloekdQRXoxeklGTWl6ZUhfajJEVGU1dVRpTEFicVNXSzlaRVVQb21RWXowNmxLTTZfbEE3cTczRzUtYlJBUVRZMGJPcndGX0czTlByeHF0STdldUg4LXc?oc=5",
+       "titre": "South Korea Approves More Production of Haeryong Naval Strike Missiles"
       }
      ],
      "visuel": null,
-     "id": "2026-12-11|UK selects Anduril for Apache drone wingman programme",
+     "id": "2026-12-12|South Korea approves additional Haeryong tactical missile production",
      "fr": {
-      "titre": "Le Royaume-Uni choisit Anduril pour le programme de drones ailiers d'Apache",
-      "resume": "L'armée de Terre britannique a attribué à Anduril UK un contrat dans le cadre du projet Nyx pour développer des drones ailiers autonomes. Ces plateformes seront couplées aux hélicoptères de combat AH-64E Apache afin d'étendre leur portée opérationnelle.",
+      "titre": "La Corée du Sud approuve une production supplémentaire de missiles tactiques Haeryong",
+      "resume": "Le comité sud-coréen des acquisitions de défense a validé une nouvelle tranche de production de série du missile tactique mer-sol guidé indigène Haeryong. Cet armement de précision équipe les frégates pour neutraliser des batteries côtières et des objectifs tactiques terrestres.",
       "pays": [
-       "Royaume-Uni",
-       "États-Unis"
+       "Corée du Sud"
       ]
      }
     }
@@ -704,11 +689,12 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "⚠️",
-     "titre": "Russian strikes hit Ukrainian energy infrastructure and bridges",
-     "resume": "Russia launched a heavy barrage of 16 missiles targeting Ukrainian power grids and strategic bridges in Kyiv and Dnipro. Ukrainian officials reported significant structural damage and multiple civilian casualties.",
+     "emoji": "🛩️",
+     "titre": "Mirage 2000-5 fighters outshine F-16s against Russian attack drones",
+     "resume": "French Air Force General Mandon stated that recently supplied Mirage 2000-5F fighters are outperforming F-16s at intercepting Russian loitering munitions in Ukraine. France delivered two additional Mirage aircraft this week, bringing the Ukrainian fleet to five.",
      "pourquoi": "",
      "pays": [
+      "France",
       "Ukraine",
       "Russia"
      ],
@@ -716,32 +702,24 @@
      "rubrique": "ukraine",
      "liens": [
       {
-       "source": "The Washington Post",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbDNha0dyMVNmYlp0VnVFOTM1b1o4a2xMV2xUSG9RZm1xMFUtOUZPRlZHd2xaNTdzcjlyZE1QUXFoaXVFbG1xY25YR0dYVFM2cjlaOGVzbFQ5Z2xwWDFwaEVvN1B3cXc4Uld1QnJUWktPZmZkWHAydXNPcjVuWlNXWFRaVVdGeG9tcU11Q3FOUTNGc01iM2Y4cFRBUmZMZ1lFYkRRVTNIQ2sxd3MwamlpYmhWQjRZNERLTFRBeDJSRWV2SDB4QmJkaTB2eTFFTV82ZElmYVR0THQzTFRkd3pZ?oc=5",
-       "titre": "A deadly Russian strike hits Ukraine's Kyiv region after a 16-missile barrage, officials say"
-      },
-      {
-       "source": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZG9iZ2U1SHY5S3ZQdU9rTWlON3A0X1pZRTFGM3FLcUI1M2lONEJlOG5IdERoN25DUURsUVNHQXBVVlAyUGI2Q1dHczVJU1BGblN1UXV6SmprLWZJdGlSbDlES09qNHhyRWd6LUw4Uk9ZVTZRRUtKSmdUdkYzcmlsZTlKc2ZUZ3RFd1FubkozREJwM3h1QXduUEw0ejVLbVViMFdTSmc2MnNjeXPSAbABQVVfeXFMUFB6S1FwU2VwLUM5YWJ6bWRMZFdBTF9rQWxKczh3d055Q1laWnBONVM0ZEM4MGJkN0I4WkNfdHAyV1hpYmk0N3BCYWk5N0xFTkJRTFdLVl9VRVprOFkwb1ZBTUltM3BfTnBKZXpRbzAyaWcyMDhaYUtrVUVyQk5RSFBvNVpMaFlfMlpVWDdsaUtiYWlPLXVEck9ocUxJYVRqbWxab1BDTVoxOXpxWGE2Skk?oc=5",
-       "titre": "Russian strikes kill six, target key infrastructure across Ukraine"
-      },
-      {
-       "source": "The Straits Times",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUEtUUN3YlNUZVp6NURNQnN0TDNWY2xWM1VQRk1nbGloYnlPSFBLMWZwSkJVRDd4dVFhUjlYMk1ZUmNTTVl0WW80clFTbWFRQ0czTWxRTEVlVFY3TldzZUF5VU0wSG1VSHFQUHVFaW1PSjYxazh0TFpuVTd6OW91ZzBtaHNudnlnLUJyc1liOUtoVGU2Z0x3enZ6OA?oc=5",
-       "titre": "Four killed in Kyiv car blast, Russian strikes hit Ukraine power grid"
-      },
-      {
-       "source": "France 24",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWNVRkVjV25SVHBBOUx3dUlwTFpqTUIwaGIzV25BT2V5bXNGeThYbFkwZEc1OE9rbG1jMVpYeS1HSUJ5a3NMamxBajBpa09PY2JoMWVGSEowUF90ZlNsa2hCc2pnbTVJcWN6dU5CRmZUdExQX3FqRXhYczFEWFE0YjVITkk2Vms1T1BJamtTSGpfNGRXRV9HNDhEQTJTT3lCZ2ptR0RsYkpDY2ZB?oc=5",
-       "titre": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged"
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/11/selon-le-general-mandon-le-mirage-2000-5-surclasse-le-f-16-pour-chasser-les-drones-dattaque-russes/",
+       "titre": "Selon le général Mandon, le Mirage 2000-5 surclasse le F-16 pour chasser les drones d’attaque russes"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-11|Russian strikes hit Ukrainian energy infrastructure and bridges",
+     "visuel": {
+      "nom": "Dassault Mirage 2000",
+      "description": "French jet fighter aircraft",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mirage_2000_-_RIAT_2004_%282377770449%29.jpg/960px-Mirage_2000_-_RIAT_2004_%282377770449%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+      "type": "platform"
+     },
+     "id": "2026-12-12|Mirage 2000-5 fighters outshine F-16s against Russian attack drones",
      "fr": {
-      "titre": "Des frappes russes touchent les infrastructures énergétiques et des ponts ukrainiens",
-      "resume": "La Russie a lancé un tir massif de 16 missiles visant les réseaux électriques et des ponts stratégiques ukrainiens à Kiev et Dnipro. Les autorités ukrainiennes ont fait état de dégâts matériels importants et de nombreuses victimes civiles.",
+      "titre": "Les Mirage 2000-5 surpassent les F-16 face aux drones d'attaque russes",
+      "resume": "Le général Mandon, de l'armée de l'Air et de l'Espace, a indiqué que les Mirage 2000-5F récemment fournis se révélaient plus performants que les F-16 pour intercepter les munitions rôdeuses russes en Ukraine. La France a transféré deux Mirage supplémentaires cette semaine, portant la flotte ukrainienne à cinq appareils.",
       "pays": [
+       "France",
        "Ukraine",
        "Russie"
       ]
@@ -754,33 +732,38 @@
    "titre": "Middle East",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🚢",
-     "titre": "Iran imposes 24-month Hormuz transit ban on vessels visiting Israel",
-     "resume": "Tehran announced a 24-month ban prohibiting any vessel that has visited an Israeli port from navigating through the Strait of Hormuz. The measure expands existing maritime restrictions amid ongoing regional hostilities.",
+     "suite": true,
+     "remplace": "2026-12-11|Gadi Eisenkot becomes Israel's new prime minister",
+     "emoji": "⚖️",
+     "titre": "New Israeli government restores military detention for violent settlers",
+     "resume": "Prime Minister Gadi Eisenkot's newly formed cabinet reinstated administrative detention for violent Israeli settlers in the West Bank. The policy reversal seeks to quell escalating settler attacks and head off impending Western sanctions.",
      "pourquoi": "",
      "pays": [
-      "Iran",
-      "Israel"
+      "Israel",
+      "Palestine"
      ],
      "region": "Middle East",
      "rubrique": "moyen_orient",
      "liens": [
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-       "titre": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know"
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/israel-faces-economic-hit-unless-new-pm-tackles-settler-violence",
+       "titre": "Israel faces economic hit unless new PM tackles settler violence"
+      },
+      {
+       "source": "Dawn",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUUU1xa05LX3N2ZUd0NHdaWlcwaFVXTmdyNnBpOWJ4UjRBOHhWeUJWOUxYQ0VENEdjeUp1LUMzTkpMQy1VR1NmUA?oc=5",
+       "titre": "New Israel government reinstates military detention for violent West Bank settlers"
       }
      ],
      "visuel": null,
-     "id": "2026-12-11|Iran imposes 24-month Hormuz transit ban on vessels visiting Israel",
+     "id": "2026-12-12|New Israeli government restores military detention for violent settlers",
      "fr": {
-      "titre": "L'Iran interdit le transit par le détroit d'Hormuz pendant 24 mois aux navires s'étant rendus en Israël",
-      "resume": "Téhéran a annoncé une interdiction de 24 mois interdisant à tout navire ayant fait escale dans un port israélien de naviguer dans le détroit d'Hormuz. Cette mesure élargit les restrictions maritimes existantes dans le contexte d'hostilités régionales en cours.",
+      "titre": "Le nouveau gouvernement israélien rétablit la détention militaire pour les colons violents",
+      "resume": "Le cabinet tout juste formé par le Premier ministre Gadi Eisenkot a réinstauré la détention administrative pour les colons israéliens violents en Cisjordanie. Ce revirement vise à endiguer la multiplication des exactions de colons et à désamorcer d'imminentes sanctions occidentales.",
       "pays": [
-       "Iran",
-       "Israël"
+       "Israël",
+       "Palestine"
       ]
      }
     }
@@ -793,50 +776,31 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛡️",
-     "titre": "NATO Secretary General Rutte visits French SSBN base at Île Longue",
-     "resume": "NATO Secretary General Mark Rutte and Atlantic Council ambassadors visited France's Île Longue ballistic missile submarine base. The visit underscored the role of French nuclear deterrence in European security.",
+     "emoji": "🏭",
+     "titre": "Estonia selects CSG to establish Baltic region's first RDX plant",
+     "resume": "The Estonian government partnered with Czech defence firm CSG to build the Baltic region's first RDX military explosives production facility. Construction will commence in spring 2027 to strengthen sovereign allied ammunition manufacturing capacity.",
      "pourquoi": "",
      "pays": [
-      "France"
+      "Estonia",
+      "Czech Republic"
      ],
      "region": "Europe",
      "rubrique": "europe",
      "liens": [
       {
-       "source": "Ministère des Armées",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdXNGLWFiN1Bld0hGSjFMb3RtOWVWd0g1YkdGSklxeFVqY09CSEsxTUlFYUhuTWp6V2ZTQlZyMFo2Q2dXUF8zTjh5UkRSWmRyWEdzTEJQaGdwTUtuZVVxVEdUZWlCTkZBWV9TbVdoUE5BU2xOWnAySWhUbG1tWmwtaFR3UjhsUUlET2kwR1htRUR1Rkw2UjhQOUMxb0YyUUlkSnRDYmphMGFlejFoeFYwZFZVX1VjSG5DS09mM252TXMzSUlXaFZfVVlJdw?oc=5",
-       "titre": "Déplacement du secrétaire général de l’OTAN et des ambassadeurs du Conseil de l’Atlantique Nord à l’Île Longue"
-      },
-      {
-       "source": "Ouest-France",
-       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQNFpVLXBGZHJsQmZSd01fYkRETHBPamJESnM5MEthUWdEZ3E0S0tzWFJvbkpaS0l4dzlkNzZLeVNlXzl0Q053QWdNY2Zpb1lOMzdCNUtNVVR6czRvUmYzOHJwMzZPaDk2ZW1qd3RXQ1p0XzRCdmUwX0hGMDNtU0FwRGptWld2RVNfbG9CekNpNDk0RG5SQlBoUGoxczRpV2F3VFJzX215VkdZdkhqVjkwWTZSaVNkdl9yNGpjaDJfeDk0N0M1R0dmaFhzYWdFaW9qVzE3T19iX3AwN1phc3VFS3NiR0x0eXVHdUNFcGh2eHk2REhUZk0tYjVSdGVqZlJxUFR2Q2Y3eTc0a1o2TzRUcGE0elNTNGxCZWFNY3lRN3FOclJodklNV213?oc=5",
-       "titre": "Visite d’un sous-marin, ministre, ambassadeurs, défense européenne, avion… Ce que l’on sait de la visite de l’Otan en Finistère"
-      },
-      {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmdwYkFod09aLUVMV2VFRkNmQWQtSWZMbFdELXU3UEc0SjdQdVY2VVFZVHMtdjkxcDI5WTgzaEtoZkp4VWhNTE9TdnlaeDB4UFJ0OFU5d1Z5VVBfSU1iZC1SVzhWWnJhdEkxVlFJYVVxZGxydGdSR1B2LVdqbGxuLS1YcktuM2lzSG91a194dndibGlBTXJraFFIZ3lVUWdGV3dTY2FDaFpOVEUydExtc24yT3pCY2st?oc=5",
-       "titre": "NATO's Rutte and senior diplomats visit French nuclear base"
-      },
-      {
-       "source": "Euronews.com",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclpCSzJHZTBveE1ZMXBTc2pXN3JtRXQtZWQ1dTBQRDl5dnk0dUJBVHJIX2s4VjJLQTlNUkEyOXVna1owVG9iMk5wYlpxV3BSamNnTTNtTjJGOGUxLVgwTFoyek0wLWF3UmdoV2dPM2ZHTGFSTWxiQmR4QnZmTENpWGh6T05vUjhKbkJtT0FZaGpZNkFId0dSalR5Y0pxYzhseTZFVlQtNmhHaF9jSFBDZkxhY1ljb0UyTlgwT2xKa3ZGUU0?oc=5",
-       "titre": "Pourquoi le chef de l’Otan s’est-il rendu sur la base des sous-marins nucléaire française de l’Île-Longue"
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
+       "titre": "Estonia selects CSG to build nation’s explosives plant"
       }
      ],
-     "visuel": {
-      "nom": "Mark Rutte",
-      "description": "Secretary General of NATO since 2024",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mark_Rutte_NATO_Secretary_General_2026_%28cropped%29.jpg/960px-Mark_Rutte_NATO_Secretary_General_2026_%28cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Mark_Rutte",
-      "type": "person"
-     },
-     "id": "2026-12-11|NATO Secretary General Rutte visits French SSBN base at Île Longue",
+     "visuel": null,
+     "id": "2026-12-12|Estonia selects CSG to establish Baltic region's first RDX plant",
      "fr": {
-      "titre": "Le secrétaire général de l'OTAN Rutte visite la base de SNLE française de l'Île Longue",
-      "resume": "Le secrétaire général de l'OTAN Mark Rutte et les ambassadeurs du Conseil de l'Atlantique Nord ont visité la base de sous-marins nucléaires lanceurs d'engins de l'Île Longue en France. Cette visite a souligné le rôle de la dissuasion nucléaire française dans la sécurité européenne.",
+      "titre": "L'Estonie retient CSG pour bâtir la première usine de RDX des pays baltes",
+      "resume": "Le gouvernement estonien s'est associé au groupe de défense tchèque CSG afin de construire le premier site de production d'explosifs militaires RDX de la région balte. Les travaux commenceront au printemps 2027 pour consolider les capacités souveraines alliées de production de munitions.",
       "pays": [
-       "France"
+       "Estonie",
+       "République tchèque"
       ]
      }
     }
@@ -849,29 +813,39 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛰️",
-     "titre": "US Air Force develops Anubis AI to halve electronic warfare update times",
-     "resume": "The US Air Force introduced an AI system named Anubis designed to halve the time required to update electronic warfare software. The tool automates threat reprogramming across operational aircraft fleets.",
+     "emoji": "🤖",
+     "titre": "French Mirage 2000D completes maiden flight test of embedded AI",
+     "resume": "France's DGA conducted the first flight test of an embedded artificial intelligence voice-recognition software aboard a Mirage 2000D. Simultaneously, President Emmanuel Macron urged European partners to coordinate sovereign military AI development under human control.",
      "pourquoi": "",
      "pays": [
-      "United States"
+      "France"
      ],
-     "region": "Americas",
+     "region": "Europe",
      "rubrique": "tech",
      "liens": [
       {
-       "source": "Breaking Defense",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlRkTTV1cXI4RUxnaXN2RGk3OE1uc0hRVm85R2F0Wl9wbnZiYkxNaU1fV0VYaWlsN1dMMXlRVmtQRzUtVnBoU0l5cUJPeVZLSS1zbzd1NVFTRGh5dFMzQldpVHhvY25GSXdoVDhTdlBMdU8xZUVGUzJiby1jVXBCWF9SeWpzOS1kM29qb1p6c1QwS05iWjdoUzF2ZTFKTm1fS2hZbw?oc=5",
-       "titre": "Air Force aims to slash EW update time in half with new AI, ‘Anubis’"
+       "source": "Ministère des Armées",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVU5TOUczMFhtXzZIeE1ORDNtbl96cjlsdlN4R3lIOWR5ejlaZ3FYLUctV2ZWRDFIczhIOWVkUTFLb3RUQzRtM2FBTFpjb1BvSmtWQVota3NXS0w4N1FKbnc0eEVwbFVSNG82aFQydlNoRl96Ni1PaklnTl8tWDhOVUE2cHFNbFhZR3E4TWUwUlQ2OU9rN2FtWkZtMnl3V3U4UklmS1NFZ0N5bE16ZlliUDUtTXZmdmFZTTVhbw?oc=5",
+       "titre": "Intelligence artificielle embarquée : premier vol expérimental d’un Mirage 2000D"
+      },
+      {
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/11/dga-essais-en-vol-a-teste-un-algorithme-dia-dedie-a-la-reconnaissance-vocale-a-bord-de-lun-de-ses-mirage-2000d/",
+       "titre": "DGA Essais en vol a testé un algorithme d’IA dédié à la reconnaissance vocale à bord de l’un de ses Mirage 2000D"
+      },
+      {
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wd3k5c1lGSkEyVDZLSkFQZFM2ZURIeG1WNklKbnJfS1pwSnJJWjFPajVyZVZUQy1hTXBEVTM2M0hJR05lanRvQ0xJQVZjaUdOMWhHQTlLUTFROEllMGxDYjlrcnlkbXptcHh4cFV5XzVQTnpFMmpZekpSUVg?oc=5",
+       "titre": "Macron Calls for Joint European Effort on Military AI, Urges Human Oversight"
       }
      ],
      "visuel": null,
-     "id": "2026-12-11|US Air Force develops Anubis AI to halve electronic warfare update times",
+     "id": "2026-12-12|French Mirage 2000D completes maiden flight test of embedded AI",
      "fr": {
-      "titre": "La US Air Force développe l'IA Anubis pour réduire de moitié les délais de mise à jour en guerre électronique",
-      "resume": "La US Air Force a présenté un système d'IA nommé Anubis, conçu pour réduire de moitié le temps nécessaire à la mise à jour des logiciels de guerre électronique. L'outil automatise la reprogrammation des menaces sur l'ensemble de la flotte d'aéronefs opérationnels.",
+      "titre": "Un Mirage 2000D réalise son premier vol d'essai avec une IA embarquée",
+      "resume": "La DGA a effectué le vol inaugural d'un logiciel de reconnaissance vocale fondé sur une IA embarquée à bord d'un Mirage 2000D. Dans le même temps, le président Emmanuel Macron a enjoint les partenaires européens de coordonner le développement souverain d'une IA militaire maintenue sous contrôle humain.",
       "pays": [
-       "États-Unis"
+       "France"
       ]
      }
     }
@@ -884,42 +858,40 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "💰",
-     "titre": "Trump announces extension of US-China trade truce ahead of G20",
-     "resume": "US President Donald Trump stated the United States will extend its trade truce with China. The announcement comes ahead of his scheduled bilateral meeting with Chinese President Xi Jinping at the G20 summit.",
+     "emoji": "💾",
+     "titre": "US chip restrictions threaten South-East Asian data centre expansion",
+     "resume": "Tightened US export controls on artificial intelligence processors are disrupting rapid data centre expansion across Malaysia, Singapore, Thailand, and Indonesia. Regional governments face growing strain balancing massive foreign tech investments against US technology embargoes.",
      "pourquoi": "",
      "pays": [
       "United States",
-      "China"
+      "Singapore",
+      "Malaysia",
+      "Thailand"
      ],
-     "region": "Global",
+     "region": "South-East Asia",
      "rubrique": "economie",
      "liens": [
       {
-       "source": "Chosunbiz",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLW40RlVSLVAwWWFiOU9RSnVOVURQTEFDakFoOE5LSXg3VW1zaThfZE91a2hoTmVndW1MUmt4SDlBOU1sNGJpQlpueUtFQ1AzWnlyeEM0Z0d0VmhJZkN4VEtHSTVucWk2TmxFNmxxN2xFVmJoVS1KM3k0aXVhbmNxeS1JNkVxS25NYVhJWk9RU1ZYZUZxV0RfSWFrM1rSAZwBQVVfeXFMTy1uNEZVUi1QMFlhYjlPUUp1TlVEUExBQ2pBaDhOS0l4N1Vtc2k4X2RPdWtoaE5lZ3VtTFJreEg5QTlNbDRiaUJabnlLRUNQM1p5cnhDNGdHdFZoSWZDeFRLR0k1bnFpNk5sRTZscTdsRVZiaFUtSjN5NGl1YW5jcXktSTZFcUtuTWFYSVpPUVNWWGVGcVdEX0lhazNa?oc=5",
-       "titre": "US and China signal trade easing ahead of summit as tensions persist"
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
+       "titre": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est"
       },
       {
-       "source": "South China Morning Post",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5",
-       "titre": "Trump says US will extend China trade truce ahead of G20 meeting with Xi"
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/se-asia/south-east-asia-data-centres-caught-in-crossfire-of-us-china-chip-war",
+       "titre": "South-east Asia data centres caught in crossfire of US-China chip war"
       }
      ],
-     "visuel": {
-      "nom": "Donald Trump",
-      "description": "President of the United States (2017–2021; since 2025)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Donald_Trump",
-      "type": "person"
-     },
-     "id": "2026-12-11|Trump announces extension of US-China trade truce ahead of G20",
+     "visuel": null,
+     "id": "2026-12-12|US chip restrictions threaten South-East Asian data centre expansion",
      "fr": {
-      "titre": "Trump annonce la prolongation de la trêve commerciale sino-américaine avant le G20",
-      "resume": "Le président américain Donald Trump a déclaré que les États-Unis prolongeraient la trêve commerciale avec la Chine. Cette annonce intervient avant sa rencontre bilatérale prévue avec le président chinois Xi Jinping lors du sommet du G20.",
+      "titre": "Les restrictions américaines sur les puces menacent l'essor des centres de données en Asie du Sud-Est",
+      "resume": "Le durcissement du contrôle des exportations américaines sur les puces d'intelligence artificielle freine l'expansion rapide des data centers en Malaisie, à Singapour, en Thaïlande et en Indonésie. Les exécutifs de la région sont soumis à une pression croissante pour concilier ces investissements étrangers massifs avec les embargos technologiques de Washington.",
       "pays": [
        "États-Unis",
-       "Chine"
+       "Singapour",
+       "Malaisie",
+       "Thaïlande"
       ]
      }
     }
@@ -928,102 +900,102 @@
  ],
  "a_surveiller": [
   {
-   "quand": "December 13 to 16",
-   "quoi": "G20 Summit in Miami, featuring bilateral meeting between US President Trump and Chinese President Xi Jinping",
+   "quand": "December 14",
+   "quoi": "Opening of G20 Leaders' Summit in Miami featuring Trump-Xi bilateral meeting",
    "liens": [
     {
-     "source": "CNA Asie",
-     "url": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
-     "titre": "China says Xi to attend G20, tight-lipped on trade truce extension"
-    },
-    {
      "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/east-asia/chinas-xi-will-attend-g20-summit-in-florida-beijing-says",
-     "titre": "China says Xi to attend G20, keeps mum on trade truce extension"
+     "url": "https://www.straitstimes.com/asia/east-asia/xis-trump-card-play-nice-with-donald-trump-and-tune-out-washington",
+     "titre": "Xi’s trump card: Play nice with Donald Trump and tune out Washington"
     },
     {
-     "source": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGNDTndkZk9xMGlMb2dicGVlOVhNZ09lUXoxQjNYaFoyYm5nRFBaRC0wUC1EcGViLWg0RHI3MUFtX1p2YWhQTHVNYXFWYThtZWtBYm1lVnhUak05Ums5RVBTVm14dzhhTmc2QUpUOEdPaTdLd0lIYmVBNHhlRVdDVDc1ZlpNZFh6WDNWbmJNN3B2Z2ljNU81MDF5Q2N4bUtUN1MxbmVDN1lzZFk5TkE2cE9qcjVaY2NtUVhrWkIyLXNvOFl6RW1jTkNvNklvTVE2NGJ2bdIB1AFBVV95cUxOYm5GbkNPcmJaNVRFTmpQWnFKSGtDVDZwQzdZRUlLS3lrbWZKSlRMdjVkcEpsci1BZFNsRk1BdnVCdW1EaU9hSnNoVy1pRW9jV2hZZDU2T01YbkRQaUxCOUZMcmUxbXhfWmxHWU1BajVjWC15Um5PVlZnUFYyQ09oRl8yRHlQNk1BVDdWeTRac2NZMzA2Rl9QdU5vYXU0QUdtZVpCOFVIR2xDVXhoalNfdy11TEhJM0tXNDRYbS1DeTNqUFZYMXBFRndocHd6RTl6cTh1Wg?oc=5",
-     "titre": "Trump says US will extend China trade truce ahead of G20 meeting with Xi"
-    },
-    {
-     "source": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGpZTGVrZVRybGhTUk5qZ2ZFemROLTVfbUdfVVhHYU10SjYwNkd4NktVR3hhejl6azRXZnZnU3JGUVRReVdwYkQya0tpTFhJVEhrZElnRlhrN1JqZXl4VE1DVEFXLTExelBKWGlYVkwyUEZXR0lCY1lLSUNGdElwaFlSU3NwSVg0TWtyQ0paSzV0bWRxTkIzdTRjblnSAZwBQVVfeXFMTWhqWUxla2VUcmxoU1JOamdmRXpkTi01X21HX1VYR2FNdEo2MDZHeDZLVUd4YXo5ems0V2Z2Z1NyRlFUUXlXcGJEMmtLaUxYSVRIa2RJZ0ZYazdSamV5eFRNQ1RBVy0xMXpQSlhpWFZMMlBGV0dJQmNZS0lDRnRJcGhZUlNzcElYNE1rckNKWks1dG1kcU5CM3U0Y25Z?oc=5",
-     "titre": "Trump says he will extend US-China trade truce ahead of Xi summit"
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/commentary/trump-miami-g20-ukraine-russia-china-xi-6710226",
+     "titre": "Commentary: Trump’s Miami G20 is changing who gets a seat at the table – and on what terms"
     }
    ]
   },
   {
-   "quand": "December 18",
-   "quoi": "Bank of Japan policy meeting on benchmark interest rate decision",
+   "quand": "Early January 2027",
+   "quoi": "Proposed Orthodox Christmas and New Year ceasefire in Ukraine",
    "liens": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+    },
     {
      "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/",
-     "titre": "BOJ watchers expect rate hikes in both December and March"
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+     "titre": "Russia’s Putin agrees to a holiday ceasefire in Ukraine"
     }
    ]
   },
   {
-   "quand": "December 26",
-   "quoi": "Passenger service launch for Bedok South, Sungei Bedok, and Xilin MRT stations in Singapore",
-   "liens": [
-    {
-     "source": "CNA Singapour",
-     "url": "https://www.channelnewsasia.com/singapore/bedok-south-sungei-xilin-mrt-stations-construction-6705691",
-     "titre": "Diverting canals and protecting a sewage pipe: How three new MRT stations in the east were built"
-    },
-    {
-     "source": "Straits Times Singapour",
-     "url": "https://www.straitstimes.com/singapore/transport/golf-driving-range-moved-canals-re-routed-for-construction-of-3-stations-on-tel-downtown-line",
-     "titre": "Golf driving range moved, canals re-routed for construction of 3 stations on TEL, Downtown Line"
-    }
-   ]
-  },
-  {
-   "quand": "January 4",
-   "quoi": "Start of Malaysian enforcement barring foreign vehicles with unpaid fines at Singapore checkpoints",
+   "quand": "January 2027",
+   "quoi": "Official visit of Chinese Premier Li Qiang to the United Kingdom",
    "liens": [
     {
      "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/se-asia/singapore-vehicles-with-unpaid-fines-to-be-barred-from-leaving-malaysia-from-jan-4",
-     "titre": "Singapore vehicles with unpaid fines to be barred from leaving Malaysia from Jan 4"
-    },
+     "url": "https://www.straitstimes.com/asia/east-asia/china-britain-agree-to-expand-military-cooperation",
+     "titre": "China, Britain agree to expand military cooperation"
+    }
+   ]
+  },
+  {
+   "quand": "February 2027",
+   "quoi": "Lockheed Martin and Rocket Lab test of new missile defence kill vehicle",
+   "liens": [
     {
-     "source": "CNA Asie",
-     "url": "https://www.channelnewsasia.com/asia/foreign-vehicles-unpaid-traffic-fines-be-barred-leaving-malaysia-jan-4-6709491",
-     "titre": "Foreign vehicles with unpaid traffic fines to be barred from leaving Malaysia from Jan 4"
+     "source": "Defence Industry Europe",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUZZb3pMaUM0OC1wX0tBLXRQeUNsMjZMM0JGWEpHMXBVc3lkVFZLWkhEMUZ3Wl9TcGdiN0ZBSmtiQUVJN29RRlRxRHd5cUQ4ZFpWeXhQRmRHZ0FWT0Q0a19yQlBhRUdoNzZreW1sS3hsbnE3UXdpMTRtRWpNT0VJY25sWlJDbTQ1TGRkMDMwZVk2LTUtblJ2QkNpb08tdzMyMm9WV29sclFzSTRDbEFTT0NSQ3RnMkpLZ0Zv?oc=5",
+     "titre": "Lockheed Martin readies new missile defense kill vehicle for February test with Rocket Lab"
+    }
+   ]
+  },
+  {
+   "quand": "Spring 2027",
+   "quoi": "Construction start of Estonia and CSG's Baltic RDX explosives plant",
+   "liens": [
+    {
+     "source": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
+     "titre": "Estonia selects CSG to build nation’s explosives plant"
     }
    ]
   }
  ],
  "hebdo": null,
  "stats": {
-  "articles": 472,
+  "articles": 368,
   "sources": 53
  },
  "fr": {
   "accroche": [
-   "Gadi Eisenkot évince Netanyahou pour devenir le nouveau Premier ministre d'Israël",
-   "Le Parlement indonésien élit le ministre de l'Agriculture Amran Sulaiman comme nouveau vice-président",
-   "La Corée du Nord rejette la dénucléarisation après deux jours d'essais de missiles"
+   "Le Japon valide un plan quinquennal de défense record de 410 milliards de dollars",
+   "L'Ukraine ébranlée par des frappes meurtrières alors que Trump avance l'idée d'un cessez-le-feu pour les fêtes",
+   "Une explosion meurtrière dans une usine d'armement serbe fait des centaines de blessés"
   ],
   "a_surveiller": [
    {
-    "quand": "Du 13 au 16 décembre",
-    "quoi": "Sommet du G20 à Miami, avec une rencontre bilatérale entre le président américain Trump et le président chinois Xi Jinping"
+    "quand": "14 décembre",
+    "quoi": "Ouverture du sommet des dirigeants du G20 à Miami, ponctuée d'un tête-à-tête Trump-Xi"
    },
    {
-    "quand": "18 décembre",
-    "quoi": "Réunion de politique monétaire de la Banque du Japon sur la décision relative aux taux directeurs"
+    "quand": "Début janvier 2027",
+    "quoi": "Proposition de cessez-le-feu en Ukraine pour le Noël orthodoxe et le Nouvel An"
    },
    {
-    "quand": "26 décembre",
-    "quoi": "Mise en service commerciale des stations de métro MRT de Bedok South, Sungei Bedok et Xilin à Singapour"
+    "quand": "Janvier 2027",
+    "quoi": "Visite officielle du Premier ministre chinois Li Qiang au Royaume-Uni"
    },
    {
-    "quand": "4 janvier",
-    "quoi": "Début des contrôles malaisiens interdisant le passage des véhicules étrangers avec des amendes impayées aux postes-frontières de Singapour"
+    "quand": "Février 2027",
+    "quoi": "Essai par Lockheed Martin et Rocket Lab d'un nouveau véhicule d'interception antimissile"
+   },
+   {
+    "quand": "Printemps 2027",
+    "quoi": "Lancement de la construction de l'usine d'explosifs RDX d'Estonie et de CSG dans les pays baltes"
    }
   ]
  }
