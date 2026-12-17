@@ -1,112 +1,156 @@
 {
- "date": "2026-12-16",
- "date_label": "Wednesday, December 16, 2026",
- "genere_le": "2026-12-16T00:16:55+08:00",
+ "date": "2026-12-17",
+ "date_label": "Thursday, December 17, 2026",
+ "genere_le": "2026-12-17T10:54:10+08:00",
  "mode": "ia",
- "modele": "gemini-3.6-flash",
+ "modele": "gemini-flash-latest",
  "accroche": [
-  "NATO signs 2.6 billion dollar Patriot missile deal for European allies",
-  "Turkey agrees to drop Russian S-400s for US F-35 jets",
-  "Russia and Ukraine begin major 3,400-prisoner exchange in Belarus"
+  "Europe and Ukraine advance Freyja anti-ballistic missile system for 2027",
+  "Philippine Senate deliberates decisive impeachment verdict against Vice-President Sara Duterte",
+  "European Union and India conclude historic landmark free trade agreement"
  ],
  "essentiel": [
   {
    "suite": false,
    "remplace": null,
    "emoji": "🛡️",
-   "titre": "NATO orders $2.6bn of Patriot interceptors from COMLOG joint venture",
-   "resume": "NATO's procurement agency signed a 2.6 billion dollar contract on behalf of four European nations for Patriot GEM-T interceptors. The missiles will be produced by the COMLOG joint venture between RTX and MBDA in Germany.",
+   "titre": "Europe and Ukraine advance Freyja anti-ballistic missile system",
+   "resume": "French President Emmanuel Macron and Ukrainian President Volodymyr Zelenskyy met in Paris to progress the Freyja anti-ballistic missile shield. The European-Ukrainian joint interceptor system is scheduled for its first test flight in early 2027.",
    "pourquoi": "",
    "pays": [
-    "Germany",
-    "Netherlands",
-    "Spain",
-    "Sweden"
+    "France",
+    "Ukraine"
    ],
    "region": "Europe",
    "rubrique": "defense_aerienne",
    "liens": [
     {
-     "source": "Breaking Defense",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUFUWVhRTXJIRHZwZnNqUm1fV3dab3BSQmZzVU1HOC0tSHdiNVdjTnJzb0phM1ZGTmU1dDB6aS1UcXVTeHZTOFVZenhjWGRBLVJfdFhXS3hyeTVJcXhhN1JjWWQ3czlWX19FUXctUUxBZENqcTZpelM5d1FDOFQzRFdyRkJveVFwcTExYzRwbDdwenlfTXlkZlN0V3ZpZWZlSHl6R1VRenltWlJBeE13cGE2UG0xXzZMUG1V?oc=5",
-     "titre": "NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture"
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5NVJieWpveGcwUFRBVjJMc0xSYjBrbHE5UVRTSEdxalFrTFNuTEJNZFdGWUcyUllOTXQtbFZ1RnlVdS1lc0Y2TGdnaVJLTm1NYmZHY0gwNklfaElkbXpzS9IBeEFVX3lxTFB3d3p5SjR3T1BRVkJ5YXJQSW5kTFFlLVc3eHR6UjlDMXJjRC1UOU1lUlZSLXJwb0Qya3I3Z1FkNEk1OE5Demc1bWszS1RCQlU0WU9LWmtkR0QycFgwek5yTkxNYkljZS14ZTNiN2xoYThaU0ZKSVNmag?oc=5",
+     "titre": "마크롱 \"우크라·유럽 공동 개발 미사일방어체계 내년 초 첫 시험\""
     },
     {
-     "source": "North Atlantic Treaty Organization",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUUttZzRQMHFLRDdNdzVtQldJaXh3QlliRkpDNzNZcWJHcjNrYlJLTXd0NXZiLTJ0SlBjSkRLQ1VzeV9ONVhxV09sNTktMkRSeFN3dHNxalBwREJMeGlncFU0NUdHVWNyNTBXRVhUU2E4Q29SanprTUNjdG05NURBbXpqWXhfNnJVLTBTekNaVC1idzFZc2NZMEtMTWR1dE5hdTZmdjV6cmtLenRMY3QwdllnYzRtZE81VnhTOHJMdkRnRWxrVHZRUnhrMXgwaGpNY285TkRXWGlZUQ?oc=5",
-     "titre": "Four Allies to purchase Patriot interceptors through NATO's procurement agency"
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/video/2026/12/16/guerre-en-ukraine-tout-comprendre-au-projet-de-defense-antibalistique-freyja_6822265_3210.html",
+     "titre": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »"
     },
     {
-     "source": "Defense News",
-     "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
-     "titre": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria"
+     "source": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54eVhZLVZ1Y2pxVlBVd1ZJN1hZaU5PMDRSVlpIY3ZrX2xyNk5Fako4ZVlMVldiS3Qydk1wdnRKaWFaT2xmUXZqaFZmU0NkTzlfTl9zbENLVkVEdTV3U2tUa25RM2FEa09rZHFhaHpVMGV4X3VaMFE?oc=5",
+     "titre": "Freyja Anti-Ballistic Interceptor for Ukraine to Fly First Test in Early 2027"
+    },
+    {
+     "source": "jiji press",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRmN3X3lpS1ZqVVF2U0ZEUWdxd0lEOWtBbXF0ZjI5SEhJa3dMQW0xZjRMSXk1Y1hIYk5fckQ3V3JyS0lybERZcElkVXVfUUhLVTNFaVpCS1lDQnhhcC1jbllCNEg3VW80ODltd3E2eVpvRE1FUldudXhySzZBUEx3Rk9oOXo?oc=5",
+     "titre": "Freyja, the missile defense shield developed by Ukraine and Europe. Macron: \"First tests in 2027\""
     }
    ],
-   "visuel": {
-    "nom": "MIM-104 Patriot",
-    "description": "American surface-to-air missile system since 1981",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
-    "page": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
-    "type": "platform"
-   },
-   "id": "2026-12-16|NATO orders $2.6bn of Patriot interceptors from COMLOG joint venture",
+   "visuel": null,
+   "id": "2026-12-17|Europe and Ukraine advance Freyja anti-ballistic missile system",
    "fr": {
-    "titre": "L'OTAN commande pour 2,6 milliards de dollars d'intercepteurs Patriot auprès de la coentreprise COMLOG",
-    "resume": "L'agence d'acquisition de l'OTAN a signé un contrat de 2,6 milliards de dollars au nom de quatre nations européennes pour des intercepteurs Patriot GEM-T. Les missiles seront produits par la coentreprise COMLOG, formée par RTX et MBDA en Allemagne.",
+    "titre": "L'Europe et l'Ukraine font progresser le système antimissile balistique Freyja",
+    "resume": "Le président français Emmanuel Macron et le président ukrainien Volodymyr Zelensky se sont rencontrés à Paris pour faire avancer le bouclier antimissile balistique Freyja. Le premier vol d'essai du système d'interception conjoint euro-ukrainien est prévu pour le début de l'année 2027.",
     "pays": [
-     "Allemagne",
-     "Pays-Bas",
-     "Espagne",
-     "Suède"
+     "France",
+     "Ukraine"
     ]
    }
   },
   {
    "suite": false,
    "remplace": null,
-   "emoji": "🛩️",
-   "titre": "Turkey agrees S-400 disposal to unblock US F-35 fighter procurement",
-   "resume": "US President Donald Trump announced that Turkey has agreed to relinquish its Russian S-400 air defence systems. The deal paves the way for Ankara to re-enter the F-35 programme and purchase F-16 jets.",
+   "emoji": "⚖️",
+   "titre": "Philippine Senate deliberates Sara Duterte impeachment verdict",
+   "resume": "The Philippine Senate is set to deliver a verdict in the impeachment trial of Vice President Sara Duterte over unexplained wealth allegations. A conviction would lead to her dismissal and bar her from public office.",
    "pourquoi": "",
    "pays": [
-    "Turkey",
-    "United States",
-    "Russia"
+    "Philippines"
    ],
-   "region": "Middle East",
-   "rubrique": "defense_aerienne",
+   "region": "South-East Asia",
+   "rubrique": "elections",
    "liens": [
     {
-     "source": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/trump-tells-erdogan-f-35s-are-set-go-turkey",
-     "titre": "Trump tells Erdogan F-35s are \"set to go\" to Turkey"
+     "source": "BBC Asia",
+     "url": "https://www.bbc.co.uk/news/videos/c6808zmgx77vo?at_medium=RSS&at_campaign=rss",
+     "titre": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?"
     },
     {
-     "source": "Defense News",
-     "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-     "titre": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+     "titre": "Philippine Senate set to vote in impeachment trial of Sarah Duterte"
     },
     {
-     "source": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY19DdWU1ZXRjWG01bzgxZFYwZEVOcHV3dUtzcGEybkpzU2MzYTg1UkptS2pFNDNORUlHakZvTGxSbENvTHRmUVdTcFZwNGVBRmlIS210TFljV2VidUlLZF9McnVfWHRhTjFHMFRqZlJUM2RobjBvMHlQT2g3NzhZVF9QS1kxdlV2S0x3Z2lMZVQ3eFkyWE1HU0FnMnVMeUstZnZ2azM5RlF2VTAxcVE?oc=5",
-     "titre": "Turkey Offloads Russian Missiles, Winning F-35 Pledge From Trump"
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial",
+     "titre": "Philippines VP Duterte faces make-or-break ruling in impeachment trial"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFdMU2RGTmdOb0U0VE5teEJ6bFhOQ1VOY0ZES2R5bFlFcXZnS0ZUblhUd1MtNzdiOVloMHpUd2VJOWVTNXZnOXJQbDhYZGlWV21yYWc2WXF0aUdEX1phTzdhc2c0ZXl5UkVNZ1VDSGk5cWN4OTVXX3BTT0c1alAwMFlOQ0VaU0xpSnltbE04UmNFXzRhZVlnMHhBbDdNMlRDQjJ3bGlTM0JUN3BTaVVpYTFTOTE1X3FfMmt0U1VnT3dXeUI0?oc=5",
+     "titre": "Explainer: How will judges reach a decision in Philippine VP Duterte's impeachment trial?"
     }
    ],
    "visuel": {
-    "nom": "S-400 missile system",
-    "description": "Mobile surface-to-air missile air defense",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/960px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
-    "page": "https://en.wikipedia.org/wiki/S-400_missile_system",
-    "type": "platform"
+    "nom": "Sara Duterte",
+    "description": "Vice President of the Philippines since 2022",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Sara_Duterte",
+    "type": "person"
    },
-   "id": "2026-12-16|Turkey agrees S-400 disposal to unblock US F-35 fighter procurement",
+   "id": "2026-12-17|Philippine Senate deliberates Sara Duterte impeachment verdict",
    "fr": {
-    "titre": "La Turquie accepte de se séparer de ses S-400 pour débloquer l'achat de chasseurs F-35 américains",
-    "resume": "Le président américain Donald Trump a annoncé que la Turquie avait accepté de renoncer à ses systèmes de défense antiaérienne russes S-400. Cet accord ouvre la voie au réengagement d'Ankara dans le programme F-35 et à l'acquisition de chasseurs F-16.",
+    "titre": "Le Sénat philippin délibère sur le verdict de la procédure de destitution de Sara Duterte",
+    "resume": "Le Sénat philippin doit rendre son verdict dans le procès en destitution de la vice-présidente Sara Duterte, accusée d'enrichissement injustifié. Une condamnation entraînerait sa destitution et son inéligibilité aux fonctions publiques.",
     "pays": [
-     "Turquie",
-     "États-Unis",
-     "Russie"
+     "Philippines"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "⚠️",
+   "titre": "Israeli strike kills four UN peacekeepers in southern Syria",
+   "resume": "An Israeli artillery strike hit a United Nations facility in southern Syria, killing four Nepalese peacekeepers and injuring several others. Israeli Prime Minister Gadi Eisenkot expressed deep regret over the accident and ordered an immediate investigation.",
+   "pourquoi": "",
+   "pays": [
+    "Israel",
+    "Syria",
+    "Nepal"
+   ],
+   "region": "Middle East",
+   "rubrique": "moyen_orient",
+   "liens": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "titre": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says"
+    },
+    {
+     "source": "The Washington Post",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTk5b3VCeHFkdllZVXhLdkprVFVuNkhSbGN3QlFaakxiS3ByWTZEMng1NHBhbnJWSkFCSGdrbGFhYTIxVW9XSkRpbF9OT1ZyMzZCUVlfVHcyTXBxYm1GbDFQSl9PMlRTdGU3Qy02bEFQMlFucExyd2JILXd4TUZfZ2p3M212Qmd2NFBmNFUxcmpOZ09VRERQbGVZZE5aZlZpZzNlX2NxRWhNVjd5MXBwb1ln?oc=5",
+     "titre": "Four peacekeepers killed by Israeli strike on U.N. facility in Syria"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+     "titre": "Outrage after Israeli strike on UN facility in Syria kills four"
+    },
+    {
+     "source": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmpzVm9sRTZwaDFyM0RpNXpXVXJhMlFuMGp4TDJYYnpKMzY4SWtqVG5UbGw5UkMySldzREs4S2xfOUd2TElGSUV6V3g0T0F1Y19uWXpaVXZ1cFY4NWI3dWQ1WVdJZVBpb3Izc3pLdXg4WjR4RDAweUpmQ25OQzZOWTRseXVPOTk0Q21fUmw0Yzg5SnR6WjdMUFV2WEVzN2QxbEE?oc=5",
+     "titre": "Israeli artillery hits a UN facility in Syria, killing 4 UN personnel"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-17|Israeli strike kills four UN peacekeepers in southern Syria",
+   "fr": {
+    "titre": "Une frappe israélienne tue quatre casques bleus de l'ONU dans le sud de la Syrie",
+    "resume": "Une frappe d'artillerie israélienne a touché une installation des Nations unies dans le sud de la Syrie, tuant quatre casques bleus népalais et en blessant plusieurs autres. Le Premier ministre israélien Gadi Eisenkot a exprimé de profonds regrets face à cet accident et a ordonné une enquête immédiate.",
+    "pays": [
+     "Israël",
+     "Syrie",
+     "Népal"
     ]
    }
   },
@@ -114,80 +158,93 @@
    "suite": false,
    "remplace": null,
    "emoji": "🤝",
-   "titre": "Russia and Ukraine initiate war's largest exchange of 3,400 prisoners",
-   "resume": "Moscow and Kyiv began swapping prisoners in Belarus following talks in Abu Dhabi. The operation involves releasing 1,702 prisoners from each side in the largest exchange since the conflict began.",
+   "titre": "European Union and India sign historic free trade pact",
+   "resume": "The European Union and India have concluded a comprehensive free trade agreement following two decades of negotiations. Signed in Brussels with Prime Minister Narendra Modi, the pact dismantles tariffs across almost all goods trade.",
    "pourquoi": "",
    "pays": [
-    "Russia",
-    "Ukraine",
-    "Belarus",
-    "United Arab Emirates"
+    "India",
+    "European Union"
    ],
-   "region": "Russia-Ukraine",
-   "rubrique": "ukraine",
+   "region": "South Asia",
+   "rubrique": "economie",
    "liens": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-     "titre": "Russia and Ukraine begin largest prisoner exchange of the war"
+     "source": "The Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3ZUa3ROV01LMDRTbTh3MDJEQV90a2FYVnAtTWs4cDR5RE83OUxEZlR2bHFXaTd0NS04b1FnZFpxa09aUXhybnN2eThPWWNrdkRYUS1jQkpSUllBcEJlYS15eWlRSTBsY0JETUxOMHRjTFNHRnhUcnFZaGdZMVZ3NnZnbjE0MkpEOEFSLUNQU3o2VGE5WG1xVllJVHJrZVUyblJBZFlRcy1FeGF4dzdv0gG2AUFVX3lxTE1RbmE2MHNwdXJUWVl3LWJfcnhLUEtuT0lhdTRsdklPT3NJMEs5Nkh3bFI2aG9oM3ozRzVvUDIzcnpSTVowM2NScFBQMTdqWW51bU1qa2tRVVlSdzlnNWhWc3FKbEJESzVobzcxZWVkeVFFTDlSOXVwYVNxb1pJUzRsU0J1NmEzbkFaYnVuYWpMUzVzRzBXOVBiN2IxZ0ZFdmJHWTNYMnlCa0J0RkdCU09jblA5U3VR?oc=5",
+     "titre": "Beyond FTA, India and EU deepen defence, tech, research ties"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/india-eu-trade-sign-mother-all-deals-6721151",
+     "titre": "India and the EU sign 'mother of all deals' as they build trade partnerships away from the US"
     },
     {
      "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html",
-     "titre": "EN DIRECT, guerre en Ukraine : la Russie et l’Ukraine lancent l’opération la plus importante d’échange de prisonniers depuis le début de l’invasion russe en 2022"
+     "url": "https://www.lemonde.fr/international/article/2026/12/16/l-union-europeenne-celebre-son-accord-du-siecle-avec-l-inde_6822252_3210.html",
+     "titre": "L’Union européenne célèbre son « accord du siècle » avec l’Inde"
+    },
+    {
+     "source": "France 24 Asie",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-inde-narendra-modi-signe-un-trait%C3%A9-de-libre-%C3%A9change-majeur-avec-l-union-europ%C3%A9enne",
+     "titre": "Inde : Narendra Modi signe un traité de libre-échange majeur avec l'Union Européenne"
     }
    ],
-   "visuel": null,
-   "id": "2026-12-16|Russia and Ukraine initiate war's largest exchange of 3,400 prisoners",
+   "visuel": {
+    "nom": "Narendra Modi",
+    "description": "Prime Minister of India since 2014",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
+    "page": "https://en.wikipedia.org/wiki/Narendra_Modi",
+    "type": "person"
+   },
+   "id": "2026-12-17|European Union and India sign historic free trade pact",
    "fr": {
-    "titre": "La Russie et l'Ukraine entament le plus grand échange de prisonniers du conflit, portant sur 3 400 personnes",
-    "resume": "Moscou et Kiev ont commencé à échanger des prisonniers en Biélorussie à la suite de discussions à Abou Dabi. L'opération prévoit la libération de 1 702 prisonniers de chaque côté, ce qui constitue le plus grand échange depuis le début du conflit.",
+    "titre": "L'Union européenne et l'Inde signent un accord de libre-échange historique",
+    "resume": "L'Union européenne et l'Inde ont conclu un accord de libre-échange global au terme de deux décennies de négociations. Signé à Bruxelles en présence du Premier ministre Narendra Modi, ce pacte supprime les droits de douane sur la quasi-totalité des échanges de marchandises.",
     "pays": [
-     "Russie",
-     "Ukraine",
-     "Biélorussie",
-     "Émirats arabes unis"
+     "Inde",
+     "Union européenne"
     ]
    }
   },
   {
    "suite": false,
    "remplace": null,
-   "emoji": "🛡️",
-   "titre": "South Korea considers new joint command for wartime operational control transfer",
-   "resume": "Seoul is evaluating the establishment of a new joint operations command to replace the US-led Combined Forces Command. The move comes as South Korea and Washington advance talks regarding the transfer of wartime operational control.",
+   "emoji": "🇸🇬",
+   "titre": "Singapore and Canada establish economic framework and Ottawa mission",
+   "resume": "Singapore and Canada signed an economic partnership framework covering emerging technologies and energy security during Prime Minister Lawrence Wong's visit to Ottawa. Singapore also announced it will establish a High Commission in Ottawa in 2027.",
    "pourquoi": "",
    "pays": [
-    "South Korea",
-    "United States"
+    "Singapore",
+    "Canada"
    ],
-   "region": "North-East Asia",
+   "region": "South-East Asia",
    "rubrique": "asie",
    "liens": [
     {
-     "source": "Defense News",
-     "url": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
-     "titre": "South Korea considers new military command amid wartime control talks with US"
+     "source": "CNA Singapour",
+     "url": "https://www.channelnewsasia.com/singapore/singapore-canada-ink-economic-partnership-framework-deepen-ties-in-6-areas-6721721",
+     "titre": "Singapore, Canada ink economic partnership framework to deepen ties in 6 areas"
     },
     {
-     "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/politics/south-korea-new-military-command/",
-     "titre": "Seoul considers new military command amid talks with U.S. on wartime control"
-    },
-    {
-     "source": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFVCLVVaNWREcW93bDVjVjNvd3VmZktEU1p0NkFRMlZnOWVoTTJIYnZnN0xvU1dkMk81TE5yT3NUZVZrSjNWMU02UUUyT2IzcEdGaTQ4d3d4eFktTUVhRVh6bE01N2xpcGhUSjNMTThiQWFkcHpGSVZFdHZ4ZW1aZktpbm56QnQ1?oc=5",
-     "titre": "Exclusive: South Korea Discusses New Command to Replace Combined Forces Command for OPCON Transition"
+     "source": "Straits Times Singapour",
+     "url": "https://www.straitstimes.com/singapore/politics/spore-canada-to-do-more-in-energy-security-emerging-tech-under-new-framework-to-grow-economic-ties",
+     "titre": "S’pore, Canada to do more in energy security, emerging tech under new framework to grow economic ties"
     }
    ],
-   "visuel": null,
-   "id": "2026-12-16|South Korea considers new joint command for wartime operational control transfer",
+   "visuel": {
+    "nom": "Lawrence Wong",
+    "description": "Prime Minister of Singapore since 2024",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_%282025%29.jpg/960px-Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_%282025%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Lawrence_Wong",
+    "type": "person"
+   },
+   "id": "2026-12-17|Singapore and Canada establish economic framework and Ottawa mission",
    "fr": {
-    "titre": "La Corée du Sud envisage un nouveau commandement interarmées pour le transfert du contrôle opérationnel en temps de guerre",
-    "resume": "Séoul évalue la création d'un nouveau commandement d'opérations interarmées pour remplacer le Combined Forces Command dirigé par les États-Unis. Cette initiative intervient alors que la Corée du Sud et Washington font avancer les négociations sur le transfert du contrôle opérationnel en temps de guerre.",
+    "titre": "Singapour et le Canada établissent un cadre économique et une mission à Ottawa",
+    "resume": "Singapour et le Canada ont signé un cadre de partenariat économique couvrant les technologies émergentes et la sécurité énergétique lors de la visite du Premier ministre Lawrence Wong à Ottawa. Singapour a également annoncé l'ouverture d'un haut-commissariat à Ottawa en 2027.",
     "pays": [
-     "Corée du Sud",
-     "États-Unis"
+     "Singapour",
+     "Canada"
     ]
    }
   }
@@ -201,66 +258,70 @@
      "suite": false,
      "remplace": null,
      "emoji": "🛩️",
-     "titre": "Second Airbus A350F test aircraft joins flight certification campaign",
-     "resume": "Airbus has expanded the flight-test campaign for its A350F freighter following the successful maiden flight of the second test airframe. The programme moves the new freighter closer to commercial entry into service.",
+     "titre": "Airbus conducts Eurofighter MUM-T trials with Learjet surrogate",
+     "resume": "Airbus has advanced its Collaborative Combat Aircraft development by using an operational Eurofighter to command an uncrewed surrogate Learjet. The trial validates multi-node command architectures for future manned-unmanned teaming.",
      "pourquoi": "",
      "pays": [
-      "France"
+      "Germany",
+      "France",
+      "United Kingdom",
+      "Spain"
      ],
      "region": "Europe",
      "rubrique": "airbus",
      "liens": [
       {
-       "source": "FlightGlobal",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0l5cUpYeW41UVBjNURNZF96dG1SaEdzbmE2M3lZLWVQNnlOSVJQMGNyYy12MDdMQVFTXzJDWXVPUG5IWk9BY29CbnVZZXo0UzRwMEdnMGRVX2thV2xiaDd6SUNidnhYT211dDhwdkZ3SEFvSkwtck96d0t1bmoybGJaaXZXSU5pbFBmbmNJMTNkdkhiOGQtVzQyb0JWdW85eDlsSEdDdDFJQQ?oc=5",
-       "titre": "Second A350F airframe joins flight-test campaign"
-      },
-      {
-       "source": "Airbus",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmx1Y3ZuRmtkVFVyNXBtS24wdG5ZNVNyQ2hkZEcxU1JzQk5qSHpoYlJYQXhuYVRaTHBHWTRXZE4wTENFeUpHZjQwTGVSbEM3dVZoZWJEaURTdi00bk1DbFZoWjJtVnBOYTRYVGlMbU41TmstOTdnd3RwNkU2N1F4QWV1N3VrYk13cUhKSFplZTNyeDliRTU0clBhUnFkRG5QVEtDS2dLVy1RY1RqeFhFTDB5MmlRc0lxaEZOdVNnU2E?oc=5",
-       "titre": "A350F flight test campaign steps-up with first flight of second aircraft"
+       "source": "Aviation Week",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUkJQUWltN0h3eGlYUVBVSzBSZ2dhNzhCbmFNaEpXZFRJR3V0SnhGN2FMRExCcU1tazBRbFVyc1lrSjBvcno5WW5wRUV2UUZvTjVwR1h6NWlCdmM0eEVra3l5VGtJVWh4Sk5xc0I4TnBDazdxX2pDRkdwVFV2YWF6ajMzT0RfdUNwREFoWDQweUM0bkhWWFlzTmdfUUVrdUt4M1BHZmwzaThwNjZtcFo0c3ZGaklWcVk?oc=5",
+       "titre": "Airbus Advances CCA Control From Eurofighter Using Surrogate Learjet"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-16|Second Airbus A350F test aircraft joins flight certification campaign",
+     "visuel": {
+      "nom": "Eurofighter Typhoon",
+      "description": "1994 multi-role combat aircraft family by Eurofighter",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg/960px-RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
+      "page": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+      "type": "platform"
+     },
+     "id": "2026-12-17|Airbus conducts Eurofighter MUM-T trials with Learjet surrogate",
      "fr": {
-      "titre": "Le second Airbus A350F d'essai rejoint la campagne de certification en vol",
-      "resume": "Airbus a élargi la campagne d'essais en vol de son avion cargo A350F après le vol inaugural réussi de la seconde cellule d'essai. Le programme rapproche ainsi le nouvel appareil de sa mise en service commerciale.",
+      "titre": "Airbus mène des essais MUM-T sur Eurofighter avec un substitut Learjet",
+      "resume": "Airbus a fait progresser le développement de son Collaborative Combat Aircraft en utilisant un Eurofighter opérationnel pour commander un Learjet de remplacement non habité. Cet essai valide des architectures de commandement multinœuds pour les futures équipes homme-machine (MUM-T).",
       "pays": [
-       "France"
+       "Allemagne",
+       "France",
+       "Royaume-Uni",
+       "Espagne"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🚢",
-     "titre": "Airbus selects Zéphyr & Borée to operate wind-powered aircraft transporter",
-     "resume": "French shipowner Zéphyr & Borée has been awarded the contract to operate Airbus's new 170-metre roll-on/roll-off vessel. The ship utilizes wind-assisted propulsion and LNG to transport aircraft components across production sites.",
+     "emoji": "🏭",
+     "titre": "Airbus expands Mobile facility for A350 production ramp-up",
+     "resume": "Airbus has commenced an expansion of its manufacturing facility in Mobile, Alabama. The capital project directly supports the manufacturer's target to produce 12 A350 widebody airliners per month.",
      "pourquoi": "",
      "pays": [
+      "United States",
       "France"
      ],
-     "region": "Europe",
+     "region": "Americas",
      "rubrique": "airbus",
      "liens": [
       {
-       "source": "Ouest-France",
-       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZGNMeHJNVDVrUFh6RlR4bjN3cDQ3V29qT0dDYXU4WHdXMWYzRnFNb0NpQ1VyRjBxc2EteDNuN2luVHZXRVczTFc4NjNfeUdPbFh2V1RhRDc0VVZyZTFDR2ZTRERHQUJPUktXWXpaTU12WVR4VVBjclhtQ2VIdElZb2lMR0ExeEdpYkxQVE1HcEs5cDA5al9Gd2xuY2phOWxFWXNfTVRIZ1QxZGhqZVZxZnNZS1Q1b3dNRlBKQUlVZU1YeHpDWmZwc242ZzhBWk5ib3p5MTI4ZFdzRzM3Z2M2VGljWUctNUF1THl4ajhId3F1bWxRekJ4S2duRnRDRVlGUy1rMVRYNFMxMHE3bkJOWUN6cTc?oc=5",
-       "titre": "Zéphyr & Borée décroche le nouveau navire roulier d’Airbus, un cargo à voile de 170 mètres"
-      },
-      {
-       "source": "Le marin",
-       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxONzBrMUVJS01DZjFvaTBuZXZWR1ZFdmNSXzctTzJvQTBTQk5iRTVGNEw0LVZIUGNwYjRIdlhwY243eDFwdkR4TzJMTkJOZUN5dmlYVFJSOHpYdVFaaHJzSHBPaDB2LWxWVnU2WmFCVGM1QzFhNDdDR3VRY1dtcDRRUnAxOUZmZkJwTlR5dEl6cEFaWUFwRnpLVjc1aDMxbEM5bVFOcXYwS0RXOFY0UW4wWmZtRWlKd3ZfVzZ2SnN2ZTY3ZWhkZWI3OFhQQ2NCTDBLcENELWdCR3VpcjBFdHZrLW56cFR5SEstcHlleS1Lc3ROTDloOVF2YTZ2LTNrdlZIYkdsZGhia2lvak9CazBtbi1zaGdvTUVqOEFLcGFfd3lMWXVTdlE?oc=5",
-       "titre": "Airbus désigne la société lorientaise Zéphyr & Borée pour piloter son projet de roulier à propulsion hybride vélique et GNL"
+       "source": "AeroTime",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTVBjM18wRlhJX2MxTFdvRENsZWg2Nkh0NWhwcDJnR3VoZFdwcGU5bVpaUlRycjd4WG9JenlRclhBTjZqQk9UYUJMV0ZxVnpRcTBiVjMwcUdoamlZRnNiUG5wSzhNUlhiNFp4U19GSGRBTS0zd010MjdSdkFPVDNNY0xRdV9LcU54UlJndFQ1WVRab0lhYmZkT3VaekgzRmR0N1ZIcFJmNGpQNzFWREdzRC1mNNIBuAFBVV95cUxNamo2bDkyVlhrRTVtQkdqdkxVUkdQTTJtczQxdGFhdFZXZngxMFlvR0FYMDZXeS1lQU9oSnp3Z1otR3RNQzNjS1dESWkwR1ozbzc2eldodGljX0FrNi1Ba0NJOHQ1enJyd2oxRXRhWmFfcWlOOXM5WU5uVFRWTi1halZoNGtieTVPODhwdWphcERzRmJ4c0tpTUNQeHVqbWExeVRSRmhnNk5hMEVQVGZ5a1dvaFR1NWdT?oc=5",
+       "titre": "Airbus begins US facility expansion in pursuit of 12-per-month A350 build rate"
       }
      ],
      "visuel": null,
-     "id": "2026-12-16|Airbus selects Zéphyr & Borée to operate wind-powered aircraft transporter",
+     "id": "2026-12-17|Airbus expands Mobile facility for A350 production ramp-up",
      "fr": {
-      "titre": "Airbus choisit Zéphyr & Borée pour exploiter son navire de transport d'avions à propulsion vélique",
-      "resume": "L'armateur français Zéphyr & Borée a remporté le contrat d'exploitation du nouveau ro-ro de 170 mètres d'Airbus. Le navire utilise la propulsion vélique et le GNL pour transporter des composants d'aéronefs entre les différents sites de production.",
+      "titre": "Airbus agrandit son site de Mobile pour la montée en puissance de la production de l'A350",
+      "resume": "Airbus a engagé l'extension de son usine d'assemblage à Mobile, dans l'Alabama. Ce projet d'investissement soutient directement l'objectif de l'avionneur d'atteindre une cadence de production de 12 long-courriers A350 par mois.",
       "pays": [
+       "États-Unis",
        "France"
       ]
      }
@@ -272,50 +333,93 @@
    "titre": "World",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-13|US plans bilateral trade agreement with Vietnam at G20 summit",
-     "emoji": "🤝",
-     "titre": "US signs bilateral trade agreements with India and Vietnam at G20",
-     "resume": "US President Donald Trump concluded trade deals with India and Vietnam on the sidelines of the G20 summit in Florida. The agreement with New Delhi aims to expand bilateral trade to 500 billion dollars by 2030.",
+     "suite": false,
+     "remplace": null,
+     "emoji": "🇺🇳",
+     "titre": "UN Security Council deadlocked on next Secretary-General",
+     "resume": "The UN Security Council has failed for an eleventh time to agree on a successor to Secretary-General António Guterres due to permanent member divisions. His mandate concludes on December 31 without an approved candidate.",
      "pourquoi": "",
      "pays": [
       "United States",
-      "India",
-      "Vietnam"
+      "China",
+      "Russia",
+      "France"
      ],
      "region": "Global",
      "rubrique": "monde",
      "liens": [
       {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-       "titre": "India, US agree to trade deal, targeting $500 billion in trade by 2030"
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+       "titre": "Security Council fails to break deadlock over next UN secretary-general"
       },
       {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/south-asia/india-us-strike-us500b-interim-trade-deal-adding-to-new-delhis-major-pacts-with-canada-and-the-eu",
-       "titre": "India, US strike US$500b interim trade deal, adding to New Delhi’s major pacts with Canada and the EU"
-      },
-      {
-       "source": "BBC Asia",
-       "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-       "titre": "US signs trade deals with Vietnam and India at G20"
-      },
-      {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176",
-       "titre": "US signs trade deals with India, Vietnam on G20 summit sidelines"
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/16/l-onu-face-a-une-crise-inedite-faute-de-successeur-designe-a-antonio-guterres_6822281_3210.html",
+       "titre": "L’ONU face à une crise inédite, faute de successeur désigné à Antonio Guterres"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-16|US signs bilateral trade agreements with India and Vietnam at G20",
+     "visuel": {
+      "nom": "António Guterres",
+      "description": "Secretary-General of the United Nations since 2017",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Beate_Meinl-Reisinger_New-York_visit_-_March_2025_-_MGR8622_%28cropped_1%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Guterres",
+      "type": "person"
+     },
+     "id": "2026-12-17|UN Security Council deadlocked on next Secretary-General",
      "fr": {
-      "titre": "Les États-Unis signent des accords commerciaux bilatéraux avec l'Inde et le Viêt Nam au G20",
-      "resume": "Le président américain Donald Trump a conclu des accords commerciaux avec l'Inde et le Viêt Nam en marge du sommet du G20 en Floride. L'accord avec New Delhi vise à porter le commerce bilatéral à 500 milliards de dollars d'ici 2030.",
+      "titre": "Le Conseil de sécurité de l'ONU dans l'impasse sur le choix du prochain secrétaire général",
+      "resume": "Le Conseil de sécurité de l'ONU a échoué pour la onzième fois à s'entendre sur le successeur du secrétaire général António Guterres, en raison des divisions entre membres permanents. Son mandat s'achève le 31 décembre sans candidat approuvé.",
       "pays": [
        "États-Unis",
-       "Inde",
-       "Viêt Nam"
+       "Chine",
+       "Russie",
+       "France"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚀",
+     "titre": "US Air Force estimates Sentinel ICBM costs up to $185bn",
+     "resume": "The US Air Force has updated cost estimates for the LGM-35A Sentinel intercontinental ballistic missile programme to $185 billion. Major silo construction requirements and revised command infrastructure continue driving severe cost escalation.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "monde",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2pyaDZqbWQ4OGpobUs0UlhVX1ZmZmtmM0FBQWZmZGpJQTM3d1dRSW5MMkxiaFBLS2tQX01lVnRhSVY2anN2Vi1NNlNKU1pEYi14ZXpxU1Babk9DdHFOMWZLMjIxeGRLci03aWlrTjhnckxYb1hKRnBmU2xxdFpLaUtaa3l4eThLTmU1LTFhTFdqYmpzbHBwdjBoV2tKbEp2OFVEcThhemNVSGRxRV9OMGhfczZBcjlVMEpxcDJHbkZWVTQ?oc=5",
+       "titre": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion"
+      },
+      {
+       "source": "The War Zone",
+       "url": "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost",
+       "titre": "Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost"
+      },
+      {
+       "source": "Breaking Defense",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamRFZVhaWWpIVzlWWmloZk93WGpKUzloUWk3dTdzNlVHSEJRNml5U1NsZHJMV1NlTUNUbTF1VmJsNWRhRUxTRWZ0VmpzM0VTQjNabXZoUnAtVElFNWh3VHFjOU81NFhyS2NDUEJfWk4tWVljYVg5TEN0RnJuRmZ5eXp2RjFCY2NXN0tBMGZYMzFlZHBOYXpMSW9wSXAwb0NlSm5qUA?oc=5",
+       "titre": "New Sentinel ICBM costs rise again in newest estimate, up to $185 billion"
+      }
+     ],
+     "visuel": {
+      "nom": "LGM-35 Sentinel",
+      "description": "Intercontinental ballistic missile",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/LGM-35A_Render.png",
+      "page": "https://en.wikipedia.org/wiki/LGM-35_Sentinel",
+      "type": "platform"
+     },
+     "id": "2026-12-17|US Air Force estimates Sentinel ICBM costs up to $185bn",
+     "fr": {
+      "titre": "L'US Air Force estime le coût de l'ICBM Sentinel jusqu'à 185 milliards de dollars",
+      "resume": "L'US Air Force a révisé à la hausse le coût estimé du programme de missile balistique intercontinental LGM-35A Sentinel, qui atteint désormais 185 milliards de dollars. Les exigences majeures liées à la construction des silos et la révision de l'infrastructure de commandement continuent d'alimenter une forte dérive financière.",
+      "pays": [
+       "États-Unis"
       ]
      }
     }
@@ -328,51 +432,117 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛡️",
-     "titre": "US 8th Army conducts AI integrated air defence drill in South Korea",
-     "resume": "The US 8th Army conducted certification drills in South Korea using the Integrated Battle Command System to link Patriot and THAAD batteries. The AI-driven system merges sensor data to counter North Korean missile threats.",
+     "emoji": "🚀",
+     "titre": "North Korea fires ballistic missiles into Yellow Sea",
+     "resume": "North Korea test-fired several close-range ballistic missiles from Jongju into the Yellow Sea on Wednesday. State media reported that leader Kim Jong-un visited a major munitions facility producing anti-tank systems on the same day.",
      "pourquoi": "",
      "pays": [
-      "South Korea",
-      "United States",
-      "North Korea"
+      "North Korea",
+      "South Korea"
      ],
      "region": "North-East Asia",
      "rubrique": "asie",
      "liens": [
       {
-       "source": "Korea JoongAng Daily",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaG5jdDkwTzJ0VEpFVmwtUFgycTZpZUxrNmRoYUx1NE03cDhieDI1dEttSnk3aUdxQS0xU0xkaTNJaEVxTDhZckRJcjRWZmoyc0hxbU1ZZUxmQkNqQ0pDeVQ3QkQ1UnBzSFBJWi1idkZ2NXN3cFM3cGthNldMRXlIVVd0S2FaWWstT3V5X3ZPOHR6dS1WNFR4QjVVTXBlNHY1bW02VFJidzJ3c2ZkMk1CVFVGYjVkcVNITjB3TVNpU3RKX3BDV3gw?oc=5",
-       "titre": "U.S. Eighth Army demonstrates advanced air defense system in certification drill"
+       "source": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ac0ZBcWZmdUdfem5BTjBQNXdIWGFFQVZCQ3hnZE5BZ1NfYzR1MnNpZHhqOVBrbmxyMGFyOFdpSkNSMU9qdFFUM1Y5ekUwdzNBMnhDaUt2YnAzOEnSAWBBVV95cUxPT2ctWjc4WGZ4OHB6dWZaUThWYUZ6UHRObXRTWUxpdi1vVXR0QnVaV2NydUx0M1VYNUFxVm9NZl9zX2w4bjZSMWN1NDRBQWxPUkpmVXdFV2ZxTmZQOXlyWV8?oc=5",
+       "titre": "北 미사일 쏜날 김정은 군수공장 방문…'불새-4' 추정 무기도 공개(종합2보)"
       },
       {
-       "source": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03WUJaU2VMa1dKRHk4Qi1PcGZtY0dudF9JelQxcFFvQkxNLU40UHpDd3JLUzdpY0dYVVZqUmlfSVNIbGFCWC1tYVNkVVhEZVZ4SXBTb2dPOG8zbUFFZDBWedIBYEFVX3lxTE03WUJaU2VMa1dKRHk4Qi1PcGZtY0dudF9JelQxcFFvQkxNLU40UHpDd3JLUzdpY0dYVVZqUmlfSVNIbGFCWC1tYVNkVVhEZVZ4SXBTb2dPOG8zbUFFZDBWeQ?oc=5",
-       "titre": "IBCS 대대급 인증 훈련하는 미8군 제35방공포병여단"
+       "source": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16WDhlVndLZFRVQlVqQW8zSm1fcDlxUFBZRHBhQmMyT1V1ck1hWGtmOUhmR3lFbkFnVWpWYjMxck5iUFVSNjVWaFc1VmlmWHdfTm5TRmN3RnZpUm1oMTRRSzBoOXI1eXpuUHhRUXNNbE1LUzMtN3JEYlBIOXR6T2vSAZMBQVVfeXFMUGlLcnRrT04zeW1MM1I2amtmUkFweklGNmV5NDdZR205cUZwS2lhMk1wT2lQYjBkS0FNOXlFTldGOHYwVWVteXN5QW52VHhlUFhaVVpaVFF0ekphc09EN29NRDVfd0t6RUV2MlZQTkdkU1YyS0JrZVVKWkpydFNnS0YyS280eEVwX1lGa0I5QUZJdVYw?oc=5",
+       "titre": "North Korea stays silent on 3 ballistic missile launches this month"
+      },
+      {
+       "source": "Yonhap (Corée du Nord)",
+       "url": "https://en.yna.co.kr/view/AEN20261217001500315",
+       "titre": "N. Korea's Kim inspects munitions factory on day of missile launch"
+      },
+      {
+       "source": "Japan Wire by Kyodo News",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZOWo4aldLcXNwR0VoZU9NaXBRbXc1TUFiTVF6aUxOUEpwVEhtQVUwR1N0c29QOW5EQWZpWlNnN0phZktoNkZXWEpYanJSQ2J3T2ZpNUxMejM2UQ?oc=5",
+       "titre": "North Korea fires missiles toward Yellow Sea: S. Korea military"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-16|US 8th Army conducts AI integrated air defence drill in South Korea",
+     "visuel": {
+      "nom": "Kim Jong Un",
+      "description": "Leader of North Korea since 2011",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+      "type": "person"
+     },
+     "id": "2026-12-17|North Korea fires ballistic missiles into Yellow Sea",
      "fr": {
-      "titre": "La 8e armée américaine mène un exercice de défense antiaérienne intégrée à l'IA en Corée du Sud",
-      "resume": "La 8e armée américaine a mené des exercices de certification en Corée du Sud au moyen de l'Integrated Battle Command System pour relier des batteries Patriot et THAAD. Le système piloté par l'IA fusionne les données des capteurs pour contrer la menace des missiles nord-coréens.",
+      "titre": "La Corée du Nord tire des missiles balistiques en mer Jaune",
+      "resume": "Mercredi, la Corée du Nord a effectué des tirs d'essai de plusieurs missiles balistiques à courte portée depuis Jongju vers la mer Jaune. Les médias d'État ont rapporté que le dirigeant Kim Jong-un a visité le même jour un grand complexe de munitions produisant des systèmes antichars.",
       "pays": [
-       "Corée du Sud",
+       "Corée du Nord",
+       "Corée du Sud"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🤝",
+     "titre": "Beijing claims Trump promised semiconductor cooperation at dinner",
+     "resume": "Chinese statements indicated US President Donald Trump agreed to expand semiconductor exports during talks with Xi Jinping in Florida. Trump noted Taiwan was barely discussed, contrasting with US congressional initiatives to tighten chip controls.",
+     "pourquoi": "",
+     "pays": [
+      "China",
+      "United States",
+      "Taiwan"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/trump-says-taiwan-wasnt-discussed-much-in-his-meeting-with-chinas-xi",
+       "titre": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi"
+      },
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/",
+       "titre": "China says Trump vowed to ‘cooperate’ on chips at dinner with Xi"
+      },
+      {
+       "source": "Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+       "titre": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner"
+      },
+      {
+       "source": "The Diplomat",
+       "url": "https://thediplomat.com/2026/12/after-china-us-summit-beijing-speaks-for-trump-on-taiwan/",
+       "titre": "After China-US Summit, Beijing Speaks for Trump on Taiwan"
+      }
+     ],
+     "visuel": {
+      "nom": "Donald Trump",
+      "description": "President of the United States (2017–2021; since 2025)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "type": "person"
+     },
+     "id": "2026-12-17|Beijing claims Trump promised semiconductor cooperation at dinner",
+     "fr": {
+      "titre": "Pékin affirme que Trump a promis une coopération dans les semi-conducteurs lors d'un dîner",
+      "resume": "Des déclarations chinoises indiquent que le président américain Donald Trump a accepté d'élargir les exportations de semi-conducteurs lors d'entretiens avec Xi Jinping en Floride. Trump a précisé que Taïwan avait à peine été évoquée, ce qui contraste avec les initiatives du Congrès américain visant à durcir le contrôle des puces.",
+      "pays": [
+       "Chine",
        "États-Unis",
-       "Corée du Nord"
+       "Taïwan"
       ]
      }
     },
     {
      "suite": true,
-     "remplace": "2026-12-13|North Korea designates Japan's Hokkaido missile sites as targets",
-     "emoji": "⚠️",
-     "titre": "North Korea vows to accelerate nuclear buildup and targets Hokkaido",
-     "resume": "Pyongyang declared it will revise its nuclear posture and accelerate weapon production in response to US-South Korea deterrence talks. North Korea specifically designated Japanese military deployments in Hokkaido as primary targets.",
+     "remplace": "2026-12-16|South Korea considers new joint command for wartime operational control transfer",
+     "emoji": "🛡️",
+     "titre": "Seoul and Washington target 2027 for Opcon transfer date",
+     "resume": "South Korea and the United States plan to announce a formal target year in 2027 for the wartime operational control handover. Seoul aims to conclude the transition before President Lee Jae-myung's term ends in 2030.",
      "pourquoi": "",
      "pays": [
-      "North Korea",
-      "Japan",
       "South Korea",
       "United States"
      ],
@@ -380,104 +550,30 @@
      "rubrique": "asie",
      "liens": [
       {
-       "source": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jZFFGUDFWaXhXVXRJMlU5LWQ4MV9VM05nSnJiaWVXNUFPRE1DRnp6cENmcEFSYmlXQ1BlR2ZUdHdBNGhXZmRYWXNFWlJUanVvNmdmYnFKcnpGNDlrU3hHV9IBYEFVX3lxTE9jZFFGUDFWaXhXVXRJMlU5LWQ4MV9VM05nSnJiaWVXNUFPRE1DRnp6cENmcEFSYmlXQ1BlR2ZUdHdBNGhXZmRYWXNFWlJUanVvNmdmYnFKcnpGNDlrU3hHVw?oc=5",
-       "titre": "김정은, G20 맞춰 핵기지 방문…\"핵활동 목표 재설정\""
+       "source": "韓聯社",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ3BZRjZnUW50NnI5S1RjMU9neHpGWjRoWlk2dC1yengyTUtKczY1TDlzUU1mRlBfQWxKTjdpdnptbnlOZGtCdnVqbFBlWlNubllCNFRqWG9rcE5peEJnbUpPZ01fUHU0UGZVa29lcnZaUWFBUTA2NE5zNndYMFlEd29XVWxZYTBzQkwyQzdBaDVHUExTdWtz?oc=5",
+       "titre": "韓美防長商定借明年初安保會議推進同盟現代化"
       },
-      {
-       "source": "Euronews.com",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3NlOVE3MEZHWjJCTmx2NzFmdWRPR3JXV1ZTSUxBTFg4T2hsb3Z3TTk3T1hIelhtMDBVVGFlc3ktVHRjRkJDbm1LWW1ycnpLR2gyYlB3aTRvVE9XN2I5YzJzZTE0RzdHM3Y4NVZ0VlgwOXB0ZlhGUTl5elQwa1pjZEVFdG1DWXRnS2lQVk45QlBXYnQzVncxbTd2Z0JPYVQ0RFNkSThGakNvSjM0OVE?oc=5",
-       "titre": "North Korea vows to bolster nuclear capabilities amid rising tensions"
-      },
-      {
-       "source": "Japan Times",
-       "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/",
-       "titre": "North Korea to revise nuclear buildup plans, citing Japan as key target"
-      },
-      {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
-       "titre": "North Korea to revise nuclear buildup plans, names Japan as target"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-16|North Korea vows to accelerate nuclear buildup and targets Hokkaido",
-     "fr": {
-      "titre": "La Corée du Nord promet d'accélérer son programme nucléaire et cible Hokkaido",
-      "resume": "Pyongyang a déclaré réviser sa posture nucléaire et accélérer la production d'armes en réponse aux discussions de dissuasion américano-sud-coréennes. La Corée du Nord a spécifiquement désigné les déploiements militaires japonais à Hokkaido comme des cibles prioritaires.",
-      "pays": [
-       "Corée du Nord",
-       "Japon",
-       "Corée du Sud",
-       "États-Unis"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "💰",
-     "titre": "Japan delays Aegis destroyer replacement over rising budget pressures",
-     "resume": "Tokyo is postponing plans to replace its Aegis-equipped destroyers as defence acquisition costs increase. Japan is attempting to raise 60 billion dollars through fiscal reforms to support its five-year defence expansion.",
-     "pourquoi": "",
-     "pays": [
-      "Japan"
-     ],
-     "region": "North-East Asia",
-     "rubrique": "asie",
-     "liens": [
       {
        "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/east-asia/japan-to-secure-60-billion-for-defence-build-up-through-budget-reforms",
-       "titre": "Japan to secure $60 billion for defence build-up through budget reforms"
-      },
-      {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMTNPdlZ5cF9GWVo0RmpsRloyM090dG94eWJRZ0RBR1MwenExOUxBRzFvWUZLenJaRWJLVVdjUjFwRWJwN3FTVU0xMnRtV1U0TlB3WnFldFBVWXlVSGpNNURpeWlrdTBSejNLT2NfRW82Um41a3oxdUtiRWtCeVZhcDlIV2ZtelZ4UVo2M0J4RUs4RWx4bEhQX0dfUmhJMHlNRnpSaEpRaVNpckxOT1JxdWRhdF8zelVKUG1aX3BqczlDMjI2WXB6NWNTT1RSRWtE?oc=5",
-       "titre": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say"
+       "url": "https://www.straitstimes.com/asia/east-asia/south-korea-us-eye-2027-announcement-of-target-year-for-wartime-command-transfer",
+       "titre": "South Korea, US eye 2027 announcement of target year for wartime command transfer"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-16|Japan delays Aegis destroyer replacement over rising budget pressures",
+     "visuel": {
+      "nom": "Lee Jae Myung",
+      "description": "President of South Korea since 2025",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/President_Lee_Jae_Myung_20260306.jpg",
+      "page": "https://en.wikipedia.org/wiki/Lee_Jae_Myung",
+      "type": "person"
+     },
+     "id": "2026-12-17|Seoul and Washington target 2027 for Opcon transfer date",
      "fr": {
-      "titre": "Le Japon reporte le remplacement de ses destroyers Aegis en raison de pressions budgétaires croissantes",
-      "resume": "Tokyo reporte ses projets de remplacement de ses destroyers équipés du système Aegis face au renchérissement des coûts d'acquisition de défense. Le Japon tente de lever 60 milliards de dollars par des réformes fiscales afin de financer son plan quinquennal d'expansion de la défense.",
+      "titre": "Séoul et Washington visent 2027 pour le transfert du contrôle opérationnel",
+      "resume": "La Corée du Sud et les États-Unis prévoient d'annoncer en 2027 l'année cible officielle pour le transfert du contrôle opérationnel en temps de guerre. Séoul vise à achever la transition avant la fin du mandat du président Lee Jae-myung en 2030.",
       "pays": [
-       "Japon"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "⚠️",
-     "titre": "Singapore police join global crackdown on Akira ransomware network",
-     "resume": "The Singapore Police Force participated in an international law enforcement operation targeting infrastructure belonging to the Akira ransomware group. Akira has hit 37 Singaporean targets since 2023, inflicting significant financial losses.",
-     "pourquoi": "",
-     "pays": [
-      "Singapore"
-     ],
-     "region": "South-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "CNA Singapour",
-       "url": "https://www.channelnewsasia.com/singapore/akira-ransomware-cybercrime-police-operation-infrastructure-6716701",
-       "titre": "Singapore police seize infrastructure believed to be linked to Akira ransomware group in international operation"
-      },
-      {
-       "source": "Straits Times Singapour",
-       "url": "https://www.straitstimes.com/singapore/spore-police-join-international-agencies-in-op-targeting-ransomware-group-one-arrested-overseas",
-       "titre": "S’pore police join international agencies in op targeting ransomware group; one arrested overseas"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-16|Singapore police join global crackdown on Akira ransomware network",
-     "fr": {
-      "titre": "La police de Singapour participe à un coup de filet international contre le réseau de rançongiciel Akira",
-      "resume": "La police de Singapour a participé à une opération internationale des forces de l'ordre ciblant les infrastructures du groupe de rançongiciel Akira. Akira a frappé 37 cibles singapouriennes depuis 2023, causant de lourdes pertes financières.",
-      "pays": [
-       "Singapour"
+       "Corée du Sud",
+       "États-Unis"
       ]
      }
     }
@@ -486,7 +582,48 @@
   {
    "id": "elections",
    "titre": "Elections & Politics",
-   "items": []
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚖️",
+     "titre": "French court rejects Marine Le Pen graft appeal",
+     "resume": "France’s Court of Cassation dismissed Marine Le Pen’s challenge regarding European Parliament funds embezzlement allegations. The decision clears the way for an appeals court ruling ahead of the 2027 presidential election.",
+     "pourquoi": "",
+     "pays": [
+      "France"
+     ],
+     "region": "Europe",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+       "titre": "France’s top court rejects Marine Le Pen’s graft case challenge"
+      },
+      {
+       "source": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX0dvbkhCRUNyUDVTcFdVZzZPVml2MEg1RE51SzdoVXFFLTJTMzZiMk5jT1RjVWpTQzJYT3NBTWFZSlRJclNYd09Lb2pqamxOWGhIS2hSS2JzWmlYVUVyWHVLREdvQXBoZmNZY1dVZnN0dFRnSVZDMXNuemNLVkxrTTk3WTNGQ1h2WkVBYVh3U0xwc1hkV2NNYWQ2UjJ0bmhHUVdHS1Jjc2xqQlVNTGV0Tl9RMGwzTzQwcmg3TUZya05DTWRVckhoTWFR?oc=5",
+       "titre": "French court sets stage for ruling on Le Pen embezzlement appeal before presidential election"
+      }
+     ],
+     "visuel": {
+      "nom": "Marine Le Pen",
+      "description": "French lawyer and politician (born 1968)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Marine_Le_Pen_2025_%283x4_cropped%29.jpg/960px-Marine_Le_Pen_2025_%283x4_cropped%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Marine_Le_Pen",
+      "type": "person"
+     },
+     "id": "2026-12-17|French court rejects Marine Le Pen graft appeal",
+     "fr": {
+      "titre": "La Cour de cassation rejette le pourvoi de Marine Le Pen dans l'affaire de détournement de fonds",
+      "resume": "La Cour de cassation a rejeté le pourvoi de Marine Le Pen concernant les accusations de détournement de fonds du Parlement européen. Cette décision ouvre la voie à un jugement en appel avant l'élection présidentielle de 2027.",
+      "pays": [
+       "France"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "defense_aerienne",
@@ -496,47 +633,8 @@
      "suite": false,
      "remplace": null,
      "emoji": "🛡️",
-     "titre": "France selects eight firms to develop interceptor drones under ELISA project",
-     "resume": "The French Ministry of Armed Forces selected eight defence contractors to develop kinetic and autonomous interceptor drones. The ELISA initiative aims to field counter-drone solutions against jam-resistant FPVs and loitering munitions, with trials set for 2027.",
-     "pourquoi": "",
-     "pays": [
-      "France"
-     ],
-     "region": "Europe",
-     "rubrique": "defense_aerienne",
-     "liens": [
-      {
-       "source": "Ministère des Armées",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbFF2eWVDbWhmV1M4MHM4cnIxbU5jYnE2b1NMY0c5ZlBYSXFQYktEdU1XenhMSWdneEhGR3VVM0hCcHlXcVQycGZfRXZBMlc1TG1MWU5yOTFrR3MxYk5TWUZzT09hcUpWbHNnd2xITkNVR0hXcUNET3FudGxGUXFaSU1Ea2U5SjBhejBxVno2MzNyaTJvQi1GWG5tM3lGZmQ4czA4SQ?oc=5",
-       "titre": "Partenariat d’innovation ELISA : huit industriels sélectionnés"
-      },
-      {
-       "source": "Aviation Week",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT19PRjJzNHZLYTNqdFdyX1V3RzBaS2NTOVZ6OGF5N1piMVFKRWlkMUZKLXFxMWEtUTlVQVZkMGhaWldFMGtpUXNvek1iR1dFUzFlc2o1RWlhMGk1UGJ4d01LV2ZiaHAwQk1TTkdLMkVRdmQtWGJsUjdkOVhRQnVJTVNUcjd2TVYteXhBZWltMHlVZmF1aUItRElDZ05NNFJWQjNOblVQZXgwOTFVbVBMNU9yUQ?oc=5",
-       "titre": "France Eyes 2027 Trial Under Counter-Drone Elisa Program"
-      },
-      {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
-       "titre": "Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-16|France selects eight firms to develop interceptor drones under ELISA project",
-     "fr": {
-      "titre": "La France sélectionne huit entreprises pour développer des drones intercepteurs dans le cadre du projet ELISA",
-      "resume": "Le ministère français des Armées a sélectionné huit industriels de défense pour développer des drones intercepteurs cinétiques et autonomes. L'initiative ELISA vise à déployer des solutions antidrones contre les FPV insensibles au brouillage et les munitions rôdeuses, avec des essais prévus pour 2027.",
-      "pays": [
-       "France"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🛩️",
-     "titre": "USAF F-15EX commands uncrewed aircraft to fire air-to-air missile",
-     "resume": "The US Air Force completed a milestone test where an F-15EX fighter commanded an FQ-44 uncrewed aircraft to launch an AIM-120 missile at a live target. The trial validates operational concepts for Collaborative Combat Aircraft.",
+     "titre": "US Army certifies first operational Patriot battery on IBCS",
+     "resume": "Northrop Grumman announced the US Army has formally certified its first operational Patriot air defence battery using the Integrated Battle Command System. The achievement solidifies IBCS as the operational network backbone for Army IAMD.",
      "pourquoi": "",
      "pays": [
       "United States"
@@ -545,24 +643,101 @@
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "The War Zone",
-       "url": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
-       "titre": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program"
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1dOZWgxWUlpMVFMeGtBNmZSbHJ2M2cySTMtR3NyU3J1dW9YYy1wcEJWeWM5eFpFN0l2d0VIN3J3QTRiOWFBQ2Q2aWQ1dUd5OW9qRGRJX2locjVJcXpNc3c3V1pNZHlPd29XazJwWGtKN0daeXVGTnBuSzlLZWEydXpwTF80elVrNnl6T0NWdHBmcGQ0bTJObnh5akpiWUk2OVI0aUtpUU1EOFdLZnhfRkd4bVhNdkF0MlZuWS1BSkZZX0NqQ19CLTJn?oc=5",
+       "titre": "Northrop Grumman says U.S. Army certified first operational Patriot battery on Its IBCS command system"
       }
      ],
      "visuel": {
-      "nom": "Boeing F-15EX Eagle II",
-      "description": "American multirole fighter aircraft",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/F-15EX_Eagle_II.jpg/960px-F-15EX_Eagle_II.jpg",
-      "page": "https://en.wikipedia.org/wiki/Boeing_F-15EX_Eagle_II",
+      "nom": "MIM-104 Patriot",
+      "description": "American surface-to-air missile system since 1981",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+      "page": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
       "type": "platform"
      },
-     "id": "2026-12-16|USAF F-15EX commands uncrewed aircraft to fire air-to-air missile",
+     "id": "2026-12-17|US Army certifies first operational Patriot battery on IBCS",
      "fr": {
-      "titre": "Un F-15EX de l'USAF ordonne le tir d'un missile air-air depuis un drone",
-      "resume": "L'US Air Force a franchi une étape clé en effectuant un essai au cours duquel un chasseur F-15EX a ordonné à un drone FQ-44 de tirer un missile AIM-120 sur une cible réelle. Cet essai valide les concepts opérationnels de la doctrine Collaborative Combat Aircraft.",
+      "titre": "L'US Army certifie sa première batterie Patriot opérationnelle sous IBCS",
+      "resume": "Northrop Grumman a annoncé que l'US Army avait officiellement certifié sa première batterie de défense antiaérienne Patriot opérationnelle utilisant l'Integrated Battle Command System (IBCS). Cette réussite consolide le rôle de l'IBCS en tant que colonne vertébrale du réseau opérationnel de l'IAMD de l'armée américaine.",
       "pays": [
        "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "📡",
+     "titre": "Netherlands orders additional Thales GM200 MM/C air defence radars",
+     "resume": "Thales has been awarded a contract to deliver additional Ground Master 200 Multi-Mission Compact radars to the Royal Netherlands Air Force. The 4D AESA systems enhance low-altitude surveillance and target tracking for integrated air defence.",
+     "pourquoi": "",
+     "pays": [
+      "Netherlands",
+      "France"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYW42dnVkZ2w3eHBlSlJ5TFhQU3VNOEt3eEttckwwRUs1dk12dEVsWmlrMG84dFFERUlXWUtLTDVmWE1qVlEtcmZLYXNNZDgtNnNzcW9GeTR1dWY2SVZDVEV2SU01a05HT3RnUmRjRnNJY2k2amJrdS1xeUZEMkhlM3htWURUWmp3ZXUwcDh2cldyTTBGcXJXTC1XM1I4T3dXOFVOS0RxbmZBSUltMFV1VEx4dWpSdHBHbVpPdjA3N1JlWUdPb3dEcW1kOFJjQQ?oc=5",
+       "titre": "Thales to deliver additional GM200 MM/C radars to Royal Netherlands Air Force for integrated air defence"
+      }
+     ],
+     "visuel": {
+      "nom": "Ground Master 200",
+      "description": "French military medium-range 3D radar",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/GM200_in_Evreux.jpg/960px-GM200_in_Evreux.jpg",
+      "page": "https://en.wikipedia.org/wiki/Ground_Master_200",
+      "type": "platform"
+     },
+     "id": "2026-12-17|Netherlands orders additional Thales GM200 MM/C air defence radars",
+     "fr": {
+      "titre": "Les Pays-Bas commandent des radars de défense antiaérienne Thales GM200 MM/C supplémentaires",
+      "resume": "Thales a obtenu un contrat pour livrer des radars Ground Master 200 Multi-Mission Compact supplémentaires à la Force aérienne royale néerlandaise. Ces systèmes AESA 4D renforcent la surveillance basse altitude et la poursuite de cibles pour la défense antiaérienne intégrée.",
+      "pays": [
+       "Pays-Bas",
+       "France"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Rheinmetall secures export contract for Skyranger 35 systems",
+     "resume": "Rheinmetall has signed a contract with a new international customer for Skyranger 35 mobile air defence systems. Deliveries of the 35mm cannon-armed counter-drone and short-range air defence vehicles are scheduled to start in late 2027.",
+     "pourquoi": "",
+     "pays": [
+      "Germany"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hRFFfUlluZ0tnX1RrdWdrZUdVZHdubVdlYnRRRGZEcnhPemV2dkpyX3Y3cS1nUWRJMzZmQlZfbVNBVUJ1X3dmSjRTVTVSYTRFNndGSUU2RGo0ZGgtSlFIVi1FY0pzYmFnai1GMHA4MTh3aHFy?oc=5",
+       "titre": "Rheinmetall Wins Skyranger 35 Air Defense Order From New Export Customer"
+      },
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRTItb0JiTThmbmYtRXUtZkhUeXR0NTA0WTJpNmp5ZmZVVFd6VWpxZ0ZieUtPNFVNLTZmVTlFS1N3X0s3dzYtRmJKM0FOTXJwQjRqd0xsMGFlMzlaeUtIaVlwQjBaQUJPWndoQnlaY0pCNFd5REx0cldUTG5PWEtYaGNDeEZUSHF5WXlFS3FkMDFFQWZnemp4VUg1NnN3VXBkeElLNkxPdWdpbHo3MldUNUVLNl91MG02OWlPOHFmbmVlM1FFWG5ONTV4QVFFS1E?oc=5",
+       "titre": "Rheinmetall says international customer orders Skyranger 35 air defence systems, deliveries from late 2027"
+      }
+     ],
+     "visuel": {
+      "nom": "Skyranger 35",
+      "description": "Short-range anti-aircraft defence system",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Boxer_fitted_with_the_Oerlikon_Skyranger_air_defence_system.jpg/960px-Boxer_fitted_with_the_Oerlikon_Skyranger_air_defence_system.jpg",
+      "page": "https://en.wikipedia.org/wiki/Skyranger_35",
+      "type": "platform"
+     },
+     "id": "2026-12-17|Rheinmetall secures export contract for Skyranger 35 systems",
+     "fr": {
+      "titre": "Rheinmetall décroche un contrat d'exportation pour des systèmes Skyranger 35",
+      "resume": "Rheinmetall a signé un contrat avec un nouveau client international pour des systèmes de défense antiaérienne mobiles Skyranger 35. Les livraisons de ces véhicules antidrones et de défense antiaérienne à courte portée armés d'un canon de 35 mm devraient débuter fin 2027.",
+      "pays": [
+       "Allemagne"
       ]
      }
     }
@@ -575,65 +750,83 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛡️",
-     "titre": "Leonardo unveils Falcon Shield ER counter-drone air defence layer",
-     "resume": "Leonardo unveiled its Falcon Shield ER extended-range counter-drone system, integrated into the Michelangelo Dome air defence architecture. The platform combines advanced radars and effectors to neutralise drone threats across complex airspace.",
+     "emoji": "📝",
+     "titre": "Vietnam orders C-130J airlifters in historic $1bn US defence contract",
+     "resume": "Vietnam has finalised an agreement to procure Lockheed Martin C-130J Super Hercules transport aircraft valued at roughly $1 billion. The purchase represents Hanoi's largest military equipment transaction with the United States to date.",
      "pourquoi": "",
      "pays": [
-      "Italy"
+      "Vietnam",
+      "United States"
      ],
-     "region": "Europe",
+     "region": "South-East Asia",
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVkNNQmROWjYxZ2treXBWT2t5RmF6aVd3cHFHOE5Xd1NPZzF2bFM1VFY0U3lRdU91eG1TSVFWQnRRUU9yaldWUTIxTXZMSTFXempvZEIzcTlsbXRucW4yYUFpSnRyM1FlWHdpd05aYm91NXc4OW5JT1RlNktqTkE5Q2ltYXI0a3NWNjlfQ1ltdnd2eHo4WVJYS2tlNmRYaTdNQS10WWpZbGtwbmtpYU5aX3F6ZEROdnA2T2lad0Y4aU95c0lFd0hVdGQ2RjRxWUZEb1E?oc=5",
-       "titre": "Leonardo unveils Falcon Shield ER, the counter-drone layer of the Michelangelo Dome air defence architecture"
+       "source": "Defence24.com",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVEVLNmZSM1VLTUV3SGJGSG9zTER0ZWdxOEdERDMyckNvamNmM0lNamxVY1dieVZnWkhTM1Z3T3hUeG9mOWNFNHJueHE3cUwzQi1nbnFEY3dVQm5QaU1sOWFKUk5DZkcwOVdJZkVKWmg3YUE2QmZvQnpkZkFuRnJsSElSYkFteWlxWTZ1N0pGM3MtWUltZG1vOHJJZ3RkblFjRkpiVlVOOA?oc=5",
+       "titre": "Vietnam to spend $1 billion on US contracts. And this is just the beginning"
+      },
+      {
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXRMQ2M0d3BETEN6STFpWlNVR0dOUFNhdnBJdTN3ZWZjZEN5TE4yM0oyMzk0VFdVTThQSEotZXlpNzlaNlhPb2U4cXVHcG1aM2hYSGQyY19vcGZsaTB2SGtrNjRrX0JINDgyeXBDUHZtU2JfYU1tTTRacEVCN0dPZDdLcGtvdm8?oc=5",
+       "titre": "Vietnam Orders Super Hercules Transport Aircraft in Largest-Ever US Arms Deal"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-16|Leonardo unveils Falcon Shield ER counter-drone air defence layer",
+     "visuel": {
+      "nom": "Lockheed Martin C-130J Super Hercules",
+      "description": "Military transport aircraft",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/C-130J_135th_AS_Maryland_ANG_in_flight.jpg/960px-C-130J_135th_AS_Maryland_ANG_in_flight.jpg",
+      "page": "https://en.wikipedia.org/wiki/Lockheed_Martin_C-130J_Super_Hercules",
+      "type": "platform"
+     },
+     "id": "2026-12-17|Vietnam orders C-130J airlifters in historic $1bn US defence contract",
      "fr": {
-      "titre": "Leonardo dévoile le Falcon Shield ER, une couche de défense antiaérienne antidrone",
-      "resume": "Leonardo a dévoilé son système antidrone à portée accrue Falcon Shield ER, intégré à l'architecture de défense antiaérienne Michelangelo Dome. La plateforme associe des radars avancés et des effecteurs pour neutraliser les menaces de drones dans des espaces aériens complexes.",
+      "titre": "Le Vietnam commande des avions de transport C-130J dans le cadre d'un contrat de défense historique d'un milliard de dollars avec les États-Unis",
+      "resume": "Le Vietnam a finalisé un accord portant sur l'acquisition d'avions de transport Lockheed Martin C-130J Super Hercules pour une valeur d'environ 1 milliard de dollars. Cet achat constitue à ce jour la plus importante transaction d'équipements militaires conclue entre Hanoï et les États-Unis.",
       "pays": [
-       "Italie"
+       "Vietnam",
+       "États-Unis"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "📝",
-     "titre": "Rolls-Royce signs £600m deal to expand AUKUS nuclear submarine plant",
-     "resume": "Rolls-Royce secured a 600 million pound contract to expand its Derby manufacturing site. The facility will double its capacity to produce nuclear reactor cores for British and Australian AUKUS submarines.",
+     "emoji": "🛡️",
+     "titre": "French parliamentary report urges cancellation of MGCS tank programme",
+     "resume": "A report to the French National Assembly defence committee has recommended terminating participation in the joint Franco-German Main Ground Combat System. Lawmakers advocated reallocating funding toward an indigenous heavy tank to replace the Leclerc.",
      "pourquoi": "",
      "pays": [
-      "United Kingdom",
-      "Australia"
+      "France",
+      "Germany"
      ],
      "region": "Europe",
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGJETWFBNUE2SjE2UDhfeTFHM2lxM2tBUUJuLXFJLXdSQV96ODJWQzlVLUNZSjJWajZIREdjdGNQdHJCLTZSUjRHZV9qdGZ3TlRsaWVVRlktRGczYUtVOTVENDFYbjhsajBKYXRjOU1sZFYwR0U5VFhDTndYV2I3X2Z1UGlBeUVYRWlBVHNfajRrZTdEcDV5bkt2eThyRE1ueDdHNXJTenF0U09qQlphZTB2WUU0TGVZa0s1QVpSazdCbXp6WTNvMllFUERDZUc1SDNj?oc=5",
-       "titre": "Rolls-Royce says £600 million deal will help it develop world-leading nuclear technology for AUKUS submarines"
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+       "titre": "French lawmakers call to end tank program with Germany, push for domestic tank"
       },
       {
-       "source": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYXJvTklmU0dXZDQ3eVdDOWpXOG1qdXh0WFdkdUViYVd6ZG9YX0daZU9PT2Rjd3RpOE1UZ0FRQzBxNHpHeDRJZHVjSzVya2pBYzdtV3JvRzVkTkE?oc=5",
-       "titre": "Rolls-Royce signs £600m submarine site expansion deal"
+       "source": "FOB",
+       "url": "https://forcesoperations.com/un-char-pour-une-dizaine-de-milliards-lautre-piste-parlementaire-pour-succeder-au-leclerc/",
+       "titre": "Un char pour une dizaine de milliards, l’autre piste parlementaire pour succéder au Leclerc"
+      },
+      {
+       "source": "Challenges",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXdWMkZHYWZrSk5WNmN2bXFrbmF5NjNiWVVoYTdxUjNuNk0xcVJwMFM3Z0xkOUNoU0JxSkRkMWRGYzB6UGs4OWtKOHFua29BcEJYdjVMMGdwcDd4ckJkb1YzVVZORXg3TC0yVWtwYnN1SkxKSllFa05jbEtXdkl6R3FwaC1pZmRlXzBNT1RIUGxKOTFXM043ckhRYmtyZHdiZW9RcTZYYlVjY3dlVUxzWEZsSWJKTjVVelZ1NFVraGxDckRQUm01S2Z4M0V3Q2ZvY29nck52LXcySV94Y1VkS1hKVVlnVWsxam9pV3o1UWIwQQ?oc=5",
+       "titre": "« Obsolète dès son entrée en service » : un rapport de l’Assemblée dézingue le projet de successeur du char Leclerc"
       }
      ],
      "visuel": null,
-     "id": "2026-12-16|Rolls-Royce signs £600m deal to expand AUKUS nuclear submarine plant",
+     "id": "2026-12-17|French parliamentary report urges cancellation of MGCS tank programme",
      "fr": {
-      "titre": "Rolls-Royce signe un contrat de 600 millions de livres pour agrandir son usine de sous-marins nucléaires AUKUS",
-      "resume": "Rolls-Royce a décroché un contrat de 600 millions de livres sterling pour agrandir son site de production de Derby. L'installation doublera sa capacité de fabrication de cœurs de réacteurs nucléaires destinés aux sous-marins AUKUS britanniques et australiens.",
+      "titre": "Un rapport parlementaire français préconise l'abandon du programme de char MGCS",
+      "resume": "Un rapport remis à la commission de la défense de l'Assemblée nationale recommande de mettre fin à la participation française au Main Ground Combat System franco-allemand. Les députés préconisent de réaffecter les crédits au développement d'un char lourd souverain destiné à remplacer le Leclerc.",
       "pays": [
-       "Royaume-Uni",
-       "Australie"
+       "France",
+       "Allemagne"
       ]
      }
     }
@@ -644,16 +837,15 @@
    "titre": "Ukraine / Russia",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🤝",
-     "titre": "Western leaders challenge Putin's Ukraine remarks at Florida G20 summit",
-     "resume": "UK Prime Minister Andy Burnham and European leaders issued sharp rebukes of Vladimir Putin's justification of the Ukraine invasion during G20 sessions. US President Trump noted that ending the war requires willingness from both sides.",
+     "suite": true,
+     "remplace": "2026-12-16|Russia and Ukraine initiate war's largest exchange of 3,400 prisoners",
+     "emoji": "⚠️",
+     "titre": "Russian strikes kill seven in Kyiv amid massive prisoner exchange",
+     "resume": "Russian ballistic missile strikes killed at least seven people in Kyiv and wounded 20 others across several regions. The attacks took place while more than 1,000 additional prisoners were repatriated in Belarus before US envoys.",
      "pourquoi": "",
      "pays": [
-      "Russia",
       "Ukraine",
-      "United Kingdom",
+      "Russia",
       "United States"
      ],
      "region": "Russia-Ukraine",
@@ -661,35 +853,33 @@
      "liens": [
       {
        "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/few-them-i-do-not-trump-unloads-g20-6717986",
-       "titre": "'A few of them I do not like': Trump unloads on G20"
+       "url": "https://www.channelnewsasia.com/world/ukraine-russia-exchange-hundreds-pows-us-envoys-watch-6721971",
+       "titre": "Ukraine, Russia exchange hundreds of POWs as US envoys watch"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSG9lMnpEeUxSb1NSVTJVbFdFMDRQb1FTWkQ5T0xNUDMyTWI1R2hWR2dkOGFsZnpiRFFwMnhKcFBJVjg0QVFUOFR3b0h1Wl91bVd0WEt2NVNpLVBWbG1wN1lXQWlIdmdkYzlVRDV1Z0x5V21RVTQ2V293Z3BUeXdZNXpTTmZCdnBTNlZ1T1VNdzUwN3JxcHFyZnl1TUtpRDJLdmZmREFpNWg1WXMtNk5YMDhCYmM5MFnSAbwBQVVfeXFMUEJnb1lWdW5pZXRheUVVTlVTNkx6Nzl5ZTJjUVhycjRLS28wMzdMdUxMbjhEZU05MFk2c0hTNWJOcU9zQ2owWXdrdmc2dHRQQWE1cjcwMHNFekp4bFFXVF9rWmJHQllJcVg2Ny1IczZKb0ZrS3VnczlNSmRVZlFHZUY2eXF3N3hUeFdzWGdfS3NoR1FoaUM3LTV2c2sxRmFRdkpQLVhlRTlwNU5DZS0xTld6Q3ZsbG1YLUJlOUc?oc=5",
+       "titre": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+       "titre": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner"
       },
       {
        "source": "BBC World",
-       "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-       "titre": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20"
-      },
-      {
-       "source": "Japan Times",
-       "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/",
-       "titre": "Putin’s defense of Ukraine war gets heavy pushback at G20"
+       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+       "titre": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap"
       }
      ],
-     "visuel": {
-      "nom": "Vladimir Putin",
-      "description": "President of Russia (1999–2008; since 2012)",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Vladimir_Putin",
-      "type": "person"
-     },
-     "id": "2026-12-16|Western leaders challenge Putin's Ukraine remarks at Florida G20 summit",
+     "visuel": null,
+     "id": "2026-12-17|Russian strikes kill seven in Kyiv amid massive prisoner exchange",
      "fr": {
-      "titre": "Les dirigeants occidentaux contestent les propos de Poutine sur l'Ukraine lors du sommet du G20 en Floride",
-      "resume": "Le Premier ministre britannique Andy Burnham et les dirigeants européens ont vivement dénoncé la justification de l'invasion de l'Ukraine par Vladimir Poutine lors des sessions du G20. Le président américain Donald Trump a souligné que la fin de la guerre exigeait une volonté des deux parties.",
+      "titre": "Des frappes russes font sept morts à Kiev en plein échange massif de prisonniers",
+      "resume": "Des frappes de missiles balistiques russes ont fait au moins sept morts à Kiev et 20 blessés dans plusieurs régions. Ces attaques sont survenues alors que plus de 1 000 prisonniers supplémentaires étaient rapatriés en Biélorussie sous le regard d'envoyés américains.",
       "pays": [
-       "Russie",
        "Ukraine",
-       "Royaume-Uni",
+       "Russie",
        "États-Unis"
       ]
      }
@@ -703,88 +893,36 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "⚠️",
-     "titre": "Israel launches strikes on Hezbollah sites under PM Eisenkot's cabinet",
-     "resume": "The Israeli Air Force targeted Hezbollah infrastructure in eastern Lebanon. The action marks the first military strike executed under the administration of newly appointed Prime Minister Gadi Eisenkot.",
+     "emoji": "🚢",
+     "titre": "Drones strike crude tankers near Iraq's Basra port",
+     "resume": "Drone attacks struck two commercial oil tankers near Iraq's Basra terminal in the northern Persian Gulf, igniting a fire on one vessel. Crews were evacuated safely as maritime strikes expanded into northern Gulf waters.",
      "pourquoi": "",
      "pays": [
-      "Israel",
-      "Lebanon"
+      "Iraq",
+      "Iran"
      ],
      "region": "Middle East",
      "rubrique": "moyen_orient",
      "liens": [
       {
-       "source": "Haaretz",
-       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNalZzUEkzZm9yUEhJbFFuYlpZdlZwVGtoSW5PU3NQNTZteC1KMFl4SEtJTE5LUkk5UFBBMEpNMFVpU2VvYkVzbzJ1LUUxYlVheDNhMWF6dFhBMHVrS1NDN0Q1MzFXTnZxcW9XVXJlMHdWY2lOZ3RPbnhCanFKY3ZxSXlpamY5YzFpLWtQM21TcUtGc0MxZ2xWbHNQU1dtUUFFQ2FYYmRZOUF5YkdFY2VaVUpKRTNKS3pidWZmLTBkYVdWUXppbGo5OF9tbHprWk54ODh6V3ZXQkVLRFJPazE1X3d2eUM4RlBUNXFYMDM4UUszX1M3N0trZjV0eDRCanhiN0JoVldSRlRuOHM0X0o3blRaYjRoc0hQdDB0aUJxUUNhVjR5?oc=5",
-       "titre": "IDF holds major drill in southern Lebanon simulating surprise Hezbollah attack"
+       "source": "The War Zone",
+       "url": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
+       "titre": "Oil Tankers Face New Threat In Northern Persian Gulf"
       },
       {
-       "source": "Tempo.co English",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQm1JMGlHWmJTSEQ0djhVTGlNbE1CRmVpQnpNQVhUYWJCRm9yRXdrZ3U4bE16bFY2YnhmM1EwNGFUWnlfZ0pPLVNhV0Q5RVBralRURVhqSVVqMElsMzB0OXpnb1pFcEVYR3pOeWdtanNfYWtuTE9GS2VyZVdGaEluSUQ4UlZGR1NGZ2JjODFydDNZNVgyXzY5N1NMNG0yclNVRUpyeEpJT3E?oc=5",
-       "titre": "Israel Strikes Hezbollah Sites in Lebanon in First Attack Under Eisenkot"
-      },
-      {
-       "source": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
-       "titre": "Israel strikes Lebanon in first attack under new Eisenkot government"
-      },
-      {
-       "source": "The Straits Times",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWjJ3ZV8xbzVHMERaRllZVmxfZTFCcV9mdExETXY5WElpMGJZSDFMRGQ0dkNzMVhIeWNRRXJjWl96eENRUDM3NTdtSmtwNUVXLWllUEN4OE9aWjBXdjVTWmxHTE9SWHVLbURGcVBlbHdJQ1hHMHNuNGZVaGh2RUNraUVZcGNFcXBDN0lxdDBXMWh1cUpjRVEwOGRVaEdxT0dGV3RtanFTLTJwaXJfSHRmSzNVOTlOM2xJQkU3QzFPbw?oc=5",
-       "titre": "Israeli military says it struck Hezbollah infrastructure in eastern Lebanon"
-      }
-     ],
-     "visuel": {
-      "nom": "Gadi Eisenkot",
-      "description": "Prime Minister of Israel since 2026",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-      "type": "person"
-     },
-     "id": "2026-12-16|Israel launches strikes on Hezbollah sites under PM Eisenkot's cabinet",
-     "fr": {
-      "titre": "Israël mène des frappes contre des sites du Hezbollah sous le gouvernement du Premier ministre Eisenkot",
-      "resume": "L'armée de l'air israélienne a ciblé des infrastructures du Hezbollah dans l'est du Liban. Il s'agit de la première frappe militaire exécutée sous le gouvernement du nouveau Premier ministre Gadi Eisenkot.",
-      "pays": [
-       "Israël",
-       "Liban"
-      ]
-     }
-    },
-    {
-     "suite": true,
-     "remplace": "2026-12-12|Saudi air defences intercept Houthi missile and drone assault on Riyadh",
-     "emoji": "🚀",
-     "titre": "Saudi air defences intercept Houthi ballistic missile over Riyadh",
-     "resume": "Saudi-led coalition air defence forces intercepted a Houthi ballistic missile targeting Riyadh. Loud detonations were reported over the capital as interceptors engaged the incoming threat.",
-     "pourquoi": "",
-     "pays": [
-      "Saudi Arabia",
-      "Yemen"
-     ],
-     "region": "Middle East",
-     "rubrique": "moyen_orient",
-     "liens": [
-      {
-       "source": "The National",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5",
-       "titre": "Middle East latest: Houthi ballistic missile intercepted heading towards Riyadh"
-      },
-      {
-       "source": "ThePrint",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSjJHcmtqb01lU0xYckc2N0E5YkVyMVB4LWRxdENwc09ZdHp1cGFzbDFucG1MMmx0bTFoZi1LOGhERmJ2YjFOZ1RRMThQa1BqanBaekxWNnV2NFZnWjZvRjV3WUVNLWxxN1htd1hSZndabURGdF9OOVRPQmQwbnhIX21vcmNBcWpwX0ZMQnBPNjMtVEN4MHQ1M1YyRngtMDFCWmMyODdqbmR5MVg1Uk4yUm4zQjdaeDFtckZj0gHAAUFVX3lxTE9jSER3OUxQdnVhNDlLSFJVTDlvUGxGdEhZQUpiYmZrVVlXRm5sZlB0MlBKbF9ZT1FLaWlIYk1HQVRCX3VNU3c0dzlJMkl5NFkxRS1FaDhuUTM5UDRsSkxWbHVXUGF5R3FleTJYT1E2R25WcHpVZldWa1dqNDQ5akJ4Y1QtVGRNMVMzNVhvV0wwcm5VZVZsVnhhckFJOHZXSERKcmczMEZla0NlTWFEWGNqZTNoRTR6bU1WNDM1bDV4dg?oc=5",
-       "titre": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile"
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/two-oil-tankers-hit-drones-near-iraqs-basra-port-third-targeted-further-offshore",
+       "titre": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say"
       }
      ],
      "visuel": null,
-     "id": "2026-12-16|Saudi air defences intercept Houthi ballistic missile over Riyadh",
+     "id": "2026-12-17|Drones strike crude tankers near Iraq's Basra port",
      "fr": {
-      "titre": "La défense antiaérienne saoudienne intercepte un missile balistique houthi au-dessus de Riyad",
-      "resume": "Les forces de défense antiaérienne de la coalition menée par l'Arabie saoudite ont intercepté un missile balistique houthi visant Riyad. De fortes détonations ont été entendues au-dessus de la capitale lorsque les intercepteurs se sont engagés contre la menace.",
+      "titre": "Des drones frappent des pétroliers au large du port irakien de Bassora",
+      "resume": "Des attaques de drones ont frappé deux pétroliers commerciaux près du terminal d'origine irakienne de Bassora, dans le nord du golfe Persique, provoquant un incendie à bord de l'un d'eux. Les équipages ont été évacués sains et saufs alors que les frappes maritimes s'étendent aux eaux du nord du Golfe.",
       "pays": [
-       "Arabie saoudite",
-       "Yémen"
+       "Irak",
+       "Iran"
       ]
      }
     }
@@ -797,29 +935,34 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛡️",
-     "titre": "NATO partners with French firm Rift for autonomous drone interceptors",
-     "resume": "NATO awarded a contract to French startup Rift to deploy autonomous counter-drone interceptors. The initiative supports alliance efforts to field rapid kinetic solutions against uncrewed aerial systems.",
+     "emoji": "⚓",
+     "titre": "Denmark suspends new frigate procurement over Arctic ship overruns",
+     "resume": "Denmark has suspended plans to acquire three new frigates following severe cost overruns in its Arctic patrol vessel construction programme. The Danish defence ministry will instead fund mid-life extensions for its five active frigates.",
      "pourquoi": "",
      "pays": [
-      "France"
+      "Denmark"
      ],
      "region": "Europe",
      "rubrique": "europe",
      "liens": [
       {
-       "source": "La Tribune",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdHNiSWNUY2RHUllTQzZkVWRXc0VCWVpVckRVaUlDbHdBUVl0NW1QY3ZnOWxVTU55TmVSeTk1YnppTE9HYkZaYk4zOTVfZzM3di1KdjZoZkZZdEZBWFYxOWdraU9EQmdzZkVYQ3Q4dHBkMW1PdVV5TDB2TG5Gb3hmYXphbmxTWWNUYURsYTRUM1Z5cmM0S0NfYU5va1ZndW1lUmRhVmlkNmJIcU9lNkVHTXl4TDhZUnRBVVliQ2stUE9Xa2lzV2NGenRJMVdEMk1PblUxVHpia0FwYXNvNkoxTWdZcE4wbVotc3FiWXR3bktONHVfR1lacnJ3?oc=5",
-       "titre": "L’Otan embarque le français Rift pour déployer des drones intercepteurs de drones ennemis"
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/",
+       "titre": "Le Danemark suspend son projet d’acquérir trois nouvelles frégates pour des raisons budgétaires"
+      },
+      {
+       "source": "Naval News",
+       "url": "https://www.navalnews.com/naval-news/2026/12/denmark-postpones-new-frigate-decision-amid-arctic-ship-cost-surge/",
+       "titre": "Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge"
       }
      ],
      "visuel": null,
-     "id": "2026-12-16|NATO partners with French firm Rift for autonomous drone interceptors",
+     "id": "2026-12-17|Denmark suspends new frigate procurement over Arctic ship overruns",
      "fr": {
-      "titre": "L'OTAN s'associe à la société française Rift pour des drones intercepteurs autonomes",
-      "resume": "L'OTAN a attribué un contrat à la start-up française Rift pour déployer des drones intercepteurs autonomes antidrones. Cette initiative s'inscrit dans les efforts de l'Alliance visant à déployer des solutions cinétiques rapides contre les systèmes aériens sans pilote.",
+      "titre": "Le Danemark suspend l'achat de nouvelles frégates en raison de surcoûts sur ses navires arctiques",
+      "resume": "Le Danemark a suspendu son projet d'acquisition de trois nouvelles frégates à la suite de dérapages budgétaires importants dans le programme de construction de ses patrouilleurs arctiques. Le ministère danois de la Défense financera à la place la modernisation à mi-vie de ses cinq frégates en service.",
       "pays": [
-       "France"
+       "Danemark"
       ]
      }
     }
@@ -833,8 +976,8 @@
      "suite": false,
      "remplace": null,
      "emoji": "🚀",
-     "titre": "Ursa completes another test flight of Havoc hypersonic missile",
-     "resume": "Defence technology firm Ursa successfully conducted an additional flight test of its Havoc hypersonic missile system. The test demonstrated sustained hypersonic flight performance and control capabilities.",
+     "titre": "Lockheed Martin conducts first HIMARS test of ramjet PrSM Increment 4",
+     "resume": "Lockheed Martin completed the first HIMARS live-fire flight test of its ramjet-powered Precision Strike Missile Increment 4 at Point Mugu. The advanced missile system is intended to engage targets at ranges exceeding 1,000 kilometres.",
      "pourquoi": "",
      "pays": [
       "United States"
@@ -843,16 +986,22 @@
      "rubrique": "tech",
      "liens": [
       {
-       "source": "Axios",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VQVhYRDVWdzRQMUN2cHljZEs0RmFGMkpjRXhlMlpXWmROZ09kRW9nLUVRTEp2QmFCTnEtNWhLWmdkX0NHekhUU2o4Z2lRSkp1RjA5T3FDbVBtd0N1aHpNeWRiS2xJeEh6QmFrTVhqMUc0ZVFRRE13?oc=5",
-       "titre": "Exclusive: Ursa notches another test of Havoc hypersonic missile"
+       "source": "Naval News",
+       "url": "https://www.navalnews.com/naval-news/2026/12/lockheed-martin-himars-flight-test-prsm-increment-4/",
+       "titre": "Lockheed Martin Conducts First HIMARS Flight Test of 1,000-km PrSM Increment 4"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-16|Ursa completes another test flight of Havoc hypersonic missile",
+     "visuel": {
+      "nom": "Precision Strike Missile",
+      "description": "U.S. rocket artillery fired tactical ballistic missile",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg/960px-Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg",
+      "page": "https://en.wikipedia.org/wiki/Precision_Strike_Missile",
+      "type": "platform"
+     },
+     "id": "2026-12-17|Lockheed Martin conducts first HIMARS test of ramjet PrSM Increment 4",
      "fr": {
-      "titre": "Ursa effectue un nouvel essai en vol du missile hypersonique Havoc",
-      "resume": "La société de technologies de défense Ursa a mené avec succès un nouvel essai en vol de son système de missile hypersonique Havoc. Le test a démontré des performances de vol hypersonique soutenu et des capacités de contrôle.",
+      "titre": "Lockheed Martin réalise le premier tir d'essai du PrSM Increment 4 à statoréacteur depuis un HIMARS",
+      "resume": "Lockheed Martin a réalisé à Point Mugu le premier tir d'essai réel depuis un HIMARS de son missile Precision Strike Missile Increment 4 à statoréacteur. Ce système de missile avancé est conçu pour frapper des cibles à des distances supérieures à 1 000 kilomètres.",
       "pays": [
        "États-Unis"
       ]
@@ -863,125 +1012,92 @@
   {
    "id": "economie",
    "titre": "Economy & Sanctions",
-   "items": [
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "⚠️",
-     "titre": "Nvidia halts shipments of compliant AI processors to China",
-     "resume": "Nvidia has suspended shipments of several AI chips to China, including the L20 and RTX Pro series, despite them meeting US export thresholds. The pause follows increased scrutiny from US lawmakers over semiconductor controls.",
-     "pourquoi": "",
-     "pays": [
-      "United States",
-      "China"
-     ],
-     "region": "Global",
-     "rubrique": "economie",
-     "liens": [
-      {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-       "titre": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say"
-      },
-      {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871",
-       "titre": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say"
-      },
-      {
-       "source": "CNBC",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5",
-       "titre": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-16|Nvidia halts shipments of compliant AI processors to China",
-     "fr": {
-      "titre": "Nvidia suspend ses livraisons de processeurs d'IA conformes à la Chine",
-      "resume": "Nvidia a suspendu ses livraisons de plusieurs puces d'IA à la Chine, notamment les séries L20 et RTX Pro, bien qu'elles respectent les seuils d'exportation américains. Cette interruption fait suite au contrôle renforcé exercé par les parlementaires américains sur l'exportation des semi-conducteurs.",
-      "pays": [
-       "États-Unis",
-       "Chine"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "💰",
-     "titre": "India opens first domestic rare-earth permanent magnet facility",
-     "resume": "India commissioned its first permanent rare-earth magnet plant to reduce dependence on foreign supply chains. India currently imports all its permanent magnets, with 90 percent supplied by China.",
-     "pourquoi": "",
-     "pays": [
-      "India",
-      "China"
-     ],
-     "region": "South Asia",
-     "rubrique": "economie",
-     "liens": [
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss",
-       "titre": "India opens rare-earth magnet facility: Why that matters"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-16|India opens first domestic rare-earth permanent magnet facility",
-     "fr": {
-      "titre": "L'Inde inaugure sa première usine nationale d'aimants permanents aux terres rares",
-      "resume": "L'Inde a mis en service sa première usine d'aimants permanents aux terres rares afin de réduire sa dépendance à l'égard des chaînes d'approvisionnement étrangères. L'Inde importe actuellement l'intégralité de ses aimants permanents, la Chine en fournissant 90 %.",
-      "pays": [
-       "Inde",
-       "Chine"
-      ]
-     }
-    }
-   ]
+   "items": []
   }
  ],
  "a_surveiller": [
   {
-   "quand": "2027",
-   "quoi": "France to conduct live trials of ELISA counter-drone interceptor prototypes",
+   "quand": "December 17",
+   "quoi": "Philippine Senate to deliver verdict in Vice President Sara Duterte's impeachment trial",
    "liens": [
     {
-     "source": "Aviation Week",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT19PRjJzNHZLYTNqdFdyX1V3RzBaS2NTOVZ6OGF5N1piMVFKRWlkMUZKLXFxMWEtUTlVQVZkMGhaWldFMGtpUXNvek1iR1dFUzFlc2o1RWlhMGk1UGJ4d01LV2ZiaHAwQk1TTkdLMkVRdmQtWGJsUjdkOVhRQnVJTVNUcjd2TVYteXhBZWltMHlVZmF1aUItRElDZ05NNFJWQjNOblVQZXgwOTFVbVBMNU9yUQ?oc=5",
-     "titre": "France Eyes 2027 Trial Under Counter-Drone Elisa Program"
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial",
+     "titre": "Philippines VP Duterte faces make-or-break ruling in impeachment trial"
     }
    ]
   },
   {
-   "quand": "March 2027",
-   "quoi": "Japanese business leaders plan rescheduled trade mission to Beijing",
+   "quand": "December 18",
+   "quoi": "South Korean President Lee Jae-myung and Donald Trump hold bilateral summit at Mar-a-Lago",
    "liens": [
     {
-     "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/business/2026/12/15/economy/japan-business-visit-china-march/",
-     "titre": "Japanese business leaders consider China visit in March"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFZrSU01aThZcUNoWU1YX3NYckJWRkRlZmpzU0l5QkFVakNsNnUtLUpNMDZNdlctaEhKVm9pLUdGYlUxbUdIVmJyQWh6UjEzVFEyMUhhX1hfWDhZblVvbURpMGJRcTY0VVdQQzlzcjdkRWw2NlU1VEJETzJXS2JlbDVCS2dyV0FwcUhMbW9lanJLbVRqS2pOTE5oVmhjU2tuY3dfT0R6cV9fMmVkQTJSaFFvTVRfZUlf?oc=5",
+     "titre": "South Korea's Lee, Trump to hold summit at Mar-a-Lago on Friday"
+    }
+   ]
+  },
+  {
+   "quand": "Early 2027",
+   "quoi": "First test flight of the joint Ukrainian-European Freyja anti-ballistic missile defence shield",
+   "liens": [
+    {
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5NVJieWpveGcwUFRBVjJMc0xSYjBrbHE5UVRTSEdxalFrTFNuTEJNZFdGWUcyUllOTXQtbFZ1RnlVdS1lc0Y2TGdnaVJLTm1NYmZHY0gwNklfaElkbXpzS9IBeEFVX3lxTFB3d3p5SjR3T1BRVkJ5YXJQSW5kTFFlLVc3eHR6UjlDMXJjRC1UOU1lUlZSLXJwb0Qya3I3Z1FkNEk1OE5Demc1bWszS1RCQlU0WU9LWmtkR0QycFgwek5yTkxNYkljZS14ZTNiN2xoYThaU0ZKSVNmag?oc=5",
+     "titre": "마크롱 \"우크라·유럽 공동 개발 미사일방어체계 내년 초 첫 시험\""
+    },
+    {
+     "source": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54eVhZLVZ1Y2pxVlBVd1ZJN1hZaU5PMDRSVlpIY3ZrX2xyNk5Fako4ZVlMVldiS3Qydk1wdnRKaWFaT2xmUXZqaFZmU0NkTzlfTl9zbENLVkVEdTV3U2tUa25RM2FEa09rZHFhaHpVMGV4X3VaMFE?oc=5",
+     "titre": "Freyja Anti-Ballistic Interceptor for Ukraine to Fly First Test in Early 2027"
+    },
+    {
+     "source": "jiji press",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRmN3X3lpS1ZqVVF2U0ZEUWdxd0lEOWtBbXF0ZjI5SEhJa3dMQW0xZjRMSXk1Y1hIYk5fckQ3V3JyS0lybERZcElkVXVfUUhLVTNFaVpCS1lDQnhhcC1jbllCNEg3VW80ODltd3E2eVpvRE1FUldudXhySzZBUEx3Rk9oOXo?oc=5",
+     "titre": "Freyja, the missile defense shield developed by Ukraine and Europe. Macron: \"First tests in 2027\""
+    }
+   ]
+  },
+  {
+   "quand": "February 8, 2027",
+   "quoi": "Pablo Hernández de Cos assumes the presidency of the European Central Bank",
+   "liens": [
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
+     "titre": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE"
     }
    ]
   }
  ],
  "hebdo": null,
  "stats": {
-  "articles": 443,
+  "articles": 461,
   "sources": 53
  },
  "fr": {
   "accroche": [
-   "L'OTAN signe un contrat de 2,6 milliards de dollars pour des missiles Patriot destinés aux alliés européens",
-   "La Turquie accepte de renoncer aux S-400 russes au profit de chasseurs F-35 américains",
-   "La Russie et l'Ukraine amorcent un échange majeur de 3 400 prisonniers en Biélorussie"
+   "L'Europe et l'Ukraine font progresser le système antimissile balistique Freyja pour 2027",
+   "Le Sénat philippin délibère sur le verdict décisif concernant la destitution de la vice-présidente Sara Duterte",
+   "L'Union européenne et l'Inde concluent un accord de libre-échange historique"
   ],
   "a_surveiller": [
    {
-    "quand": "2027",
-    "quoi": "La France va mener des essais en conditions réelles de prototypes d'intercepteurs antidrones ELISA"
+    "quand": "17 décembre",
+    "quoi": "Le Sénat philippin doit rendre son verdict dans le procès en destitution de la vice-présidente Sara Duterte"
    },
    {
-    "quand": "Mars 2027",
-    "quoi": "Des chefs d'entreprise japonais prévoient de reprogrammer une mission commerciale à Pékin"
+    "quand": "18 décembre",
+    "quoi": "Le président sud-coréen Lee Jae-myung et Donald Trump tiennent un sommet bilatéral à Mar-a-Lago"
+   },
+   {
+    "quand": "Début 2027",
+    "quoi": "Premier vol d'essai du bouclier antimissile balistique conjoint ukraino-européen Freyja"
+   },
+   {
+    "quand": "8 février 2027",
+    "quoi": "Pablo Hernández de Cos prend la présidence de la Banque centrale européenne"
    }
   ]
  }
