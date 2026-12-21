@@ -1,57 +1,132 @@
 {
- "date": "2026-12-20",
- "date_label": "Sunday, December 20, 2026",
- "genere_le": "2026-12-20T09:29:11+08:00",
+ "date": "2026-12-21",
+ "date_label": "Monday, December 21, 2026",
+ "genere_le": "2026-12-21T09:37:05+08:00",
  "mode": "ia",
  "modele": "gemini-flash-latest",
  "accroche": [
-  "Romania accuses Russia of Black Sea drone strikes on merchant vessels",
-  "US administration advances seven billion dollar arms package for Israel",
-  "Germany takes equal fifty per cent stake in KNDS defence group"
+  "US Senate fails to pass defence policy bill, breaking 65-year streak",
+  "Singapore appoints inspector over Megaspeed chip diversion as US tightens curbs",
+  "Massive Ukrainian drone strikes completely halt traffic across Crimea's Kerch Bridge"
  ],
  "essentiel": [
   {
    "suite": false,
    "remplace": null,
-   "emoji": "🚢",
-   "titre": "Romania accuses Russia of Black Sea drone strikes on merchant vessels",
-   "resume": "Romanian President Nicușor Dan stated Russia was responsible for drone strikes on three cargo ships near Romanian waters on December 18. The European Union announced it is drafting an emergency protocol to respond to hostile maritime actions.",
+   "emoji": "💰",
+   "titre": "US Senate fails to pass $1.15 trillion defence policy bill",
+   "resume": "The US Senate rejected the $1.15 trillion defence authorisation bill in a fourth consecutive defeat this month. The procedural collapse breaks a 65-year streak of annual passage, deferring defence policy to the incoming Congress.",
    "pourquoi": "",
    "pays": [
-    "Romania",
-    "Russia"
+    "United States"
    ],
-   "region": "Europe",
-   "rubrique": "europe",
+   "region": "Americas",
+   "rubrique": "monde",
    "liens": [
     {
-     "source": "ABC News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQanFaWUMzR0lJd1ZRVEZnMVlTZWMzajNtSnBWT3Z5NWo2YURzTHU5c1hvMzVwNFpEMVljZmNwOXN1WHU2TjljY19EYm50UmFXZHlXbU12b2RsMk1aNW9XN2xpWTcwdElJUW1mUEJUeVBIalJ2VUVnQWlKLTFJVnNycUFseFBBZV9xbWZIaDBvWDZRSFR0Nk9TSjNxSUNSOF9hMXJwczRSVzY1OXpj0gGyAUFVX3lxTFBKNDZvS1dHOHJwWDAta1lyNkdlOXpDZzlueDZyMmhKNXFGWU51OWhYZ1dtM1VDdWJoMnFlcFQwUDFBdjN5MGpRa3A0anc4QVd2NlJaNVM2ZkNId0RDRHBoNEZnVmhVdEw3WGF0UG5ONEJ2QWhlNm5OQmphTFptbG5iRUl3Si15Tmtld0VHanhxcy1UYlVHelp3eEdTUC1lZmdXOFNWR1JzbjA0Z0hMR3FpV2c?oc=5",
-     "titre": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+     "titre": "US Senate fails to pass defence policy budget maybe breaking 65-year streak"
     },
     {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
-     "titre": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+     "titre": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress"
     },
     {
-     "source": "Libération",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORGlibFdVSXBiSFZNQlh6aTFvcTJpNGZEUFY5dTZBU0h3dEl3eFNnaVhJQldSWGpfVnZwUE84TGZoaXVvWE1YMEVNNUEtLWZkZHBPTXhyTWdqcWRoYk1Vc2FTNjhLRDhLMHpiQV9xbmZjeVlrQURtbDVFUVhjU3VsWjB1bVA5Q2ZBaEtickZQZ3hMTVRxODVEbVRaYThqczdWMVVHNkRVMGZ1YUVrNDhyRDlTQndWRkd2QzdYRzRwMHRxMVczd0cxajlCdzI1OGhFb3lpUnhoQVdBLWk1Ui1lajhOWDFyUDNTOTVQbjUxMFBkX3hFbTFVVlRlUFk0RmhPNXdxeDVTOFF1NHFrQ0xhTlA5RF9TQ011MjdVbnU4Zw?oc=5",
-     "titre": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-     "titre": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+     "source": "Politico",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZU1icDVSeFRtcmo1SzlVVDN2ZDQzUmNBeUVrdkFwajhkc2JaOGhNcHFWZzlpdzFJcDh2c0NiajV6YXU0UjhLWFM2Z0dUTTRiMnlPYzVKa2RDdjZiZEpVUnF0emVEUHBnVkFZT2dFbzl4dHI1M0hmQVhYemFYQnZ4RXlRZ3hobmxuX3ZOakV2dmh5Vy1XZUx2NFNyQ1pVMV91clhvc2JtbDhKdw?oc=5",
+     "titre": "Senate kills Pentagon bill as Dems' rebuff last-minute push"
     }
    ],
    "visuel": null,
-   "id": "2026-12-20|Romania accuses Russia of Black Sea drone strikes on merchant vessels",
+   "id": "2026-12-21|US Senate fails to pass $1.15 trillion defence policy bill",
    "fr": {
-    "titre": "La Roumanie accuse la Russie de frappes de drones contre des navires de commerce en mer Noire",
-    "resume": "Le président roumain Nicușor Dan a affirmé que la Russie était responsable des frappes de drones menées le 18 décembre contre trois cargos à proximité des eaux roumaines. L'Union européenne a annoncé préparer un protocole d'urgence pour répondre aux actions maritimes hostiles.",
+    "titre": "Le Sénat américain échoue à adopter le projet de loi de programmation de défense de 1 150 milliards de dollars",
+    "resume": "Le Sénat américain a rejeté le projet de loi d'autorisation de la défense de 1 150 milliards de dollars, essuyant un quatrième revers consécutif ce mois-ci. Cette impasse procédurale brise une série ininterrompue d'adoptions annuelles vieille de 65 ans et renvoie les arbitrages de défense au prochain Congrès.",
     "pays": [
-     "Roumanie",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-19|US blacklists Megaspeed Indonesia over Nvidia AI chip diversion",
+   "emoji": "🇸🇬",
+   "titre": "Singapore investigates Megaspeed and mulls chip export legislation",
+   "resume": "Singapore authorities announced an inspector will be appointed to probe Megaspeed and related entities following US sanctions over Nvidia AI chips. Senior Minister K Shanmugam stated Singapore is prepared to tighten laws against illicit semiconductor trade.",
+   "pourquoi": "",
+   "pays": [
+    "Singapore",
+    "United States"
+   ],
+   "region": "South-East Asia",
+   "rubrique": "asie",
+   "liens": [
+    {
+     "source": "CNA Singapour",
+     "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+     "titre": "Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam"
+    },
+    {
+     "source": "Straits Times Singapour",
+     "url": "https://www.straitstimes.com/singapore/inspector-to-be-appointed-to-investigate-megaspeed-related-companies-spore-says",
+     "titre": "Inspector to be appointed to investigate Megaspeed and related companies, S’pore says"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-21|Singapore investigates Megaspeed and mulls chip export legislation",
+   "fr": {
+    "titre": "Singapour enquête sur Megaspeed et étudie une loi sur l'exportation de puces",
+    "resume": "Les autorités singapouriennes ont annoncé la nomination d'un inspecteur pour enquêter sur Megaspeed et des entités liées, après des sanctions américaines visant des puces d'IA Nvidia. Le ministre d'État K. Shanmugam a déclaré que Singapour était prêt à durcir sa législation contre le commerce illicite de semi-conducteurs.",
+    "pays": [
+     "Singapour",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-19|Ukrainian forces strike Kerch railway bridge in occupied Crimea",
+   "emoji": "🚀",
+   "titre": "Ukrainian drone assault completely halts Crimean bridge traffic",
+   "resume": "Ukrainian forces launched over 200 drones and missiles at the Kerch Bridge, completely halting road and rail transport. Ukrainian Defence Minister Yevhenii Khmara confirmed the strikes damaged the vital Russian logistics artery for a second time in days.",
+   "pourquoi": "",
+   "pays": [
+    "Ukraine",
+    "Russia"
+   ],
+   "region": "Russia-Ukraine",
+   "rubrique": "ukraine",
+   "liens": [
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
+     "titre": "Ukraine attacks key Crimean bridge for second time in days"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "titre": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
+     "titre": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/ukraine-strikes-halt-transport-crimean-bridge-6728171",
+     "titre": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-21|Ukrainian drone assault completely halts Crimean bridge traffic",
+   "fr": {
+    "titre": "Une attaque de drones ukrainiens paralyse complètement le trafic sur le pont de Crimée",
+    "resume": "Les forces ukrainiennes ont lancé plus de 200 drones et missiles contre le pont de Kertch, interrompant totalement le trafic routier et ferroviaire. Le ministre ukrainien de la Défense, Yevhenii Khmara, a confirmé que ces frappes avaient endommagé pour la deuxième fois en quelques jours cette artère logistique russe vitale.",
+    "pays": [
+     "Ukraine",
      "Russie"
     ]
    }
@@ -59,132 +134,44 @@
   {
    "suite": false,
    "remplace": null,
-   "emoji": "🚀",
-   "titre": "Trump administration advances nearly $7bn arms package to Israel",
-   "resume": "The Trump administration has approved nearly $7 billion in weapons sales to Israel, bypassing congressional committees prior to power transfer. The package reportedly includes 40,000 heavy bombs and munitions despite objections from senior Democratic lawmakers.",
+   "emoji": "⚠️",
+   "titre": "Deadly clashes follow massive Hezbollah rally in Beirut",
+   "resume": "Over 150,000 Hezbollah supporters staged a mass rally in central Beirut protesting government decisions against the group's military operations. Gunfire erupted as demonstrators dispersed, leaving at least one person dead and three wounded.",
    "pourquoi": "",
    "pays": [
-    "United States",
-    "Israel"
+    "Lebanon"
    ],
    "region": "Middle East",
    "rubrique": "moyen_orient",
    "liens": [
     {
-     "source": "The Washington Post",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1ZHaTM2M0NEbnE4WVFRY1dHSDdyZjgwaVQ2UHljRWNlOS1EUjVkU3JCSmZXT3NlRXg0NzRmYTZpRkk0Z1k5NkxrX3hNdVZIQ1BnYUFGbGFIeWJnRFNZYmNFZ2tJcEpoRHdUZTctektMV3gybG85al9tWWI0eHhNejdvUXJoeHlYZUltRkpXNkhDYTh5VFNrem9SbGpjNDVuemNJQ1Y0M0c4ZnpaR2xWMjUxZlJWM05DNHpiZ0o0VQ?oc=5",
-     "titre": "Trump officials approve $6B arms sale to Israel over Democratic objections"
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/",
+     "titre": "One killed after Hezbollah stages largest anti-government rally yet in Beirut"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+     "titre": "Beirut shooting leaves one person dead after Hezbollah rally"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
+     "titre": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-     "titre": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel"
-    },
-    {
-     "source": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kSERGaXFCbTVGUnp4X1FHVExLVXhkdllIbUY4aFdySlQzZGttVmJsUVdSZl9paUZ1bFFON1Y3MzZnZUJkNnRiYmNwajNpU0hsNXhMZHJDZk5sOE05UXlZSUI1MVFsM3NaU0ZOQlVhb0FKTnR3UFVuY1RQZS1XYTQ?oc=5",
-     "titre": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel"
-    },
-    {
-     "source": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rY05ZZzdWMXVxbVQxMWZ1SVQ1RklOZzRzanJ0QzBUTDVKdkhyOGhHaWlGc1B0Y2hWRlh6Qlo4SnNHTENHS0Q4bXZ3bXdiZHM2R2F6b1N3NUw?oc=5",
-     "titre": "트럼프, 민주당 의회 장악 직전 이스라엘에 무기 판매…900㎏ 대형폭탄 4만발"
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "titre": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
     }
    ],
    "visuel": null,
-   "id": "2026-12-20|Trump administration advances nearly $7bn arms package to Israel",
+   "id": "2026-12-21|Deadly clashes follow massive Hezbollah rally in Beirut",
    "fr": {
-    "titre": "L'administration Trump fait avancer une vente d'armes de près de 7 milliards de dollars à Israël",
-    "resume": "L'administration Trump a approuvé des ventes d'armes à Israël pour près de 7 milliards de dollars, contournant les commissions parlementaires avant la passation de pouvoir. Le lot comprendrait notamment 40 000 bombes lourdes et munitions, malgré les objections d'élus démocrates de premier plan.",
+    "titre": "Des affrontements mortels éclatent après un rassemblement massif du Hezbollah à Beyrouth",
+    "resume": "Plus de 150 000 partisans du Hezbollah se sont rassemblés dans le centre de Beyrouth pour protester contre les décisions du gouvernement visant les opérations militaires du mouvement. Des tirs ont éclaté lors de la dispersion des manifestants, faisant au moins un mort et trois blessés.",
     "pays": [
-     "États-Unis",
-     "Israël"
-    ]
-   }
-  },
-  {
-   "suite": false,
-   "remplace": null,
-   "emoji": "🤝",
-   "titre": "Berlin formalises 50 per cent acquisition of land defence group KNDS",
-   "resume": "The German government has finalised the acquisition of a 50 per cent stake in KNDS, securing co-ownership alongside France. German Economy Minister Katherina Reiche stated the direct shareholding strategically anchors national defence industrial capabilities.",
-   "pourquoi": "",
-   "pays": [
-    "Germany",
-    "France"
-   ],
-   "region": "Europe",
-   "rubrique": "industrie",
-   "liens": [
-    {
-     "source": "Opex360",
-     "url": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/",
-     "titre": "Berlin officialise l’acquisition de 50 % du groupe franco-allemand KNDS"
-    },
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
-     "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France"
-    }
-   ],
-   "visuel": null,
-   "id": "2026-12-20|Berlin formalises 50 per cent acquisition of land defence group KNDS",
-   "fr": {
-    "titre": "Berlin officialise l'acquisition de 50 % du groupe de défense terrestre KNDS",
-    "resume": "Le gouvernement allemand a finalisé l'acquisition d'une participation de 50 % dans KNDS, devenant copropriétaire aux côtés de la France. La ministre allemande de l'Économie Katherina Reiche a souligné que cette entrée directe au capital ancrait de façon stratégique les capacités industrielles de défense nationales.",
-    "pays": [
-     "Allemagne",
-     "France"
-    ]
-   }
-  },
-  {
-   "suite": false,
-   "remplace": null,
-   "emoji": "⚠️",
-   "titre": "Violent clashes erupt in Tel Aviv as Netanyahu mobilises against government",
-   "resume": "Violent clashes between protesters and police injured 29 officers in Tel Aviv after opposition leader Benjamin Netanyahu urged nationwide action. Demonstrators blockaded major thoroughfares, seeking to topple Prime Minister Gadi Eisenkot's coalition government.",
-   "pourquoi": "",
-   "pays": [
-    "Israel"
-   ],
-   "region": "Middle East",
-   "rubrique": "elections",
-   "liens": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-     "titre": "Anti-govt protests erupt in Israel"
-    },
-    {
-     "source": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn",
-     "titre": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent"
-    },
-    {
-     "source": "CNA Monde",
-     "url": "https://www.channelnewsasia.com/world/netanyahu-israel-protest-eisenkot-fight-everywhere-6727456",
-     "titre": "Netanyahu tells protesters to fight new Israeli govt 'everywhere'"
-    },
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-     "titre": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot"
-    }
-   ],
-   "visuel": {
-    "nom": "Benjamin Netanyahu",
-    "description": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–2026)",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-    "page": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
-    "type": "person"
-   },
-   "id": "2026-12-20|Violent clashes erupt in Tel Aviv as Netanyahu mobilises against government",
-   "fr": {
-    "titre": "Violents affrontements à Tel-Aviv alors que Netanyahou se mobilise contre le gouvernement",
-    "resume": "De violents affrontements entre manifestants et forces de l'ordre ont blessé 29 policiers à Tel-Aviv, après l'appel à une mobilisation nationale lancé par le chef de l'opposition Benyamin Netanyahou. Les protestataires ont bloqué de grands axes pour tenter de renverser la coalition du Premier ministre Gadi Eisenkot.",
-    "pays": [
-     "Israël"
+     "Liban"
     ]
    }
   }
@@ -197,29 +184,31 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🏭",
-     "titre": "Airbus plans new factory near Toulouse amid local resident opposition",
-     "resume": "Airbus faces opposition from residents over plans to build a new factory in the Toulouse metropolitan area to relieve constrained facilities. Local groups have raised concerns regarding land use and environmental impacts.",
+     "emoji": "🛰️",
+     "titre": "EMSA awards Airbus €28m space-based ship detection deal",
+     "resume": "The European Maritime Safety Agency selected Airbus and European Space Imaging for a €28 million earth observation contract. The satellite programme will detect non-reporting vessels across European waters to combat illicit maritime activities.",
      "pourquoi": "",
      "pays": [
-      "France"
+      "France",
+      "European Union"
      ],
      "region": "Europe",
      "rubrique": "airbus",
      "liens": [
       {
-       "source": "Le Monde.fr",
-       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRTJDNmxhNnllZVJOSHk3WEl0SU12MHphS0FhSGZGVlBoMTVBLXhBSTh6eHNlWnRsZm1sOHVBSVVGdzlBMWdSQXRrMDZjUE5xT1liSFV6aWp3X3JDVDBVQkhZa3c5V1J3czVRZktMTWN6ckF4VGNJQkcyd1p3RnBBWWxMaUhGQXowZXpsejJRdjNSdi0teGhpdC1jSk9JbzJibHVmenZoSUZDZGVMYzhkOUtWV19wSkxWMFZ4LUZyRGtNR1VIb1FMU2F6ZEZRWC1pb1pFdDU0XzBPa1NFaFdoVEhXVHhZclBGYUNHa3MyakViQmRvSUE1TXFjazhRTmFQbmNpRTZEOTM3ZjVKbUExLVgzQm5fQQ?oc=5",
-       "titre": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine"
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0ZMQk5GZzlGVmU1aXN4TDY5Qjg0WjJiMk1lc2RRYTdxV1EwdlZKR2NpOUQxUWxqdS1tUEdfakpleHVoZUVUdnlrZ2RFX1VacW0tYzVYTjRyRUFsMUt4NmtfS2t5ZG45VXJweWlSVFdTdjlCS3NZUkRSbUlnTW90NXhTcWJzUWJEVnExM1U0bC1wQzhvZnluRjNnQnBWR1lERl9OOG5rMjluQ1FOeGpDM194UHQzeF8xaUlyNG1EamZlR1pMUFN6VHRHMU5YVndwMFhQSw?oc=5",
+       "titre": "Europe's maritime agency turns to Airbus and EUSI to detect non-reporting ships from space in €28 million deal"
       }
      ],
      "visuel": null,
-     "id": "2026-12-20|Airbus plans new factory near Toulouse amid local resident opposition",
+     "id": "2026-12-21|EMSA awards Airbus €28m space-based ship detection deal",
      "fr": {
-      "titre": "Airbus prévoit une nouvelle usine près de Toulouse malgré l'opposition de riverains",
-      "resume": "Airbus se heurte à la contestation de riverains sur son projet de nouvelle usine dans la métropole toulousaine, destinée à désengorger ses installations actuelles. Des collectifs locaux expriment des craintes relatives à l'artificialisation des sols et aux retombées environnementales.",
+      "titre": "L'AESM attribue à Airbus un contrat de 28 millions d'euros pour la détection spatiale de navires",
+      "resume": "L'Agence européenne pour la sécurité maritime a retenu Airbus et European Space Imaging pour un contrat d'observation de la Terre de 28 millions d'euros. Ce programme satellitaire permettra de détecter les navires non déclarés dans les eaux européennes afin de lutter contre les activités maritimes illicites.",
       "pays": [
-       "France"
+       "France",
+       "Union européenne"
       ]
      }
     }
@@ -232,12 +221,11 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "⚠️",
-     "titre": "Cuba warns US of fierce resistance following Trump remarks",
-     "resume": "Cuban President Miguel Díaz-Canel warned an invasion would create 'hell on earth' following Donald Trump's predictions of imminent political shifts. Havana accused Washington of waging multidimensional warfare through sanctions and psychological operations.",
+     "emoji": "🛡️",
+     "titre": "US Congress passes renewal of foreign intelligence spy powers",
+     "resume": "The US Senate approved the renewal of Section 702 foreign intelligence surveillance powers, sending the bipartisan compromise to Donald Trump for signature. The programme permits warrantless overseas electronic surveillance of non-US targets.",
      "pourquoi": "",
      "pays": [
-      "Cuba",
       "United States"
      ],
      "region": "Americas",
@@ -245,33 +233,21 @@
      "liens": [
       {
        "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-       "titre": "Cuban president warns of ‘Hell on Earth’ if US invades"
-      },
-      {
-       "source": "Le Monde International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
-       "titre": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »"
+       "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+       "titre": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk"
       },
       {
        "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/cuba-leader-vows-hell-earth-trump-comment-6727406",
-       "titre": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments"
+       "url": "https://www.channelnewsasia.com/world/us-congress-renew-intelligence-surveillance-tool-6728221",
+       "titre": "US Congress renews key intelligence surveillance tool"
       }
      ],
-     "visuel": {
-      "nom": "Miguel Díaz-Canel",
-      "description": "Leader of Cuba since 2021",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/960px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-      "type": "person"
-     },
-     "id": "2026-12-20|Cuba warns US of fierce resistance following Trump remarks",
+     "visuel": null,
+     "id": "2026-12-21|US Congress passes renewal of foreign intelligence spy powers",
      "fr": {
-      "titre": "Cuba met en garde les États-Unis contre une résistance farouche après les propos de Trump",
-      "resume": "Le président cubain Miguel Díaz-Canel a averti qu'une invasion transformerait l'île en « enfer sur terre », après les déclarations de Donald Trump prédisant des bouleversements politiques imminents. La Havane a accusé Washington de mener une guerre multidimensionnelle mêlant sanctions et opérations psychologiques.",
+      "titre": "Le Congrès américain renouvelle les pouvoirs de surveillance du renseignement extérieur",
+      "resume": "Le Sénat américain a approuvé le renouvellement des prérogatives de surveillance du renseignement extérieur au titre de la Section 702, transmettant ce compromis bipartisan à Donald Trump pour promulgation. Ce programme autorise la surveillance électronique à l'étranger, sans mandat, de cibles non américaines.",
       "pays": [
-       "Cuba",
        "États-Unis"
       ]
      }
@@ -283,84 +259,11 @@
    "titre": "APAC",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🇸🇬",
-     "titre": "Multiple Singaporean consumer platforms report cybersecurity breaches",
-     "resume": "Personal finance portal Seedly, retailer Beyond The Vines, and pawnbroker MoneyMax disclosed separate cybersecurity incidents affecting customer personal data. Containment measures have been activated and cases reported to the Personal Data Protection Commission.",
-     "pourquoi": "",
-     "pays": [
-      "Singapore"
-     ],
-     "region": "South-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "CNA Singapour",
-       "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
-       "titre": "Seedly hit by data breach, affecting some users’ bank account details and transaction records"
-      },
-      {
-       "source": "Straits Times Singapour",
-       "url": "https://www.straitstimes.com/singapore/seedly-hit-by-data-breach-some-users-financial-account-details-personal-information-exposed",
-       "titre": "Seedly hit by data breach; some users’ financial account details, personal information exposed"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-20|Multiple Singaporean consumer platforms report cybersecurity breaches",
-     "fr": {
-      "titre": "Plusieurs plateformes grand public singapouriennes victimes de cyberattaques",
-      "resume": "Le portail de finances personnelles Seedly, l'enseigne Beyond The Vines et le prêteur sur gages MoneyMax ont révélé des cyberincidents distincts ayant compromis des données personnelles de clients. Des mesures de confinement ont été prises et les faits signalés à la Commission de protection des données personnelles.",
-      "pays": [
-       "Singapour"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🛡️",
-     "titre": "Malaysia caps digital transfers and plans military cyber force",
-     "resume": "Malaysian financial institutions introduced a temporary 10,000 ringgit digital transfer limit to contain rising cyber threats against payment networks. Concurrently, the defence ministry announced the establishment of an Armed Forces Cyber Force.",
-     "pourquoi": "",
-     "pays": [
-      "Malaysia"
-     ],
-     "region": "South-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/se-asia/malaysias-rm10000-transaction-cap-could-disrupt-businesses-especially-smes-say-industry-players",
-       "titre": "Malaysia’s RM10,000 transaction cap could disrupt businesses, especially SMEs, say industry players"
-      },
-      {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951",
-       "titre": "Malaysian banks impose temporary US$2,400 limit on some digital payment services amid rising cyberthreats"
-      },
-      {
-       "source": "Malay Mail",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU2paZjRSSmJkM2ltNmNIQzFsYkZtNG9VeWptY0lDa2FqeVBOU2ptRjV4OVY3UHp5OXZzejNIYmtVMXNKajVQZ3FEWUt0akVMeEhDTmNJYlNzR2gwdWFKc01VelJ6S0J0ZjZkblA2Q1hDcVN1ajN0X1MzYkpfZDR3cV8wYlZxX1VfRHhUNndfa3ZQajZabWRtTTlkZTlGaEhHdGRFV2ZaeHZhYXNqdlpXcHFRMXdFWlNIZ2lFaTFUR1pmZVNZZXJQNzBOTVJ6Mm1yWWJ6Z2dVQkZjQ3RaOFHSAeMBQVVfeXFMTjdOeHVNM2NnOU54d1h3WFNZb0VEc3BNY2dKQjZKZ2lSYndEaUJrTExYUGZsTE82eEktRGhmTTZpMzZwWXFxbC1neEZtQXVnRGhURVJEWG5XMjJGY1BNVWNLakVZLWkyRDh5LURTQk1pcktyZ1huUjdCQnhTbTRoaTlqN2gwVzRlemlFN05HTG83T0hIT09jMXg3dXVHNlBVVWJ5aWR6LWZZVlR0bFo5QjBvRDBuSE95dGxJcjQ4Wk95TVRpN3c2clRVc0J4RS1ObWRzTmpXSW5ZeWN6OUo4dkF1OVU?oc=5",
-       "titre": "Mindef setting up MAF Cyber Force to counter growing cyber threats, says deputy minister"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-20|Malaysia caps digital transfers and plans military cyber force",
-     "fr": {
-      "titre": "La Malaisie plafonne les virements numériques et projette une cyberforce militaire",
-      "resume": "Les banques malaisiennes ont instauré un plafond temporaire de virement numérique de 10 000 ringgits pour endiguer la recrudescence des cybermenaces contre les réseaux de paiement. Parallèlement, le ministère de la Défense a annoncé la création d'une cyberforce au sein des forces armées.",
-      "pays": [
-       "Malaisie"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "📡",
-     "titre": "Japan plans Iwo Jima fighter hub and Izu mobile radar deployments",
-     "resume": "Japan's Air Self-Defense Force plans to construct fighter operational facilities on Iwo Jima and deploy mobile air surveillance radars across the Izu Islands. The posture aims to strengthen air defence coverage across the Nanpo Shoto chain.",
+     "suite": true,
+     "remplace": "2026-12-18|Five arrested over fatal GSDF hazing incident in Japan",
+     "emoji": "⚠️",
+     "titre": "Japan GSDF hazing investigation reveals extortion and video evidence",
+     "resume": "Japanese investigators revealed that a deceased Ground Self-Defense Force lieutenant was subjected to financial extortion exceeding ¥1 million for disclosing illicit training. Active and former personnel allegedly filmed the beatings and delayed medical care.",
      "pourquoi": "",
      "pays": [
       "Japan"
@@ -370,17 +273,134 @@
      "liens": [
       {
        "source": "読売新聞",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaLXRaWDI2ZExaSmFtNmRzanpLUEdRUkRPblBjSmRWdHMyRWJmM0Q1YnZzTTRqajZSOHpzb2J0OTg2N29aU3UyQ282REhRMFdEWmNXVWUyZjlsV3I0dFNwMXNlVGhrdw?oc=5",
-       "titre": "硫黄島に航空自衛隊の戦闘機拠点を整備、伊豆諸島では移動式の警戒管制レーダー配備を検討"
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xODhRcnZlZ3JKbTZ4Ny02WU9UeUFFb2RTZTNiX1lkUTg1UTF3N0E4MlBNYVUtcm11UDJVTGU3OThRUGtzUDRYcXV1SlNTTmdUWEc5SHhZbVhpM3pDQnN6eU1zMDlpa1I2N2hnLW94cWVOUQ?oc=5",
+       "titre": "「私的訓練」で死亡の自衛隊員に百数十万円要求、逮捕の陸自ＯＢら…口外の「示談金」や「精算金」口実に"
+      },
+      {
+       "source": "TBS NEWS DIG",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55WGNHdFh6OFNIZ2xGaEItSVdMdXltVl9DQW00VFFYWHQtRmxSLTN5dlc3bWVHSG1RdkU1NGJrSUJWMzNwWU9vWXZrRDVLcFg5YklCLWtMM0NCZw?oc=5",
+       "titre": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」 | SBC NEWS | 長野のニュース | SBC信越放送"
+      },
+      {
+       "source": "テレ朝NEWS",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00M3Vmdl95dTJJRE1vcDJrVldhUEVub0tmcUhlUlNKV1pqUEo3Y25GQjNsMVVGQ2JMMWYxRFc1OWw5SG9vNHVuQXl1X0djdVZTb1NlT0xZdk82elRpLXM0czlSVWRwWThuN3pTODlIVDc1Zw?oc=5",
+       "titre": "【更新中】“私的な訓練”後に陸自隊員死亡 陸自OBと現役隊員の計5人を傷害容疑で逮捕 「訓練」と称して暴行する様子を動画で撮影"
       }
      ],
      "visuel": null,
-     "id": "2026-12-20|Japan plans Iwo Jima fighter hub and Izu mobile radar deployments",
+     "id": "2026-12-21|Japan GSDF hazing investigation reveals extortion and video evidence",
      "fr": {
-      "titre": "Le Japon prévoit un pôle de chasseurs à Iwo Jima et des radars mobiles dans l'archipel d'Izu",
-      "resume": "La Force aérienne d'autodéfense japonaise projette de construire des infrastructures d'opérations pour chasseurs sur Iwo Jima et de déployer des radars mobiles de surveillance aérienne dans l'archipel d'Izu. Ce dispositif doit renforcer la couverture de défense antiaérienne le long des îles Nanpō.",
+      "titre": "Japon : l'enquête sur le bizutage au sein de la GSDF révèle extorsions et preuves vidéo",
+      "resume": "Les enquêteurs japonais ont révélé qu'un lieutenant décédé de la Force terrestre d'autodéfense avait fait l'objet d'une extorsion de fonds supérieure à 1 million de yens pour avoir dénoncé des entraînements illicites. Des militaires en activité et d'anciens soldats auraient filmé les sévices et retardé l'intervention des secours médicaux.",
       "pays": [
        "Japon"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Japan to reduce GSDF personnel and activate Mage Island base",
+     "resume": "Japan's Ministry of Defense plans to cut Ground Self-Defense Force authorised strength by 10,000 over a decade, consolidating into four regional armies. Separately, an Air and Space Self-Defense Force base will open on Mage Island next fiscal year.",
+     "pourquoi": "",
+     "pays": [
+      "Japan"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "読売新聞",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jcDk5QVVzbkRjeUV5aEJISXY2M1JZVndYalhFYUI1VTd1c1E3V3ZsRGFxOElpQmI0SHVaaGxrUmJvQ3MtTkZrWEQ4VW5CdGJUa1ZGWEpaSnJydnFBd016OXVHQW9CQQ?oc=5",
+       "titre": "陸上自衛隊の定員「１万人減」へ、充足率の落ち込み受け１０年程度で…「４方面隊・１４師団」に再編"
+      },
+      {
+       "source": "TBS NEWS DIG",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jVHhwZkVIUFlfZW51TWJoYjNMWnlWdXlYeHlKazIyS1d2V0pQN0Vmb0NRTzdmR3RXWkxweFd3Mm1CY0dOR1h4eF9mQ1FmMVJ0WXNZSEdLaw?oc=5",
+       "titre": "航空宇宙自衛隊の馬毛島基地、来年度に開設 新部隊を配置へ 鹿児島・西之表市"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-21|Japan to reduce GSDF personnel and activate Mage Island base",
+     "fr": {
+      "titre": "Le Japon va réduire les effectifs de la GSDF et activer une base sur l'île de Mage",
+      "resume": "Le ministère japonais de la Défense prévoit de réduire les effectifs autorisés de la Force terrestre d'autodéfense de 10 000 postes sur dix ans et de les regrouper en quatre armées régionales. Par ailleurs, une base de la Force aérienne et spatiale d'autodéfense ouvrira sur l'île de Mage au cours du prochain exercice budgétaire.",
+      "pays": [
+       "Japon"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "💻",
+     "titre": "Cyberattack disrupts Australia's Department of Home Affairs services",
+     "resume": "Australia's Department of Home Affairs took several non-core online portals and public forms offline following a cyberattack. The incident follows a wave of intrusions targeting public and private institutions across Australia in recent weeks.",
+     "pourquoi": "",
+     "pays": [
+      "Australia"
+     ],
+     "region": "Oceania",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261220-australie-le-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-une-nouvelle-cyberattaque-dans-le-pays",
+       "titre": "Australie: le ministère de l'Intérieur ciblé par une nouvelle cyberattaque dans le pays"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+       "titre": "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+      },
+      {
+       "source": "CNA Monde",
+       "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
+       "titre": "Cyberattack hits online services at Australia’s Home Affairs Department"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/australianz/australias-home-affairs-hit-by-cyberattack-on-online-services",
+       "titre": "Australia’s Home Affairs hit by cyberattack on online services"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-21|Cyberattack disrupts Australia's Department of Home Affairs services",
+     "fr": {
+      "titre": "Une cyberattaque perturbe les services du ministère australien de l'Intérieur",
+      "resume": "Le ministère australien de l'Intérieur a désactivé plusieurs portails en ligne secondaires et formulaires publics à la suite d'une cyberattaque. Cet incident fait suite à une série d'intrusions visant des institutions publiques et privées à travers le pays ces dernières semaines.",
+      "pays": [
+       "Australie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🇸🇬",
+     "titre": "Singapore appoints international atomic experts for 2027 energy review",
+     "resume": "Singapore appointed specialist advisers, including former International Atomic Energy Agency directors, to support its assessments ahead of a 2027 nuclear energy review. The experts will provide technical and safety guidance on emerging nuclear technology.",
+     "pourquoi": "",
+     "pays": [
+      "Singapore"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Straits Times Singapour",
+       "url": "https://www.straitstimes.com/singapore/environment/spore-appoints-more-experts-including-ex-directors-of-un-atomic-agency-before-2027-nuclear-review",
+       "titre": "S'pore appoints more experts, including ex-directors of UN atomic agency, ahead of 2027 nuclear review"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-21|Singapore appoints international atomic experts for 2027 energy review",
+     "fr": {
+      "titre": "Singapour fait appel à des experts nucléaires internationaux pour son bilan énergétique de 2027",
+      "resume": "Singapour a désigné des conseillers spécialisés, dont d'anciens directeurs de l'Agence internationale de l'énergie atomique (AIEA), pour appuyer ses évaluations préalables à un bilan sur l'énergie nucléaire en 2027. Ces spécialistes fourniront des recommandations techniques et de sûreté sur les technologies nucléaires émergentes.",
+      "pays": [
+       "Singapour"
       ]
      }
     }
@@ -391,11 +411,11 @@
    "titre": "Elections & Politics",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
+     "suite": true,
+     "remplace": "2026-12-20|Deadly clashes erupt in Bangladesh between Hasina loyalists and police",
      "emoji": "🗳️",
-     "titre": "Deadly clashes erupt in Bangladesh between Hasina loyalists and police",
-     "resume": "At least six people were killed and over 50 injured when security forces clashed with supporters of ousted prime minister Sheikh Hasina. Protesters blocked central transit arteries ahead of Hasina's planned return from India.",
+     "titre": "Bangladesh deploys security forces as pre-return clashes kill eight",
+     "resume": "Authorities in Bangladesh deployed additional security forces across major cities following violent clashes that left eight dead and over 50 injured. Unrest erupted ahead of ousted prime minister Sheikh Hasina's planned return from exile.",
      "pourquoi": "",
      "pays": [
       "Bangladesh"
@@ -404,29 +424,62 @@
      "rubrique": "elections",
      "liens": [
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-       "titre": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces"
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261220-au-bangladesh-les-forces-de-s%C3%A9curit%C3%A9-d%C3%A9ploy%C3%A9es-face-au-possible-retour-de-l-ex-premi%C3%A8re-ministre",
+       "titre": "Au Bangladesh, les forces de sécurité déployées face au possible retour de l'ex-Première ministre"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/le-bangladesh-deploie-des-forces-de-securite-apres-des-violences-meurtrieres-qui-ont-fait-huit-morts_6823754_3210.html",
+       "titre": "Le Bangladesh déploie des forces de sécurité après des violences meurtrières qui ont fait huit morts"
       },
       {
        "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/six-killed-in-bangladesh-as-supporters-of-former-pm-hasina-clash-with-security-forces",
-       "titre": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces"
+       "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-deploys-security-personnel-after-protest-deaths",
+       "titre": "Bangladesh deploys security personnel after protest deaths"
       }
      ],
-     "visuel": {
-      "nom": "Sheikh Hasina",
-      "description": "Prime Minister of Bangladesh (1996–2001, 2009–2024)",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
-      "type": "person"
-     },
-     "id": "2026-12-20|Deadly clashes erupt in Bangladesh between Hasina loyalists and police",
+     "visuel": null,
+     "id": "2026-12-21|Bangladesh deploys security forces as pre-return clashes kill eight",
      "fr": {
-      "titre": "Affrontements meurtriers au Bangladesh entre partisans de Sheikh Hasina et policiers",
-      "resume": "Au moins six personnes ont été tuées et plus de cinquante blessées lors de heurts entre les forces de sécurité et des partisans de la Première ministre déchue Sheikh Hasina. Les manifestants ont paralysé de grands axes de transport dans la perspective de son retour prévu depuis l'Inde.",
+      "titre": "Le Bangladesh déploie les forces de sécurité après des affrontements meurtriers faisant huit morts",
+      "resume": "Les autorités bangladaises ont déployé des forces de sécurité supplémentaires dans les grandes villes après de violents affrontements qui ont fait huit morts et plus de 50 blessés. Ces troubles ont éclaté à l'approche du retour d'exil prévu de l'ancienne Première ministre Sheikh Hasina.",
       "pays": [
        "Bangladesh"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🤝",
+     "titre": "Brazil's Lula appoints Audo Faleiro foreign minister after re-election",
+     "resume": "Following his election victory, Brazilian President Luiz Inácio Lula da Silva named his close foreign policy adviser Audo Faleiro as minister of foreign affairs. Lula also reappointed three key incumbent cabinet ministers to new terms.",
+     "pourquoi": "",
+     "pays": [
+      "Brazil"
+     ],
+     "region": "Americas",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+       "titre": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister"
+      },
+      {
+       "source": "The Economist",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93TVNtRWNPQ0tkSzk3VkUzVlU0ejE2RUxTM1IzVHd6eWJDUDk1dlZlWnlicmtLNWFPS3F2RmwzMGNlVkxfWkcxQ2NVb0dqejhzR3lTRzVQNHNzaEtCenpZM0UzcF9Xd1BpTS1uUVRtRWlhSEVp?oc=5",
+       "titre": "Brazil election results: Lula is re-elected"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-21|Brazil's Lula appoints Audo Faleiro foreign minister after re-election",
+     "fr": {
+      "titre": "Brésil : Lula nomme Audo Faleiro aux Affaires étrangères après sa réélection",
+      "resume": "À la suite de sa victoire électorale, le président brésilien Luiz Inácio Lula da Silva a nommé son proche conseiller en politique étrangère, Audo Faleiro, ministre des Affaires étrangères. Lula a également reconduit trois ministres régaliens clés dans leurs fonctions.",
+      "pays": [
+       "Brésil"
       ]
      }
     }
@@ -440,100 +493,98 @@
      "suite": false,
      "remplace": null,
      "emoji": "🛡️",
-     "titre": "Trump authorises Ukraine to produce Patriot air defence missiles domestically",
-     "resume": "US President Donald Trump has granted approval for Ukraine to begin licensed domestic production of Patriot missiles. The measure seeks to reinforce Ukrainian air defence stockpiles against sustained Russian missile and drone bombardments.",
+     "titre": "Turkey informs parliament of intention to dispose of Russian S-400s",
+     "resume": "The Turkish government formally notified parliament of its plan to divest its Russian S-400 surface-to-air missile systems. The strategic pivot aims to resolve standing US CAATSA sanctions and facilitate Turkey's reintegration into advanced Western fighter programmes.",
      "pourquoi": "",
      "pays": [
-      "United States",
-      "Ukraine"
+      "Turkey",
+      "Russia",
+      "United States"
      ],
-     "region": "Russia-Ukraine",
+     "region": "Middle East",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "ABC News",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzUxYW1DQXFGR3RsYThFQ3UxMmhQZTIwNG44ZHI1VENmWWNLYjN4Rm5QWTVpY1Rpa2JHX0ZrTHgzaEFldnFXeXVqbk9YajVmdk1tZTQ2bkNSZksxNmtGYk0tQ20zeFg1UVVqUGlReVhUMFRnV3RXTVc2TmR1VTZXNmRMTFlqQUZOMlVITTlQaXowUVl2UkHSAZsBQVVfeXFMTTJ5Y050Vm52ZWFjTkhvQzd2eHpxMm9FbXVSVU9KOXp5eXJYQzBDbnFXdVh1MS1iWXVRQ2RUemJqdVNIa2FHakozaW1rTHh5dldHeF9hU1p3SmNYRFVUSW4zTHBpUmoxTWFFS0VTSDdOZVhTWUJ6aTN3UnFWN2d3SndMb3lKRmhUWExBZGQxQzIxdmdERElvd0xJbm8?oc=5",
-       "titre": "Trump gives Ukraine OK to produce Patriot missiles as war with Russia drags on"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnF0OWRYQ2Jrd1NrenBVM1VUeHJOQXlkempNRG9LUXItQXVOZ2szYVBZSEQxNHpFc1k3R3FDZm1NLTBzV3VnbWdWWVd2bnhhRk80UU4zd0xMQ1lERXZrZXBjREZTeF9XaXB1eEkxZ3QwNHZCa3ZHNEtEaGR0OTFwdUNWTUpJLXB3N3AyR09DZ2xxeXVWNGRCRjBhS1RUdDVhV1BtMVVUcVhxd1k?oc=5",
+       "titre": "Turkey Tells Parliament It Wants to Get Rid of Russian S-400 Systems"
       }
      ],
      "visuel": {
-      "nom": "MIM-104 Patriot",
-      "description": "American surface-to-air missile system since 1981",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
-      "page": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+      "nom": "S-400 missile system",
+      "description": "Mobile surface-to-air missile air defense",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/960px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+      "page": "https://en.wikipedia.org/wiki/S-400_missile_system",
       "type": "platform"
      },
-     "id": "2026-12-20|Trump authorises Ukraine to produce Patriot air defence missiles domestically",
+     "id": "2026-12-21|Turkey informs parliament of intention to dispose of Russian S-400s",
      "fr": {
-      "titre": "Trump autorise l'Ukraine à produire des missiles antiaériens Patriot sur son sol",
-      "resume": "Le président américain Donald Trump a donné son feu vert pour que l'Ukraine lance une production sous licence de missiles Patriot sur son territoire. La mesure vise à reconstituer les stocks de défense antiaérienne ukrainiens face aux bombardements constants de missiles et de drones russes.",
+      "titre": "La Turquie informe son Parlement de son intention de se séparer des S-400 russes",
+      "resume": "Le gouvernement turc a formellement notifié au Parlement son intention de se défaire de ses systèmes de missiles sol-air russes S-400. Ce virage stratégique vise à lever les sanctions américaines en vigueur au titre du CAATSA et à faciliter la réintégration de la Turquie dans les programmes occidentaux d'avions de combat avancés.",
       "pays": [
-       "États-Unis",
-       "Ukraine"
+       "Turquie",
+       "Russie",
+       "États-Unis"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🛩️",
-     "titre": "China unveils reusable drone interceptor to defeat swarm attacks",
-     "resume": "Chinese researchers presented a reusable drone interceptor designed to neutralise adversary drone swarms while drastically lowering air defence costs. The system offers an alternative to expending expensive surface-to-air missiles against massed low-cost threats.",
+     "emoji": "🚀",
+     "titre": "US Valkyrie high-energy laser downs cruise missile target in live test",
+     "resume": "The US military conducted a successful live-fire interception of a cruise missile target using the Valkyrie high-energy laser system. The trial validated directed-energy capabilities to defend fixed sites against low-altitude guided missile threats.",
      "pourquoi": "",
      "pays": [
-      "China"
+      "United States"
      ],
-     "region": "North-East Asia",
+     "region": "Americas",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "The Star",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaWE0X0FXTlFUbzhRWm5VYzRmR3lUREhKT3NRR0JQQUFEX19tZWVQeWFVb3ViLTZmOXI5MTJ5bEV3cUZhdk5DUU9ZTDY4Y2FQcXJUNmxkR1NpbUMxZm4wNm9ZOEZUVFBXZTZWSU1pWDVTZVI2RHVYcHRqbHdZOE1YMU1TZDBYSk1WdlB3TDRtZ2k4Ui1IbmtkTWZDUzBrczhrS2I1a1JwTFZIYjh4NVptazhJQUUzUHRySU1NLWZZQ1l3NTZfT1VGQWF1X01QbW9nV1liYUVFYThMSGlXVzZwTjdSM0o?oc=5",
-       "titre": "China unveils reusable drone interceptor to counter swarm attacks, cut air defence costs"
+       "source": "中華民國國防部- 全球資訊網",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGRUUzNDNkWGNrWlRyWEJiQ3M1QmlZaXQ5eDlaaFhCMFQ4emt4MXRSLVZkcUNMMUdocHpvUk94d1MzaEpYZmtKNDRzV0ZyRW9CZUdrbDhCOW5lc2dL?oc=5",
+       "titre": "「科技新知」「女武神」高能雷射 首擊落巡弋飛彈靶彈"
       }
      ],
      "visuel": null,
-     "id": "2026-12-20|China unveils reusable drone interceptor to defeat swarm attacks",
+     "id": "2026-12-21|US Valkyrie high-energy laser downs cruise missile target in live test",
      "fr": {
-      "titre": "La Chine dévoile un intercepteur de drones réutilisable face aux attaques en essaim",
-      "resume": "Des chercheurs chinois ont présenté un intercepteur de drones réutilisable destiné à neutraliser les essaims adverses tout en réduisant considérablement le coût de la défense antiaérienne. Le système propose une alternative au tir de missiles sol-air onéreux contre des menaces saturantes à faible coût.",
+      "titre": "Le laser à haute énergie américain Valkyrie abat une cible de missile de croisière en tir réel",
+      "resume": "L'armée américaine a intercepté avec succès une cible simulant un missile de croisière lors d'un essai de tir réel avec le système laser à haute énergie Valkyrie. Cet essai valide les capacités des armes à énergie dirigée pour la défense de sites fixes contre les menaces de missiles guidés à basse altitude.",
       "pays": [
-       "Chine"
+       "États-Unis"
       ]
      }
     },
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🚢",
-     "titre": "Taiwan equips Kang Ding frigate with Hua Yang VLS for TC-2N missiles",
-     "resume": "Taiwan's upgraded frigate ROCS Cheng De has been observed fitted with an indigenous eight-cell Hua Yang vertical launch system. The launcher accommodates up to 32 Sky Sword II (TC-2N) surface-to-air missiles to boost shipboard air defence.",
+     "emoji": "🤖",
+     "titre": "Helsing reveals AI air defence software against mass drone attacks",
+     "resume": "Defence AI firm Helsing introduced an artificial intelligence air defence software system designed to coordinate sensors and effectors against mass drone saturation attacks. The platform automates threat identification and fire control to accelerate engagement timelines.",
      "pourquoi": "",
      "pays": [
-      "Taiwan"
+      "Germany",
+      "United Kingdom"
      ],
-     "region": "North-East Asia",
+     "region": "Europe",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "Naval News",
-       "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/",
-       "titre": "Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS"
+       "source": "中華民國國防部- 全球資訊網",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uQTRhM2wxdkR2RXFSZnYtOEg5NEdsbTlXYWt6dXh4alhjUzEyckJGTDdzZXhUWXZKUk1TY1hGdk9TZUw1TmxHdkJPMnFvb25heVdqUUJLd0EwTVU2?oc=5",
+       "titre": "「科技新知」赫爾辛推AI防空系統 反制大規模無人機攻擊"
       }
      ],
-     "visuel": {
-      "nom": "Kang Ding-class frigate",
-      "description": "Kang Ding class frigate",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/ROCS_Chen_De_%28PFG-1208%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Kang_Ding-class_frigate",
-      "type": "platform"
-     },
-     "id": "2026-12-20|Taiwan equips Kang Ding frigate with Hua Yang VLS for TC-2N missiles",
+     "visuel": null,
+     "id": "2026-12-21|Helsing reveals AI air defence software against mass drone attacks",
      "fr": {
-      "titre": "Taïwan équipe sa frégate Kang Ding d'un VLS Hua Yang pour missiles TC-2N",
-      "resume": "La frégate taïwanaise modernisée ROCS Cheng De a été observée dotée d'un système de lancement vertical indigenous Hua Yang à huit cellules. Le lanceur peut accueillir jusqu'à 32 missiles sol-air Sky Sword II (TC-2N) afin de renforcer la défense antiaérienne du bâtiment.",
+      "titre": "Helsing dévoile un logiciel d'IA de défense aérienne face aux attaques massives de drones",
+      "resume": "L'entreprise d'IA de défense Helsing a présenté un logiciel de défense aérienne conçu pour coordonner capteurs et effecteurs face aux attaques de drones en masse par saturation. La plateforme automatise l'identification des menaces et la conduite de tir pour accélérer les délais d'engagement.",
       "pays": [
-       "Taïwan"
+       "Allemagne",
+       "Royaume-Uni"
       ]
      }
     }
@@ -547,45 +598,8 @@
      "suite": false,
      "remplace": null,
      "emoji": "🚀",
-     "titre": "UK approves Precision Strike Missile procurement for British Army",
-     "resume": "The United Kingdom has formally approved the procurement of Lockheed Martin's Precision Strike Missile for the British Army. The deep-strike surface-to-surface weapon will succeed legacy ATACMS on Guided Multiple Launch Rocket System launchers.",
-     "pourquoi": "",
-     "pays": [
-      "United Kingdom",
-      "United States"
-     ],
-     "region": "Europe",
-     "rubrique": "industrie",
-     "liens": [
-      {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDRWZ1E3ekg5cW5mUGdOai1ield1TWJuZC1VX2hPMlp6YlBIV3k2QVJsTmhIY01tb2djMG9samUtcnVmeG1lYkUzOWNLSVBNazlWT3cyUWltYkJzT0JydWwyUWx4ekZqcjZNb1pwX0xIUmc5eUQ0LXZvVFdJbWIzS3d3RlN4RTdvODdTbGdmQ1FHWjlnWmhQenRXaUJURHd3bU5v?oc=5",
-       "titre": "UK Approves Precision Strike Missile Purchase for British Army"
-      }
-     ],
-     "visuel": {
-      "nom": "Precision Strike Missile",
-      "description": "U.S. rocket artillery fired tactical ballistic missile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg/960px-Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg",
-      "page": "https://en.wikipedia.org/wiki/Precision_Strike_Missile",
-      "type": "platform"
-     },
-     "id": "2026-12-20|UK approves Precision Strike Missile procurement for British Army",
-     "fr": {
-      "titre": "Le Royaume-Uni valide l'acquisition du Precision Strike Missile pour la British Army",
-      "resume": "Le Royaume-Uni a formellement approuvé l'acquisition du Precision Strike Missile de Lockheed Martin pour équiper la British Army. Cette arme de frappe dans la profondeur sol-sol succédera aux anciens ATACMS sur les lanceurs Guided Multiple Launch Rocket System.",
-      "pays": [
-       "Royaume-Uni",
-       "États-Unis"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🏭",
-     "titre": "L3Harris breaks ground on $1bn solid rocket motor facility expansion",
-     "resume": "L3Harris has begun constructing a $1 billion expansion of its solid rocket motor campus in Virginia. The investment aims to triple manufacturing output to address critical munitions supply constraints across the US military.",
+     "titre": "Rocket Lab executes first missile defence launch under US Space Force deal",
+     "resume": "Rocket Lab completed its first hypersonic suborbital test flight supporting missile defence development under a $266 million US Space Force contract. The mission demonstrated responsive launch capabilities for tracking and testing sensor architectures.",
      "pourquoi": "",
      "pays": [
       "United States"
@@ -594,18 +608,47 @@
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "Defense News",
-       "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
-       "titre": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ05PRzdDNk1pUjQtRUJCQUhCMGU1NDM2alFHRGE1MG1JUlkyeEEzaWJ4eVg2cE1GRmszbmU2Y0dzVExha2l6Sy1YUkxzTjVaNzl1bkJ2Q3ZzTkZwU0thR3l2R0lZa3ZSazJjdlBlZUtrNS11c1JSN09ncmJtckVQRlVOdTVhSldJZVhkSldWbTZpbW05OUJkQkdYamxOSlNOWDlsOTNtZmNBMDJ5WjRTQTRiTVUycjg?oc=5",
+       "titre": "Rocket Lab Flies First Missile Defense Mission Under $266M US Space Force Deal"
       }
      ],
      "visuel": null,
-     "id": "2026-12-20|L3Harris breaks ground on $1bn solid rocket motor facility expansion",
+     "id": "2026-12-21|Rocket Lab executes first missile defence launch under US Space Force deal",
      "fr": {
-      "titre": "L3Harris engage l'agrandissement d'un site de propulseurs solides pour 1 milliard de dollars",
-      "resume": "L3Harris a lancé les travaux d'extension de son complexe de moteurs à propergol solide en Virginie, un projet de 1 milliard de dollars. Cet investissement vise à tripler les cadences de production afin de résorber les goulots d'étranglement critiques de munitions pour l'armée américaine.",
+      "titre": "Rocket Lab réalise son premier tir de défense antimissile pour l'US Space Force",
+      "resume": "Rocket Lab a mené son premier vol d'essai suborbital hypersonique au profit du développement de la défense antimissile, dans le cadre d'un contrat de 266 millions de dollars avec l'US Space Force. La mission a démontré des capacités de lancement réactif pour la trajectographie et le test d'architectures de capteurs.",
       "pays": [
        "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚢",
+     "titre": "Indian Navy commissions anti-submarine warfare craft INS Amini",
+     "resume": "The Indian Navy commissioned INS Amini, an indigenously built anti-submarine warfare shallow-water craft, alongside diving support craft DSC A22. The vessels will conduct littoral patrols and underwater surveillance along critical coastal approaches.",
+     "pourquoi": "",
+     "pays": [
+      "India"
+     ],
+     "region": "South Asia",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Naval News",
+       "url": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/",
+       "titre": "Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-21|Indian Navy commissions anti-submarine warfare craft INS Amini",
+     "fr": {
+      "titre": "La marine indienne admet au service le bâtiment de lutte anti-sous-marine INS Amini",
+      "resume": "La marine indienne a admis au service actif l'INS Amini, un bâtiment de lutte anti-sous-marine en eaux peu profondes de conception nationale, ainsi que le navire de soutien à la plongée DSC A22. Ces bâtiments assureront des patrouilles littorales et la surveillance sous-marine des approches côtières stratégiques.",
+      "pays": [
+       "Inde"
       ]
      }
     }
@@ -618,43 +661,41 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "⚠️",
-     "titre": "US intelligence links Russian GRU to deadly Serbian munitions blast",
-     "resume": "US intelligence assessments have attributed a fatal explosion at a Serbian explosives plant that killed 16 people to Russia's GRU military intelligence. Belgrade has requested international expert support as part of an investigation into the disaster.",
+     "emoji": "🚀",
+     "titre": "Russian missile strikes target Kyiv leaving casualties",
+     "resume": "Russian forces launched a severe barrage of cruise and ballistic missiles against Kyiv, killing four people and damaging civilian infrastructure. Ukrainian air defence units engaged multiple incoming projectiles across the capital region.",
      "pourquoi": "",
      "pays": [
-      "Russia",
-      "Serbia",
-      "United States"
+      "Ukraine",
+      "Russia"
      ],
-     "region": "Europe",
+     "region": "Russia-Ukraine",
      "rubrique": "ukraine",
      "liens": [
       {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/us-believes-russia-responsible-serbia-factory-blast-6727501",
-       "titre": "US believes Russia was behind Serbia explosives factory blast: New York Times"
-      },
-      {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
-       "titre": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports"
+       "source": "South China Morning Post",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQmdrMWRmel81RS1VQkpnZFVCZEZnV25QZkhGNVpPQWpWSl9xaV9wSFZtS0h6TTlsU24yYTZqb0lSdFhmaktrMlNtODZISzBSUTRTNGRRMHRyN1U1LTBRRW9rbGpyUDlJWm9vZHhzWXhRNVhfZ1ZITGNFQ0NVc25Yc1hqNDMwQ2RpVWN6Wkw3NjdBMTdXTUwzeEh3Vi15V3RVOF9pRk5NSDRtTUhHMjc3N3JuUlZVYklBUmpuUWFYV2ozOUlJR1VwanZ4QkZwWXRBMTRlMHpaUDhsV2FP0gHcAUFVX3lxTE8wNnNPUlVxclpKa0gzQzE5OWhjQzBpSGUyTjZxSGZDZHJIS0lzUzQ5STNXXzNJSGZBUEx6cF9PMVhzenZLdzV2SDA0MUJJTlNidVhjd2tTMVc0S2tnMndybDRPa0h0N0VmMUdBOWpwTXIxd2FFcGpSRnFOQnY0VWtzaXFvNmZZRG1hTFZpRGVPQjBkeFVYTnJvdEtyNFliNG41akdmdUwxY0tueURWMHg2UHM4NC1XQXlZRlFWZkJYZmNnOGtBY0dJNFRndGtyYmpCak9CeTJLS0NicFY?oc=5",
+       "titre": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge"
       },
       {
        "source": "Le Monde International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
-       "titre": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »"
+       "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
+       "titre": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens"
+      },
+      {
+       "source": "ABC News",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2hmY3lCYk9sWlQtMHFVaHYxcWx4aThsaTBzOW9Nbmw4VHZZY1ZVRkFmdjRkdGlOc2hsNjUwaDAyamhtYzVONEVReHIwYkhzaW15SkxtbkQ1N2NlbzUxNlE3c0RXOXdxSkVPOF9PTm1TYi02bFdZeWpkU0JkWkRpNHd3SS1EcW9UMU0xdjBxeUUwSGJaQ29uOFZobG5tRnA4ZmZhWmsxRDF1ZUZfZmc1WkZR0gG3AUFVX3lxTE1hVlJnei12djRXSmpyWF8tcGZIZWNUMlhfY0hfdTI0X1YzMV9oSFlvaWhYOTNXM1Nna2lFVklveENJcHpNaUVJcHRpMk5XbEVpMHlFbThuZV9pYkdiTUx2NEhuWFFOeWpCTGxIQm5aX0RJVVVKMWRDNWxyQUp3a3R2Q3FXR0ZteGtWNGVKOXBaUEphaXRyRWw4ZTFkN292Z3JiNjF3MzNHbjY5R2VTT0hiOHRQS01yZw?oc=5",
+       "titre": "Russia launches 'severe' and deadly missile attack on Kyiv, Zelenskyy says"
       }
      ],
      "visuel": null,
-     "id": "2026-12-20|US intelligence links Russian GRU to deadly Serbian munitions blast",
+     "id": "2026-12-21|Russian missile strikes target Kyiv leaving casualties",
      "fr": {
-      "titre": "Le renseignement américain lie le GRU russe à l'explosion meurtrière d'une usine de munitions serbe",
-      "resume": "Selon les évaluations du renseignement américain, l'explosion d'une usine d'explosifs en Serbie qui a fait 16 morts est imputable au renseignement militaire russe (GRU). Belgrade a sollicité l'appui d'experts internationaux dans le cadre de l'enquête sur la catastrophe.",
+      "titre": "Des frappes de missiles russes visent Kiev et font des victimes",
+      "resume": "Les forces russes ont lancé une violente salve de missiles balistiques et de croisière contre Kiev, tuant quatre personnes et endommageant des infrastructures civiles. La défense aérienne ukrainienne a engagé plusieurs projectiles dans la région de la capitale.",
       "pays": [
-       "Russie",
-       "Serbie",
-       "États-Unis"
+       "Ukraine",
+       "Russie"
       ]
      }
     }
@@ -666,83 +707,37 @@
    "items": [
     {
      "suite": true,
-     "remplace": "2026-12-18|Iran strikes eight oil tankers in 24 hours across Gulf",
-     "emoji": "🚢",
-     "titre": "Hormuz commercial tanker damage caused by strikes rather than mines",
-     "resume": "Maritime security analyses and damage inspections indicate commercial vessels damaged in the Strait of Hormuz were struck by missiles and drones rather than naval mines. The findings directly contradict Iranian claims attributing incidents to defensive minefields.",
-     "pourquoi": "",
-     "pays": [
-      "Iran"
-     ],
-     "region": "Middle East",
-     "rubrique": "moyen_orient",
-     "liens": [
-      {
-       "source": "뉴스1",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XSEpDTW5Fa0RTZnoxbUwtN2l2cnU5VnFmU2NsZUN6eTFtWnZvZF9DVl9jV09nRU1lVEIzNzlqY0N3aHd2SXZQcy1rN1BVSmw1TzctdHhXTURwVzdwVzEzWXdB?oc=5",
-       "titre": "\"이란 주장 호르무즈 기뢰 충돌, 미사일·드론 공격일 가능성\""
-      },
-      {
-       "source": "YTN",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82YXg3SUtxbEY1Y2VDQml5YjBwQXZwZlUtOEJtbmtVdGFEV2dCMlNKVjlZbWtnSDZSZlZCNDhXNXo0Zy1yeWRwWWI5NGYxV0pQRkE4TF9VQjZzdDNxTXc?oc=5",
-       "titre": "\"호르무즈 기뢰 충돌 근거 희박\"...실제는 드론·미사일 공격"
-      },
-      {
-       "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
-       "titre": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-20|Hormuz commercial tanker damage caused by strikes rather than mines",
-     "fr": {
-      "titre": "Les pétroliers touchés à Ormuz auraient été frappés et non minés",
-      "resume": "Les expertises de sûreté maritime et les inspections des avaries indiquent que les navires de commerce touchés dans le détroit d'Ormuz ont été frappés par des missiles et des drones, et non par des mines marines. Ces conclusions contredisent directement les affirmations iraniennes attribuant ces incidents à des champs de mines défensifs.",
-      "pays": [
-       "Iran"
-      ]
-     }
-    },
-    {
-     "suite": false,
-     "remplace": null,
+     "remplace": "2026-12-20|Houthis threaten Saudi Red Sea ports after Ras Isa strikes",
      "emoji": "⚠️",
-     "titre": "Houthis threaten Saudi Red Sea ports after Ras Isa strikes",
-     "resume": "Yemen's Houthi movement threatened strikes against Saudi Arabian Red Sea ports after coalition forces targeted fuel facilities at Ras Isa. Concurrently, reports indicate illicit drone and missile components continue entering Yemen via transhipment points in Djibouti.",
+     "titre": "Houthis attack Saudi gas facilities and pipeline with drones",
+     "resume": "Yemen's Houthi movement carried out drone strikes against a Saudi gas company, Jizan port, and an East-West oil pipeline pumping station. The strikes follow recent coalition air attacks against the Red Sea port of Ras Isa.",
      "pourquoi": "",
      "pays": [
       "Yemen",
-      "Saudi Arabia",
-      "Djibouti"
+      "Saudi Arabia"
      ],
      "region": "Middle East",
      "rubrique": "moyen_orient",
      "liens": [
       {
-       "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
-       "titre": "Yemen's Houthis threaten Saudi ports after Ras Isa operation"
+       "source": "CNA Monde",
+       "url": "https://www.channelnewsasia.com/world/yemen-houthi-hit-saudi-gas-company-6728281",
+       "titre": "Yemen's Houthis hit Saudi gas company with drone"
       },
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-       "titre": "Houthis claim strikes on Saudi power stations, urge port evacuations"
-      },
-      {
-       "source": "Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWM5Y0xUYWVzZFAwbnpjYXAwUHJSMXcwZWx0Z21MOG9FUnZxUVdVOEJCbnRqcjNCYm9PYk5UcGJxMHJwZkNNS3N4ZG9ydDFHQlNTT2FPVl96Nml3eGxwS1Myb3VTQUhKcERla19UT2RuUEZjQXpkZEVxSkhLOEJoVW8zRWV1VmxkdXBWSkhSRGtqR3FzMVIwUzhNY1UwSEg5RGRrRHVFdGR5ZXR3WUN0eGdHMzk?oc=5",
-       "titre": "Houthis Get Weapon Parts Via Djibouti on US Military’s Doorstep"
+       "source": "The National",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQemhvZGFvMURBblMtV05DVzVMRGFqUnI5QjB6cnZidjJheFlGZ0JmV1Y4dGJ1Y3AwWUtxMkRxRWZCX2Jfc2tTeE15SmctT29nb19wX3dXLUVCRlNmOVBOREhDVEFwUVBET1dnU3NYT0RRUnJQVm5KcmZEbjNKa3Z1aXcxVng4TC1kRWhvZHNZdTVQeWhqc0tVMjlFVTRaTDI4Z3NlSWNmOFd5OUdLSWtMWWFnRVdKc3RCZ2Z1SndpeGFZMHZaN2xV?oc=5",
+       "titre": "Why have the Houthis turned their weapons towards Saudi power plants?"
       }
      ],
      "visuel": null,
-     "id": "2026-12-20|Houthis threaten Saudi Red Sea ports after Ras Isa strikes",
+     "id": "2026-12-21|Houthis attack Saudi gas facilities and pipeline with drones",
      "fr": {
-      "titre": "Les Houthis menacent les ports saoudiens de la mer Rouge après les frappes sur Ras Isa",
-      "resume": "Le mouvement houthi au Yémen a menacé de frapper des ports saoudiens de la mer Rouge après que les forces de la coalition ont ciblé des installations pétrolières à Ras Isa. Parallèlement, des informations indiquent que des composants illicites de drones et de missiles continuent d'entrer au Yémen via Djibouti.",
+      "titre": "Les houthistes attaquent des installations gazières et un oléoduc saoudiens à l'aide de drones",
+      "resume": "Le mouvement houthiste au Yémen a mené des frappes de drones contre une société gazière saoudienne, le port de Jizane et une station de pompage de l'oléoduc Est-Ouest. Ces attaques répondent aux récents raids aériens de la coalition contre le port de Ras Isa, en mer Rouge.",
       "pays": [
        "Yémen",
-       "Arabie saoudite",
-       "Djibouti"
+       "Arabie saoudite"
       ]
      }
     }
@@ -753,33 +748,45 @@
    "titre": "Europe",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🛡️",
-     "titre": "Romania foils Russian sabotage plots against NATO air base",
-     "resume": "Romanian authorities announced they foiled Russian sabotage operations directed at an air base hosting allied NATO aircraft. Security forces have reinforced surveillance around military infrastructure amid growing hybrid warfare concerns across the Black Sea region.",
+     "suite": true,
+     "remplace": "2026-12-20|US intelligence links Russian GRU to deadly Serbian munitions blast",
+     "emoji": "💥",
+     "titre": "Serbia requests international assistance in munitions factory blast probe",
+     "resume": "Belgrade requested foreign forensic support to investigate the explosion at the Prva Iskra explosives plant in Baric that killed 16 people. The move comes as US intelligence reports suggest Russian military intelligence orchestrated the blast.",
      "pourquoi": "",
      "pays": [
-      "Romania",
-      "Russia"
+      "Serbia",
+      "Russia",
+      "United States"
      ],
      "region": "Europe",
      "rubrique": "europe",
      "liens": [
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbldXcmhfRm1rVU5hay1kT0FQVXhCMTFGbG1jdUVFQ21zMVhTalQ5OWk4Sm1JZnpLeDBBUk9qdnhyOEF3cUpaSlN3ZEVDb0JqbzZNdVNJSmNhaEk4alJ6OHZ3SjlLNzlkV0MyUUdNeHA5WnUxeG1ZWHp1dUZTX01QUlhvLUJrcllscTFQbmNlOWJVX3FINmQ3NXdKYVh0em4xcU5tMXh4bDczUQ?oc=5",
-       "titre": "Romania Says It Foiled Russian Sabotage Plots Against NATO Air Base"
+       "source": "L'Express",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWJZRkVMQVZObVk3VWNob1pDNlVfX2s3clhMVkkwY3Bfczd2UGRrRWJMV3FQRlZQZmw1VGdrRnA2bzJ4aFZDLWRac3RtWXJFaG55YWpsbWRtQmtOdmQwRnhYT3U3MUxSUmRsUTVkcUU0TVoyVGhSbXB1RlhpZ296bTB4a21seGRyalJrVkh5S2NxbzlZUlhwblhiZEdLV29GRVpTWXVZUkw5M09aaVBnWXpHLWlHUVhkQks0YkVNRWdsLW5jSFJMV05hQVpEWlYzOW1ZNW1DR0RJOEVNT0diSklzcXVYM1E?oc=5",
+       "titre": "Explosion d'une usine d'armement en Serbie : Moscou soupçonné d'avoir orchestré un sabotage sans précédent en Europe"
+      },
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+       "titre": "U.S. believes Russia was behind Serbia explosives factory blast: NYT"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+       "titre": "Serbia seeks international help to investigate factory explosion"
       }
      ],
      "visuel": null,
-     "id": "2026-12-20|Romania foils Russian sabotage plots against NATO air base",
+     "id": "2026-12-21|Serbia requests international assistance in munitions factory blast probe",
      "fr": {
-      "titre": "La Roumanie déjoue des projets de sabotage russes contre une base aérienne de l'OTAN",
-      "resume": "Les autorités roumaines ont annoncé avoir déjoué des opérations de sabotage russes visant une base aérienne accueillant des appareils alliés de l'OTAN. Les forces de sécurité ont renforcé la surveillance autour des emprises militaires face aux inquiétudes croissantes liées à la guerre hybride en mer Noire.",
+      "titre": "La Serbie sollicite une aide internationale pour l'enquête sur l'explosion d'une usine de munitions",
+      "resume": "Belgrade a demandé une assistance criminalistique internationale pour enquêter sur l'explosion de l'usine d'explosifs Prva Iskra à Barič, qui a fait 16 morts. Cette démarche intervient alors que des rapports du renseignement américain suggèrent que le renseignement militaire russe a orchestré la déflagration.",
       "pays": [
-       "Roumanie",
-       "Russie"
+       "Serbie",
+       "Russie",
+       "États-Unis"
       ]
      }
     }
@@ -792,28 +799,30 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "⚡",
-     "titre": "Lockheed Martin delivers 300kW high-energy laser prototype to US Army",
-     "resume": "Lockheed Martin has delivered a 300-kilowatt laser weapon prototype to the US Army for defensive testing. The directed-energy system is designed to counter incoming rockets, artillery rounds, cruise missiles, and uncrewed aerial systems.",
+     "emoji": "🛩️",
+     "titre": "Boeing MQ-28 Ghost Bat conducts first live bomb drop test",
+     "resume": "Boeing's MQ-28 Ghost Bat collaborative combat aircraft successfully released a live bomb during flight trials, proving its strike capability. The milestone expands the uncrewed platform's mission profile beyond air surveillance to ground attack.",
      "pourquoi": "",
      "pays": [
+      "Australia",
       "United States"
      ],
-     "region": "Americas",
+     "region": "Oceania",
      "rubrique": "tech",
      "liens": [
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjY4QXhnb3dieFEwcGRmc0hXOVhtWVJ5Tm92M2V2Nko0aFJSVWFoTjlianU1aUFZVTJBZjJ1QVdGcWp3d0hJbTd6WUhnM19ad29sQkt3ZXNaX3hXT1NGb3ZleEZDMUNsOGFXR0RjRzBRSXVnS296RlRWV0NManViWS1UdXBiM0h4QzJtQzJRNER4Y1hhYnppenpRRTV3RzFfdXhtY1JPczVoalhD?oc=5",
-       "titre": "Lockheed Delivers Lone 300-Kilowatt Laser Weapon Prototype to US Army"
+       "source": "中華民國國防部- 全球資訊網",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2YjFxOF95Tk9PYkRfZ0phLXN4OUphNjI2a2JQTzF4d3NwNFlSMzAwQ0hTVmhRSUdOTjZjY2U2YnRkRWIxQ2dlOFFHSV9laktYQzhWSFJoWTM0Q0ho?oc=5",
+       "titre": "「科技新知」波音MQ-28首投彈 展現對地打擊戰力"
       }
      ],
      "visuel": null,
-     "id": "2026-12-20|Lockheed Martin delivers 300kW high-energy laser prototype to US Army",
+     "id": "2026-12-21|Boeing MQ-28 Ghost Bat conducts first live bomb drop test",
      "fr": {
-      "titre": "Lockheed Martin livre un prototype de laser à haute énergie de 300 kW à l'US Army",
-      "resume": "Lockheed Martin a livré un prototype d'arme laser de 300 kilowatts à l'US Army pour des campagnes d'essais défensifs. Ce système à énergie dirigée est conçu pour intercepter roquettes, obus d'artillerie, missiles de croisière et systèmes aériens sans pilote.",
+      "titre": "Le MQ-28 Ghost Bat de Boeing réussit son premier largage de bombe réelle",
+      "resume": "L'aéronef de combat collaboratif MQ-28 Ghost Bat de Boeing a largué avec succès une bombe réelle lors d'essais en vol, démontrant ainsi sa capacité de frappe. Ce jalon étend le spectre de mission de cette plateforme sans pilote au-delà de la surveillance aérienne vers l'attaque au sol.",
       "pays": [
+       "Australie",
        "États-Unis"
       ]
      }
@@ -825,11 +834,11 @@
    "titre": "Economy & Sanctions",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-18|US Commerce Secretary defends Nvidia export controls in Senate",
-     "emoji": "💰",
-     "titre": "Trump asserts China semiconductor export control disputes resolved",
-     "resume": "Donald Trump stated cabinet officials have resolved internal administration disagreements regarding semiconductor export controls to China. The comments follow intense US congressional scrutiny over advanced artificial intelligence hardware reaching Chinese entities.",
+     "suite": false,
+     "remplace": null,
+     "emoji": "📝",
+     "titre": "US Senate passes bill to track and restrict AI chip flows to China",
+     "resume": "The US Senate approved bipartisan legislation tightening export controls on advanced artificial intelligence semiconductors and tracking their distribution. The bill follows scrutiny over Nvidia chips and seeks to close third-party transshipment loopholes.",
      "pourquoi": "",
      "pays": [
       "United States",
@@ -839,30 +848,65 @@
      "rubrique": "economie",
      "liens": [
       {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-       "titre": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute"
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/",
+       "titre": "AI chip export controls pass U.S. Senate in measure aimed at China"
       },
       {
-       "source": "DW.com",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbnVGbmpoOUY0R2NwSGtBRkRDN1YtVDVfR3h6WHk0NjFvVXptVmk4TjIwOEhFZHY5QmR0Y3I5UlZ0eTgxa050cjB4ZTZxZ1FLcFVJc2kyME1RRXhFa0pIc0M5c1gwbUZybW80ZkVjTEZQdHQ1dFB4Z192UDB1RE41MFF3S3Z0VlFIYUx3czlnZW0ydmFlb3JKY3plYlZGSnNydDBjMDFxMA?oc=5",
-       "titre": "Nvidia chips reaching China: US Commerce Secretary grilled in Senate"
+       "source": "Korea JoongAng Daily",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGZuUG56MVU2U01iZUNVOC1kUWlzUno3U0pXaE4wYTV4bVNGMkhzMkcyblp0X3d3bjNWN3FCS2l5U3JxRFl4U0MyUHZUdl9kVk1ZRVFZcUo1aEluUHkxOWlwd2s3c2h1aFdpNmVrdENaLXpiLUxVQzFnakJESlV5bWF3emxBVjRGSm8waUJpUjFkbm9O?oc=5",
+       "titre": "U.S. Senate bill puts Nvidia in crosshairs"
+      },
+      {
+       "source": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9ZQm55TG02TzJtZzE0ZWgxX2xJdmd2YVNoZElydW9GUVVvUzdrUGloQWFUc1hTd1E2UFBPdTU1eEZnQlhVdjdyN293eUV4QV9JMEtaY0ZXRmdoeE1KNjIwMDNzNGxKRFpCSklVcXRlRVpVc1BhSmtubnA2NXg1LUU5NDI?oc=5",
+       "titre": "U.S. Senate Passes Bill to Track AI Chips to China"
+      },
+      {
+       "source": "Hindustan Times",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZEZZenF0cFZJLUMzaEJvbnRSdENjNTNrbU9pLXZiaHZFZENQSkdMaDFrV0tCVFZYRVpFT2w4bXZReFRqWXdPYVZfbUtSeHRLV1A0SkN6eXJUazRhWGFoSWZGTFRhdDhDVkp0NERVQ1Brck96anN5WXdTbWxqSzU3VVBXeVNXQ1pZTm1ZM3d5a01YTTVuOE0yRG5uLWlKWHFCQVJtSkZNT2tPd0l3bUxwMmdxcG9RbzRPcVQ0SG8tUGU0VEhPVXYxMG1xdjhyZ0xKQldsTldKMUQxS2VOXzNKRjV0UHgxZmxIM0NTWGliblXSAfYBQVVfeXFMTzNGZ2ZZRjBjREQ4Q3BEZk8tUXNhNVlyV3NJU3BzNjN0N0ZGRngxWUxhNldMZUZBdU0xRWJZc3NxSHNGZGZFMzZyQk1lNlhSUFlsc29sbHF6T1VWbVpDV3VWZTc4VTJ4S2tsYjd5VmlRT2NlanZ0dW1LYThwNW53LWpiTUJyNGVPYUtOeFRCYzVlWWtPX0VoNDNQOWV0Yk9RYzVEcHRMVGgtakRpUFhRY3EwNVFDdkp2Q214dHRMMHhINTd3eUx0NlVJNmJPZ3hUeFVLOVM1YVdYa0RHVFdkX2s3UFdhVTNRT1ZDVEl2ZW9fbEtpUzVn?oc=5",
+       "titre": "US Senate approves new export controls amid controversy over Nvidia chips reaching China | Hindustan Times"
       }
      ],
-     "visuel": {
-      "nom": "Donald Trump",
-      "description": "President of the United States (2017–2021; since 2025)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Donald_Trump",
-      "type": "person"
-     },
-     "id": "2026-12-20|Trump asserts China semiconductor export control disputes resolved",
+     "visuel": null,
+     "id": "2026-12-21|US Senate passes bill to track and restrict AI chip flows to China",
      "fr": {
-      "titre": "Trump affirme que les désaccords sur les exportations de semi-conducteurs vers la Chine sont réglés",
-      "resume": "Donald Trump a déclaré que les membres de son cabinet avaient résolu les divergences internes à l'administration concernant le contrôle des exportations de semi-conducteurs vers la Chine. Ces déclarations interviennent après un examen minutieux du Congrès sur l'accès d'entités chinoises aux puces d'intelligence artificielle avancées.",
+      "titre": "Le Sénat américain adopte un texte pour tracer et restreindre les flux de puces d'IA vers la Chine",
+      "resume": "Le Sénat américain a approuvé un projet de loi bipartisan renforçant le contrôle des exportations de semi-conducteurs d'IA avancés et traçant leur distribution. Ce texte fait suite à une surveillance accrue des puces Nvidia et vise à combler les failles de transbordement via des pays tiers.",
       "pays": [
        "États-Unis",
        "Chine"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⛏️",
+     "titre": "China records first gallium shipment to United States since 2023",
+     "resume": "China recorded its first physical shipment of gallium to the United States since imposing export restrictions on the critical mineral in 2023. The metal is vital for military radar semiconductors and advanced telecommunications hardware.",
+     "pourquoi": "",
+     "pays": [
+      "China",
+      "United States"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "economie",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWVJeHZ2MmZFc21UZmpoQXd3WlpYdFlfZ2ZyNWIxNlVrQmF2aVQzb2VOZmdPTTM3RURGb2RBUUd2UWdTSWYtV1F2RkcxbXA2TmR3VHJHVG1RbzRIZklnVloxLWlheXphWkpMQnhFLThweVlkT2lDRjJmejVabVR1cXNMX0p3d2diYnFkY0FsRWpTSnpRT1JoM05VZ2RlVzNwNTVwZWtUVTRQdw?oc=5",
+       "titre": "China records first shipment of gallium to the US since 2023"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-21|China records first gallium shipment to United States since 2023",
+     "fr": {
+      "titre": "La Chine enregistre sa première livraison de gallium vers les États-Unis depuis 2023",
+      "resume": "La Chine a enregistré sa première expédition physique de gallium vers les États-Unis depuis l'instauration en 2023 de restrictions sur l'exportation de ce minerai critique. Ce métal s'avère essentiel pour les semi-conducteurs des radars militaires et les équipements de télécommunication avancés.",
+      "pays": [
+       "Chine",
+       "États-Unis"
       ]
      }
     }
@@ -871,62 +915,314 @@
  ],
  "a_surveiller": [
   {
+   "quand": "December 21-22",
+   "quoi": "Egyptian Defence Minister visits India for bilateral defence talks with Rajnath Singh",
+   "liens": [
+    {
+     "source": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY2NBcmNqcDNjRTh4eW1vNEo3TGYzekV4bmc1b1BnZHZDcGxmS3VMUW9lQlktamJUNmZOUGFxOXR1VEdvOVprV2N1bFpDczR5WWlERXBJdzJHYmYyTzNSZjNsQ3FIVlZuaU14eDJqamRneVBiQV92U1JnVWZUeVdYUVMyUThqekVWQWlYTm4zV29OZ1BQUXI4aWFnY002Mkt1QUxLdGlrUU5wMzBIbHZPbFUwMkFMck1OR3g5Rjk0ZWY1VVpOa1dUS0cyODhxVEgzMHMwWHJ30gHcAUFVX3lxTE50b2h0MGxNM19lU3lPbU1vSGNpM191MzFVUkhmcklDcEdMWllCME9jd01YTXFLTzJ5eG1SYUFqSW1jNl85clhYaWpNMFNFblhYQ3l2T0JEMzJhRHRvZE9kbDFCT3JvYS1GWGZKZ0t2a2xLLU1ZNVhMTkJ4dWRWdjYyOUVVaER5MGZCNTlJZ1VqRVRrVFJOVnhxcURhX3JRLTluMXlXYlU3WnNOUjNpVkFhSENWTlZLMi1tRTlEcWhLTnNVdUUxMm9DWU95cVh4b01oSjV1OUJlNDB1Z0c?oc=5",
+     "titre": "Egypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath"
+    }
+   ]
+  },
+  {
    "quand": "December 21",
-   "quoi": "UN Security Council meets to formalise choice of interim Secretary-General",
+   "quoi": "French President Emmanuel Macron visits French UNIFIL peacekeeping contingent in Lebanon",
    "liens": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-     "titre": "UN set for caretaker leader: Here’s what we know"
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
+     "titre": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul"
     }
    ]
   },
   {
-   "quand": "Next week",
-   "quoi": "First-instance South Korean court ruling in THAAD missile defence secret leak case",
+   "quand": "December 22",
+   "quoi": "Iran shuts government offices nationwide to conserve fuel amid acute gas shortages",
    "liens": [
     {
-     "source": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqV1RSUmhOV19fZFlNT2lXclZJU3NtQVltZzMwQjRkekFhSmxxOTJSLXU1d1BpbWhVb1YtTGN1OEtQdlZzNzBiOTZiWmNhQlJjNUdJVDBlcVFiYXfSAWBBVV95cUxONGQ5QzZqakFaVFNSbzhPdV9yQ0pIN1hKV1p1ZWpDU0RlNTQ4UHVpUXI3bkdSX3huNlF5VUhLU3JkVlRZamdYd3YwVmJIZVoxREtyU01YTHhvLXd0VkYwbTM?oc=5",
-     "titre": "'사드기밀유출' 文안보라인 내주 1심 선고…尹호주도피 2심 구형"
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/iran-shut-government-tuesday-conserve-fuel-6728246",
+     "titre": "Iran to shut government on Tuesday to conserve fuel: State TV"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html",
+     "titre": "L’Iran fermera ses administrations mardi afin d’« économiser l’énergie », en raison des pénuries de gaz"
     }
    ]
   },
   {
-   "quand": "End of December",
-   "quoi": "Scheduled return of ousted prime minister Sheikh Hasina to Bangladesh amid heightened unrest",
+   "quand": "In coming days",
+   "quoi": "French government to announce official dates for upcoming presidential election",
    "liens": [
     {
-     "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/south-asia/clashes-between-ex-pm-hasina-supporters-police-kill-four-in-bangladesh",
-     "titre": "Clashes between ex-PM Hasina supporters, police kill at least four in Bangladesh"
+     "source": "RFI",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmlMYmF1bmlRNjB5Vk45M3Z3RWhHbU1UbFgtNmFUV0hVSGJGa19GVTV3dEZwMVRWZC1wQm5wcG5PM2ZRM3lJZHliVTlNOEkwYTZYMk5TYkFDTERab0dBZ3RWdENOUVdtcmt1SGU4SWhYVGUtRks3QXh2THhXNEYzakh5LWhhUDIzMF8wMzRic2pVLXg5WnBvaXR6ZzUxWVdmc3c?oc=5",
+     "titre": "France to determine presidential election dates 'in coming days'"
     }
    ]
   }
  ],
- "hebdo": null,
+ "hebdo": {
+  "periode": "2026-12-13 → 2026-12-20",
+  "accroche": "Global defence developments this week highlighted rapid advancements in integrated air defence architectures and counter-drone technologies across Europe and the Indo-Pacific. Simultaneously, regional tensions escalated following sustained maritime strikes in the Middle East and expanding strategic posturing across North-East Asia.",
+  "tendances": [
+   {
+    "emoji": "📡",
+    "titre": "Networked Command and Control Accelerates Air Defence Integration",
+    "resume": "Armed forces are increasingly prioritising battle management architectures to link heterogeneous sensors and effectors. The US military demonstrated integrated Patriot and THAAD operations via IBCS in South Korea while formally certifying its first operational battery. Additionally, centralised battle management development was contracted for Guam, alongside space-based missile warning acquisitions in Europe.",
+    "liens": [
+     {
+      "source": "Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaG5jdDkwTzJ0VEpFVmwtUFgycTZpZUxrNmRoYUx1NE03cDhieDI1dEttSnk3aUdxQS0xU0xkaTNJaEVxTDhZckRJcjRWZmoyc0hxbU1ZZUxmQkNqQ0pDeVQ3QkQ1UnBzSFBJWi1idkZ2NXN3cFM3cGthNldMRXlIVVd0S2FaWWstT3V5X3ZPOHR6dS1WNFR4QjVVTXBlNHY1bW02VFJidzJ3c2ZkMk1CVFVGYjVkcVNITjB3TVNpU3RKX3BDV3gw?oc=5",
+      "titre": "U.S. Eighth Army demonstrates advanced air defense system in certification drill"
+     },
+     {
+      "source": "Defence Industry Europe",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1dOZWgxWUlpMVFMeGtBNmZSbHJ2M2cySTMtR3NyU3J1dW9YYy1wcEJWeWM5eFpFN0l2d0VIN3J3QTRiOWFBQ2Q2aWQ1dUd5OW9qRGRJX2locjVJcXpNc3c3V1pNZHlPd29XazJwWGtKN0daeXVGTnBuSzlLZWEydXpwTF80elVrNnl6T0NWdHBmcGQ0bTJObnh5akpiWUk2OVI0aUtpUU1EOFdLZnhfRkd4bVhNdkF0MlZuWS1BSkZZX0NqQ19CLTJn?oc=5",
+      "titre": "Northrop Grumman says U.S. Army certified first operational Patriot battery on Its IBCS command system"
+     },
+     {
+      "source": "Defence Industry Europe",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUWs4U2N3X1VJdTc2SGVfRnRQTDdOTW1JbVRNNEhlS1d4UEZpV01yMl9HRkl2QkRBeElEaWRGNGtGV0V0YmlmWUIzdGt0MkQxdG1ieDJTbjN3TmROUzc4QXE2WVJ2TjhwTzI1MnlsQ0loVUp1UGxtMlZMU3Z2U2VYMVpocVVlXzdDOWxNWXctRkZkQTJTa0lLSGdpNWFtQWVUa2NKdHBPQ1NhVnlUUVJscjliTlgxRGRwZW9OVUhCaFRaRkRTRUdj?oc=5",
+      "titre": "Airbus wins Bundeswehr contract for two infrared satellites to detect ballistic missiles from space"
+     },
+     {
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DOXNGYm1MajJyZzZPcDl0WC1ZRnNOTzdlYkdSQnpFLUVUNFVBcmFyckdTMUJpRllqMTZEUkJQMkx5aGh3VlBMb2FqVkhGNk41SmdJRW90TjRMYzF0Q2ctNElNT0F0a01UMmF3X3VpWTFmTUNFeEE?oc=5",
+      "titre": "Lockheed to Prototype Battle Manager Linking Guam’s 22 Missile Defense Systems"
+     }
+    ]
+   },
+   {
+    "emoji": "🛸",
+    "titre": "Counter-UAS and Directed Energy Rapidly Transition to Field Testing",
+    "resume": "The proliferation of loitering munitions and drone swarms is driving rapid investment in short-range interception. National forces and international consortia are advancing high-power microwaves, 300kW lasers, and autonomous kinetic interceptor drones. European funds and Asian defence developers are similarly expanding dedicated counter-drone frameworks.",
+    "liens": [
+     {
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWFBBTm0wZ09nTDBMT3NfbnZnMXhxdU41RjBPai1LMWZYVEwxS0ZyeFREVnFubl9GTVRSdkNSLVJkX0xQakY2TlhOWXJNTjY4R1FsQS1maE5HUFlONmZieVFMSkJPajlWUkQ2QnBUNVczaDZZbGpfVEhJelRpMmNQVjVNc01KTXJ0alBmWGJvOE8yT05XTVFISUdMS0diZw?oc=5",
+      "titre": "Australia Pits Lasers, Machine Guns Against Swarming Drones"
+     },
+     {
+      "source": "Ministère des Armées",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbFF2eWVDbWhmV1M4MHM4cnIxbU5jYnE2b1NMY0c5ZlBYSXFQYktEdU1XenhMSWdneEhGR3VVM0hCcHlXcVQycGZfRXZBMlc1TG1MWU5yOTFrR3MxYk5TWUZzT09hcUpWbHNnd2xITkNVR0hXcUNET3FudGxGUXFaSU1Ea2U5SjBhejBxVno2MzNyaTJvQi1GWG5tM3lGZmQ4czA4SQ?oc=5",
+      "titre": "Partenariat d’innovation ELISA : huit industriels sélectionnés"
+     },
+     {
+      "source": "Defence Industry Europe",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVkNNQmROWjYxZ2treXBWT2t5RmF6aVd3cHFHOE5Xd1NPZzF2bFM1VFY0U3lRdU91eG1TSVFWQnRRUU9yaldWUTIxTXZMSTFXempvZEIzcTlsbXRucW4yYUFpSnRyM1FlWHdpd05aYm91NXc4OW5JT1RlNktqTkE5Q2ltYXI0a3NWNjlfQ1ltdnd2eHo4WVJYS2tlNmRYaTdNQS10WWpZbGtwbmtpYU5aX3F6ZEROdnA2T2lad0Y4aU95c0lFd0hVdGQ2RjRxWUZEb1E?oc=5",
+      "titre": "Leonardo unveils Falcon Shield ER, the counter-drone layer of the Michelangelo Dome air defence architecture"
+     },
+     {
+      "source": "La Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdHNiSWNUY2RHUllTQzZkVWRXc0VCWVpVckRVaUlDbHdBUVl0NW1QY3ZnOWxVTU55TmVSeTk1YnppTE9HYkZaYk4zOTVfZzM3di1KdjZoZkZZdEZBWFYxOWdraU9EQmdzZkVYQ3Q4dHBkMW1PdVV5TDB2TG5Gb3hmYXphbmxTWWNUYURsYTRUM1Z5cmM0S0NfYU5va1ZndW1lUmRhVmlkNmJIcU9lNkVHTXl4TDhZUnRBVVliQ2stUE9Xa2lzV2NGenRJMVdEMk1PblUxVHpia0FwYXNvNkoxTWdZcE4wbVotc3FiWXR3bktONHVfR1lacnJ3?oc=5",
+      "titre": "L’Otan embarque le français Rift pour déployer des drones intercepteurs de drones ennemis"
+     }
+    ]
+   },
+   {
+    "emoji": "🌊",
+    "titre": "Indo-Pacific Powers Expand Stand-Off and Sub-Surface Capabilities",
+    "resume": "Regional security postures in East Asia are shifting rapidly in response to expanding missile arsenals. Japan is revising its security strategy to evaluate nuclear propulsion and field submarine-launched hypersonics while augmenting island air defence. Concurrently, South Korea and the US restarted nuclear submarine talks, and Singapore unveiled its first F-35B aircraft.",
+    "liens": [
+     {
+      "source": "중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95enozNlJYeVFXc3pZakJad3pRSTM0eDl2MmxrOFlnS3Q4WDZ4eEZ3OG9QUWgxa0I3NXBUcndBaHVmcUdwTEZUa0xBdlRDb1V2em9mbGdB?oc=5",
+      "titre": "日, 홋카이도에 첫 장거리 미사일 배치…北 “중요 표적 삼겠다”"
+     },
+     {
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbW1NeGVxZWQteFlLVkJLeDk3WDA0Z1hsN2cwR1RrRVAwUmtMZmJ1Y3ZhMjZPZUxpc2Y4NDdETk1ESFcydGRMMlA5bkkwU1hSeExzcG9sXzRjOG90bnp0NEhITS1CeWIwSXh6V2k5cDJZbmd1UmhsRXNrZmNpYWJBWmtGRzFOdlF4NC1xMkdqakpHbEgyNUtidTFSRWNiRFZmaU1n?oc=5",
+      "titre": "South Korea, US Agree to Resume Nuclear-Powered Submarine Talks"
+     },
+     {
+      "source": "The Japan News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaeUMyNkhLM0dCdk5BbnNRR0xVT09zRTZ4UEQ2d1hzUC03U1oxTXJEVmw1SGtKc0ItWC1pS21kUkVkVkFabld2OXpJbkN0M3VUV1AzcTdtOVliTk5HWG53LW5YRGt6LXJDVktLRWJaVks5aHItbjRBdF8ya0FqUTQ?oc=5",
+      "titre": "Japan Plans to Introduce Submarine-Launched Hypersonic Missile"
+     },
+     {
+      "source": "MINDEF Singapore",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LWXB0S3I5aVVhYk1hZXpiemJENU9yVmF2MG9KOUhpT1hDQ0N4cWpWU2M5VHdqZVhtNW5Dc05jRjZuOVdFei12cHlRY2o3b1RmTDFXS3NFdDJWblZqOUpCWENyYVk5UUI5ZGZqVGpEdmdVN05jbjFjUQ?oc=5",
+      "titre": "RSAF Rolls Out First F-35B Fighter Aircraft"
+     }
+    ]
+   },
+   {
+    "emoji": "🚀",
+    "titre": "European Interceptor Production and Patriot Supply Chains Expand",
+    "resume": "European nations are taking major strides to reinforce ballistic missile defence industrial capacity. NATO placed a substantial contract for German-built Patriot GEM-T interceptors, while Denmark pledged local Aster missile production. Furthermore, Ukraine received authorization to manufacture Patriot missiles domestically under license.",
+    "liens": [
+     {
+      "source": "Breaking Defense",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUFUWVhRTXJIRHZwZnNqUm1fV3dab3BSQmZzVU1HOC0tSHdiNVdjTnJzb0phM1ZGTmU1dDB6aS1UcXVTeHZTOFVZenhjWGRBLVJfdFhXS3hyeTVJcXhhN1JjWWQ3czlWX19FUXctUUxBZENqcTZpelM5d1FDOFQzRFdyRkJveVFwcTExYzRwbDdwenlfTXlkZlN0V3ZpZWZlSHl6R1VRenltWlJBeE13cGE2UG0xXzZMUG1V?oc=5",
+      "titre": "NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture"
+     },
+     {
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5NVJieWpveGcwUFRBVjJMc0xSYjBrbHE5UVRTSEdxalFrTFNuTEJNZFdGWUcyUllOTXQtbFZ1RnlVdS1lc0Y2TGdnaVJLTm1NYmZHY0gwNklfaElkbXpzS9IBeEFVX3lxTFB3d3p5SjR3T1BRVkJ5YXJQSW5kTFFlLVc3eHR6UjlDMXJjRC1UOU1lUlZSLXJwb0Qya3I3Z1FkNEk1OE5Demc1bWszS1RCQlU0WU9LWmtkR0QycFgwek5yTkxNYkljZS14ZTNiN2xoYThaU0ZKSVNmag?oc=5",
+      "titre": "마크롱 \"우크라·유럽 공동 개발 미사일방어체계 내년 초 첫 시험\""
+     },
+     {
+      "source": "Breaking Defense",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONU5MQm91Mk5LRG0tbHBKVWJHdmZINDNkOC1ZU2NFbTVGQXRlSmI3ZzlPa0Q4VU9HZUVzRGozM3NtM2pSTkg1cF9lNlNleFU1OXFpSzhNRWNPSnh3T1lFSk1WWUR0SnR3U29ydVk5VWlMOVRfaU5nYUFRUUtTWFB1WHF6VXRIaFo0eV84Z1RYcXpVZzFHeGFzS3pLMHRSQ0p4alcxUV9ZX1B4bnJnQlNrREtqSQ?oc=5",
+      "titre": "Europe selects MBDA-led consortium to advance hypersonic interceptor program"
+     },
+     {
+      "source": "The War Zone",
+      "url": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
+      "titre": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics"
+     }
+    ]
+   },
+   {
+    "emoji": "🔥",
+    "titre": "Iranian and Proxy Maritime Missile Strikes Intensify in Middle Eastern Chokepoints",
+    "resume": "Commercial shipping and military assets face unprecedented air and missile threats across the Persian Gulf and Red Sea. Iran executed a series of direct missile and drone strikes against oil tankers and a US-linked facility in Kuwait. Concurrently, Houthi attacks continue targeting coastal infrastructure and regional shipping lanes.",
+    "liens": [
+     {
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemeni-authorities-say-four-killed-houthi-strike-aden-coastguards-after-arms",
+      "titre": "Yemeni authorities say four killed in Houthi strike on Aden coastguards after arms seizure"
+     },
+     {
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWERvSTd5SUEzR3d5RUFvOXJYR2tMVE9KVUpWVXNWOGh5dmJpVzlCSmpEeEE2bmdCS0lvTG5ETnE5bjBEUF9UVmRiSUpRY0dWa0NxVTVQeWdNek82RGNXZzBBZEFvUXVmaTkxUGtJYks5eE42cmRsUlM5N0Vnb0hRSE1rX2l1S05ESldKMWo0aWc?oc=5",
+      "titre": "Middle East latest: Kuwait condemns latest Iranian drone attacks"
+     },
+     {
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5",
+      "titre": "Middle East latest: Houthi ballistic missile intercepted heading towards Riyadh"
+     },
+     {
+      "source": "The War Zone",
+      "url": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
+      "titre": "Oil Tankers Face New Threat In Northern Persian Gulf"
+     }
+    ]
+   },
+   {
+    "emoji": "💻",
+    "titre": "South-East Asian Nations Mobilise Against AI-Driven Cyber Operations",
+    "resume": "Critical infrastructure and commercial platforms in South-East Asia face elevated cyber threats. Singapore cyberdefenders responded to surging breaches and international ransomware networks while maintaining supply chain integrity amidst US semiconductor controls. Malaysia introduced digital transfer caps and established a dedicated military cyber force.",
+    "liens": [
+     {
+      "source": "Straits Times Singapour",
+      "url": "https://www.straitstimes.com/singapore/shared-membership-database-of-sgcarmart-mycarforum-compromised-in-cyberbreach",
+      "titre": "Shared membership database of Sgcarmart, MyCarForum compromised in cyberbreach"
+     },
+     {
+      "source": "CNA Singapour",
+      "url": "https://www.channelnewsasia.com/singapore/akira-ransomware-cybercrime-police-operation-infrastructure-6716701",
+      "titre": "Singapore police seize infrastructure believed to be linked to Akira ransomware group in international operation"
+     },
+     {
+      "source": "CNA Singapour",
+      "url": "https://www.channelnewsasia.com/singapore/pm-wong-canada-megaspeed-goodwill-trust-6724561",
+      "titre": "Singapore still has 'considerable goodwill and trust' amid Megaspeed saga: PM Wong"
+     },
+     {
+      "source": "CNA Asie",
+      "url": "https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436",
+      "titre": "US blacklists Megaspeed Indonesia, a cloud provider at centre of Nvidia scandal"
+     }
+    ]
+   }
+  ],
+  "a_suivre": [
+   {
+    "quand": "By 31 December 2026",
+    "quoi": "UN Security Council deadline to resolve deadlock on appointing the next UN Secretary-General."
+   },
+   {
+    "quand": "Early 2027",
+    "quoi": "Scheduled maiden test flight of the joint European-Ukrainian Freyja anti-ballistic missile interceptor system."
+   },
+   {
+    "quand": "During 2027",
+    "quoi": "Target year for the formal agreement on wartime operational control (OPCON) transfer between South Korea and the United States."
+   },
+   {
+    "quand": "Late 2027",
+    "quoi": "Planned initial deliveries of Rheinmetall Skyranger 35 mobile air defence systems to a new export customer."
+   }
+  ],
+  "fr": {
+   "accroche": "L'actualité internationale de la défense a été marquée cette semaine par des avancées rapides dans les architectures de défense aérienne intégrée et les technologies de lutte anti-drones en Europe et dans la zone Indo-Pacifique. Parallèlement, les tensions régionales se sont accentuées à la suite de frappes maritimes répétées au Moyen-Orient et du renforcement des postures stratégiques en Asie du Nord-Est.",
+   "tendances": [
+    {
+     "titre": "Le commandement et contrôle en réseau accélère l'intégration de la défense aérienne",
+     "resume": "Les forces armées privilégient de plus en plus les architectures de gestion de l'espace de bataille pour interconnecter capteurs et effecteurs hétérogènes. L'armée américaine a démontré l'interopérabilité des systèmes Patriot et THAAD via l'IBCS en Corée du Sud, tout en certifiant formellement sa première batterie opérationnelle. Par ailleurs, le développement d'un système centralisé de gestion du combat a été confié sous contrat pour Guam, parallèlement à des acquisitions d'alerte avancée spatiale en Europe."
+    },
+    {
+     "titre": "La lutte anti-drones et l'énergie dirigée passent rapidement au stade des essais opérationnels",
+     "resume": "La prolifération des munitions téléopérées et des essaims de drones stimule de lourds investissements dans l'interception à courte portée. Armées nationales et consortiums internationaux développent micro-ondes de forte puissance, lasers de 300 kW et drones intercepteurs cinétiques autonomes. Les fonds européens et les industriels de défense asiatiques étendent également leurs programmes dédiés à la lutte anti-drones."
+    },
+    {
+     "titre": "Les puissances indo-pacifiques renforcent leurs capacités sous-marines et de frappe à distance",
+     "resume": "Les postures de sécurité en Asie de l'Est évoluent rapidement face à l'expansion des arsenaux de missiles. Le Japon révise sa stratégie de sécurité pour évaluer la propulsion nucléaire et déployer des armes hypersoniques à lancement sous-marin, tout en renforçant la défense antiaérienne de ses îles. Dans le même temps, la Corée du Sud et les États-Unis ont relancé leurs pourparlers sur les sous-marins nucléaires, et Singapour a dévoilé son premier F-35B."
+    },
+    {
+     "titre": "Montée en puissance de la production d'intercepteurs européens et de la chaîne d'approvisionnement Patriot",
+     "resume": "Les nations européennes intensifient leurs efforts pour renforcer les capacités industrielles de défense antimissile balistique. L'OTAN a notifié un contrat majeur pour des intercepteurs Patriot GEM-T produits en Allemagne, tandis que le Danemark s'est engagé à fabriquer localement des missiles Aster. De plus, l'Ukraine a été autorisée à produire des missiles Patriot sous licence sur son territoire."
+    },
+    {
+     "titre": "Intensification des frappes maritimes de missiles par l'Iran et ses relais dans les goulets d'étranglement du Moyen-Orient",
+     "resume": "Le transport maritime commercial et les moyens militaires font face à des menaces aériennes et de missiles sans précédent dans le golfe Persique et en mer Rouge. L'Iran a mené plusieurs frappes directes de missiles et de drones contre des pétroliers et une installation liée aux États-Unis au Koweït. Parallèlement, les attaques houthistes continuent de viser les infrastructures côtières et les couloirs maritimes régionaux."
+    },
+    {
+     "titre": "L'Asie du Sud-Est se mobilise face aux cyberopérations dopées à l'IA",
+     "resume": "Les infrastructures critiques et les plateformes commerciales d'Asie du Sud-Est sont confrontées à une cybermenace accrue. Les cyberdéfenseurs de Singapour ont fait face à une vague d'intrusions et de réseaux internationaux de rançongiciels, tout en préservant l'intégrité de la chaîne d'approvisionnement sous le coup des restrictions américaines sur les puces. La Malaisie a plafonné les transferts numériques et mis sur pied un cybercommandement militaire dédié."
+    }
+   ],
+   "a_suivre": [
+    {
+     "quand": "D'ici le 31 décembre 2026",
+     "quoi": "Date limite pour le Conseil de sécurité de l'ONU afin de sortir de l'impasse sur la nomination du prochain secrétaire général des Nations unies."
+    },
+    {
+     "quand": "Début 2027",
+     "quoi": "Vol d'essai inaugural prévu pour le système d'interception antibalistique conjoint euro-ukrainien Freyja."
+    },
+    {
+     "quand": "Courant 2027",
+     "quoi": "Année cible pour la conclusion de l'accord officiel sur le transfert du contrôle opérationnel en temps de guerre (OPCON) entre la Corée du Sud et les États-Unis."
+    },
+    {
+     "quand": "Fin 2027",
+     "quoi": "Premières livraisons prévues du système de défense antiaérienne mobile Rheinmetall Skyranger 35 à un nouveau client à l'export."
+    }
+   ]
+  }
+ },
  "stats": {
-  "articles": 288,
+  "articles": 304,
   "sources": 53
  },
  "fr": {
   "accroche": [
-   "La Roumanie accuse la Russie de frappes de drones contre des navires de commerce en mer Noire",
-   "L'administration américaine fait avancer un ensemble de ventes d'armes de sept milliards de dollars pour Israël",
-   "L'Allemagne prend une participation paritaire de 50 % dans le groupe de défense KNDS"
+   "Le Sénat américain échoue à adopter la loi de défense, brisant une tradition de 65 ans",
+   "Singapour nomme un inspecteur sur le contournement de puces par Megaspeed face au durcissement américain",
+   "Des frappes massives de drones ukrainiens paralysent totalement la circulation sur le pont de Kertch en Crimée"
   ],
   "a_surveiller": [
    {
+    "quand": "21-22 décembre",
+    "quoi": "Le ministre égyptien de la Défense en visite en Inde pour des entretiens bilatéraux avec Rajnath Singh"
+   },
+   {
     "quand": "21 décembre",
-    "quoi": "Le Conseil de sécurité de l'ONU se réunit pour formaliser le choix du secrétaire général par intérim"
+    "quoi": "Emmanuel Macron rend visite au contingent français de la FINUL au Liban"
    },
    {
-    "quand": "La semaine prochaine",
-    "quoi": "Jugement en première instance en Corée du Sud dans l'affaire de fuite de secrets sur le bouclier antimissile THAAD"
+    "quand": "22 décembre",
+    "quoi": "L'Iran ferme ses administrations pour économiser l'énergie face à de graves pénuries de gaz"
    },
    {
-    "quand": "Fin décembre",
-    "quoi": "Retour prévu de la Première ministre déchue Sheikh Hasina au Bangladesh dans un climat de vives tensions"
+    "quand": "Dans les prochains jours",
+    "quoi": "Le gouvernement français annoncera prochainement les dates officielles de la prochaine élection présidentielle"
    }
   ]
  }
