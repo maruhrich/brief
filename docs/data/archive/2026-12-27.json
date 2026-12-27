@@ -1,0 +1,970 @@
+{
+ "date": "2026-12-27",
+ "date_label": "Sunday, December 27, 2026",
+ "genere_le": "2026-12-27T10:00:15+08:00",
+ "mode": "ia",
+ "modele": "gemini-3.6-flash",
+ "accroche": [
+  "Israel targets top Hezbollah commander in strike near Beirut",
+  "Russia resumes Kyiv missile strikes after Christmas ceasefire expires",
+  "NATO on alert after Russian drone and airspace breaches"
+ ],
+ "essentiel": [
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "🚀",
+   "titre": "Israel targets top Hezbollah commander near Beirut",
+   "resume": "Israeli forces conducted an air strike in Beirut's southern suburbs targeting Hezbollah's chief of staff. It represents the most significant attack near the Lebanese capital since the June ceasefire.",
+   "pourquoi": "",
+   "pays": [
+    "Israel",
+    "Lebanon"
+   ],
+   "region": "Middle East",
+   "rubrique": "moyen_orient",
+   "liens": [
+    {
+     "source": "The Washington Post",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHhMZFFEUWdBWlowdTNudGZuLUVnUFVsVG56X0Y0T0M1TlFoUnR3UEVSbVVjV1B1MXFIX2VwclZjbUNleU80MmRIeXhnNTQ3aTMzc1otRXJaTVUyRzkwX2ViSUhUU0w0OHNvT0hSQ0JudHY2N2JnaXNxUXFRMmptSnZLQU9yMW1OaUkwd2RfVzVuWkFieUhwQlJ5UE0yYVRLNmxiVFhGYXFwaVJOdFRBeg?oc=5",
+     "titre": "Israel targets senior Hezbollah commander in strike on Beirut suburb"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "titre": "Hezbollah's top military commander targeted in air strike, Israel says"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ0Zxd3RUbWpwMkxCNFBOYTdaZU5JcnZGTnlZa2hpR19jSjFYc1R4YWJQenExTDcwWjlyOTF4c0NOSnJyUW5yNElwZ3A0Z1dhSlBhcEF0bE1WU182S0lac0R5SEl4WGVfUHREX3Q3S0FLWlhYZHduYXR6X1pWSjhVUFlmcEtfQkttcGc?oc=5",
+     "titre": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut"
+    },
+    {
+     "source": "The Times of Israel",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkZqWS0tSW9ha3RxMkIxV3pHTUdaR0J5MlF1cFhYcm0zWkNHdnFiX09ES29ZRVgxYU1OVkNERm52RTNZaVdRZmtjVnFpcEtQM0M2c0l0ZkUxbk5oTDB3MFdLN0JCMHlObU5TVHhocng1MV9hYnFpcnlDSXN2WEdtcG01LWVZWEhBOUxyb24zNkswVWZvRDVpcEQycDVuNVlaT3g2ZTdERGdMSUd1RUx6cDE1ZUh4Z1XSAbwBQVVfeXFMT2J1eV9lNUs4UGVIZkgxSkVZWFdzR1pPQmUxUHk2cDBlUXFMTFp2NmN4ZUlYX2NQQWllZ0t3OEZyUmNfdXo0bE5jZkF6NlFCZzFyaVpIVnAyNGlxZnNyMEVPRmhNTmdnQTF5bWJTUlgxT2dPNlBlRDJoVWVpZ3lidTNPUmtHT1pqZF9oYUJIOVM1R1NaeDYyLV8xYkFtMFQxSEFMemtqQXZFaWpfLXBJV1NjeWJPY2EyVC1YdHQ?oc=5",
+     "titre": "IDF strikes Hezbollah’s latest military chief in Lebanon, believes he was likely killed"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-27|Israel targets top Hezbollah commander near Beirut",
+   "fr": {
+    "titre": "Israël vise un haut commandant du Hezbollah près de Beyrouth",
+    "resume": "Les forces israéliennes ont mené une frappe aérienne dans la banlieue sud de Beyrouth, visant le chef d'état-major du Hezbollah. Il s'agit de l'attaque la plus importante près de la capitale libanaise depuis le cessez-le-feu de juin.",
+    "pays": [
+     "Israël",
+     "Liban"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-26|Kyiv hit by ballistic missiles as Christmas truce expires",
+   "emoji": "🚀",
+   "titre": "Russia resumes Kyiv strikes using North Korean missiles",
+   "resume": "Russian forces launched missile strikes on Kyiv immediately after the Christmas ceasefire expired. Ukrainian President Zelenskyy stated that North Korean ballistic missiles hit a critical energy facility.",
+   "pourquoi": "",
+   "pays": [
+    "Russia",
+    "Ukraine",
+    "North Korea"
+   ],
+   "region": "Russia-Ukraine",
+   "rubrique": "ukraine",
+   "liens": [
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+     "titre": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv"
+    },
+    {
+     "source": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHdlJCSXFPb1Q2bjRYUU9HVHdmTTkxUTdmOUhXRGY4bk8tSnFhRzltRXFRTF9Gd01TRVRtcWRpWTBsbG9JWlczNU5GR1FRNXpFUUM1d041dEpRQ0c1aVYxYV9ZV0ljdWxnTVBlYnRwVQ?oc=5",
+     "titre": "러, 성탄 휴전 끝나자마자 키이우 공격...\"북한산 미사일 사용\""
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+     "titre": "EN DIRECT, guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+     "titre": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-27|Russia resumes Kyiv strikes using North Korean missiles",
+   "fr": {
+    "titre": "La Russie reprend ses frappes sur Kiev à l'aide de missiles nord-coréens",
+    "resume": "Les forces russes ont lancé des frappes de missiles sur Kiev dès l'expiration du cessez-le-feu de Noël. Le président ukrainien Zelensky a déclaré que des missiles balistiques nord-coréens avaient touché une infrastructure énergétique critique.",
+    "pays": [
+     "Russie",
+     "Ukraine",
+     "Corée du Nord"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-26|Finland confirms downed object was armed Russian cruise missile",
+   "emoji": "🛡️",
+   "titre": "Russian airspace violations trigger NATO alerts in Poland and Finland",
+   "resume": "A suspected Russian drone disabled by electronic warfare crashed in south-eastern Poland. Concurrently, Finland opened an investigation into a new airspace violation by a Russian military transport aircraft.",
+   "pourquoi": "",
+   "pays": [
+    "Poland",
+    "Finland",
+    "Russia"
+   ],
+   "region": "Europe",
+   "rubrique": "defense_aerienne",
+   "liens": [
+    {
+     "source": "news.sbs.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94VVI1SGg3N3NnbGwydUp5b1N0RURCMnVkQkZ1UHBsOUdVZWJIbjBMOXd1cC1VYW5KX2xsaXd1bmVGalowby1mZktoLW8tLWZ5T1JHaUhYT1VjRUxVLU00TmE0UHVtNEFOV1RlOTF3?oc=5",
+     "titre": "Suspected Russian Drones and Missiles Enter NATO Airspace Over Christmas Holiday; Europe Vows to Defend Alliance Territory"
+    },
+    {
+     "source": "Le Point",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYWlaRkZMU0lGX1k4WElQOXljUnpJWDZUUGI0bVVpY2drdjd5b3NHTWNCb3F1c1ZtZmE3aEp2OGxFRWhYcnRmczV4OHlhcEhtb3l1cHRjMjZ3Yl9GWEwyX2QtRXhkd05CT0Z6UUgyWl9RcHRyR185Y1N6YXFmZDBTQ3dXaTIwWXoweVNobnFkeUhaQ2ZrUXoybUpYNDhHQ0kxR0xKdzA2NFhlRTZUcjRCZWdTdWlpZXc1ZlZyclpvcFNWSVJCeUswdGpKUmRWeFd3M2lJZk1UZFZSRHNTLWlMLTl3?oc=5",
+     "titre": "« Les Russes provoquent nos défenses aériennes » : un drone « probablement russe » s’écrase en Pologne"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+     "titre": "Poland and Finland report new Russian military airspace violations"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/russian-drone-crash-southeast-poland-6737866",
+     "titre": "Suspected Russian drone crashes in southeast Poland"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-27|Russian airspace violations trigger NATO alerts in Poland and Finland",
+   "fr": {
+    "titre": "Des violations de l'espace aérien par la Russie déclenchent des alertes de l'OTAN en Pologne et en Finlande",
+    "resume": "Un drone présumé russe neutralisé par guerre électronique s'est écrasé dans le sud-est de la Pologne. Dans le même temps, la Finlande a ouvert une enquête sur une nouvelle violation de son espace aérien par un avion de transport militaire russe.",
+    "pays": [
+     "Pologne",
+     "Finlande",
+     "Russie"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-26|US warship spotted off Cuba amid escalating strike warnings",
+   "emoji": "🚢",
+   "titre": "US positions naval and air assets near Cuba",
+   "resume": "The US military deployed air refueling tankers to Florida and positioned naval vessels off the coast of Cuba. The movements follow warnings from Washington regarding potential military action against Havana.",
+   "pourquoi": "",
+   "pays": [
+    "United States",
+    "Cuba"
+   ],
+   "region": "Americas",
+   "rubrique": "monde",
+   "liens": [
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
+     "titre": "Wave of US military aircraft positioning near Cuba: Report"
+    },
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
+     "titre": "Wave of U.S. military aircraft positioning near Cuba"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+     "titre": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride"
+    },
+    {
+     "source": "Defense News",
+     "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+     "titre": "US Navy ship spotted off Cuba as fears of military strike mount"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-27|US positions naval and air assets near Cuba",
+   "fr": {
+    "titre": "Les États-Unis positionnent des moyens navals et aériens près de Cuba",
+    "resume": "L'armée américaine a déployé des avions ravitailleurs en Floride et positionné des navires de guerre au large de Cuba. Ces mouvements font suite aux avertissements de Washington concernant d'éventuelles actions militaires contre La Havane.",
+    "pays": [
+     "États-Unis",
+     "Cuba"
+    ]
+   }
+  }
+ ],
+ "rubriques": [
+  {
+   "id": "airbus",
+   "titre": "Airbus News",
+   "items": []
+  },
+  {
+   "id": "monde",
+   "titre": "World",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚠️",
+     "titre": "Boko Haram attack kills 56 Chadian soldiers near Niger border",
+     "resume": "At least 56 Chadian soldiers were killed during an attack by Boko Haram militants in the Lake Chad region. Chadian President Deby stated that the insurgents fled across the border into Niger.",
+     "pourquoi": "",
+     "pays": [
+      "Chad",
+      "Niger"
+     ],
+     "region": "Africa",
+     "rubrique": "monde",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+       "titre": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+       "titre": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Boko Haram attack kills 56 Chadian soldiers near Niger border",
+     "fr": {
+      "titre": "Une attaque de Boko Haram tue 56 soldats tchadiens près de la frontière du Niger",
+      "resume": "Au moins 56 soldats tchadiens ont été tués lors d'une attaque de militants de Boko Haram dans la région du lac Tchad. Le président tchadien Déby a déclaré que les insurgés s'étaient enfuis de l'autre côté de la frontière, au Niger.",
+      "pays": [
+       "Tchad",
+       "Niger"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "asie",
+   "titre": "APAC",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚓",
+     "titre": "South Korea initiates nuclear-powered submarine programme",
+     "resume": "South Korea announced plans to start work on developing a nuclear-powered submarine. Seoul is seeking working-level discussions with Washington to secure US nuclear fuel for the project.",
+     "pourquoi": "",
+     "pays": [
+      "South Korea",
+      "United States"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+       "titre": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|South Korea initiates nuclear-powered submarine programme",
+     "fr": {
+      "titre": "La Corée du Sud lance un programme de sous-marins à propulsion nucléaire",
+      "resume": "La Corée du Sud a annoncé son intention de lancer les travaux de développement d'un sous-marin à propulsion nucléaire. Séoul cherche à engager des discussions techniques avec Washington afin d'obtenir du combustible nucléaire américain pour ce projet.",
+      "pays": [
+       "Corée du Sud",
+       "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🤝",
+     "titre": "NATO approaches Japan for joint defence procurement agreement",
+     "resume": "NATO has formally sounded out Japan regarding a joint defence equipment procurement pact. The initiative aims to enhance military interoperability and bolster defence industrial ties between Tokyo and alliance members.",
+     "pourquoi": "",
+     "pays": [
+      "Japan"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Nikkei Asia",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXEzWFh4M09XSGgyUkExSWlqWnVHNWhDcnRFZU9lQWIxRXd2UzFBS01KS0U3a0htN0VYU0NqVEpXZkhYR1Q1dnBkV0Z3UlRkaUdrTDE0OF9pVG9WVWhidTh0UUFvMFlTaEh6dEp5Q2VGVlJSelhsYlVBbS10RTN0blNMb0xuX0xCM2JlLXlyeENDME1RUzdONG8zcDVaSUJtTlJJYkFnX21IRUlNNGlN?oc=5",
+       "titre": "NATO sounds out Japan on joint procurement pact for defense equipment"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|NATO approaches Japan for joint defence procurement agreement",
+     "fr": {
+      "titre": "L'OTAN approche le Japon pour un accord d'acquisition conjointe d'équipements de défense",
+      "resume": "L'OTAN a officiellement sondé le Japon concernant un pacte d'acquisition conjointe d'équipements de défense. Cette initiative vise à renforcer l'interopérabilité militaire et à consolider les liens industriels de défense entre Tokyo et les membres de l'Alliance.",
+      "pays": [
+       "Japon"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "📺",
+     "titre": "North Korea removes unification references from state broadcasts",
+     "resume": "North Korean state media edited historic documentaries to delete maps of the Korean Peninsula and references to unification. The changes reflect Pyongyang's formal policy pivot away from reconciliation with Seoul.",
+     "pourquoi": "",
+     "pays": [
+      "North Korea",
+      "South Korea"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mdmRyUjlScUZnSEQ4b2JJY0JrVHg4dHc5STl1WS1XQlB5SEg2M3IyTE01ZUVnRlYyc0FTd01YcUI2dEdsUXpUWEIyNmZpZ2tNYkZObWVoUlI?oc=5",
+       "titre": "'Map of Korean Peninsula' Disappears Behind Kim Jong Il as North Korea Edits Documentaries on Past Leaders"
+      },
+      {
+       "source": "news.sbs.co.kr",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yaTM5Z3dRRzZmai1OQWx3NDk4cTczZnBOaHVfMFFsWndIVGx5M1FXMU55cFU1WFBZSWxFT3pDNFUtUVUxNlRLd1gtY3FFcmtXLXF2UzlyWk1XNC1CeWg1NXZzN1ZSX09UbXlKUUNB?oc=5",
+       "titre": "North Korea Deletes 'Unification' From Kim Jong-il Documentary, Erasing Maps of Korean Peninsula and South Korea"
+      },
+      {
+       "source": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBibTk1YUp5NHlQdkZDenFSdTVNYWMxLXFjYzN4N0NiNnBoNWJXT1ZBNW9uWGx0TVVqaFZtaWZvZWl1VU8tdWZDdWRtdTdEWmZtUjdGcUtMYjl2MzR0cmNXcdIBYEFVX3lxTFBibTk1YUp5NHlQdkZDenFSdTVNYWMxLXFjYzN4N0NiNnBoNWJXT1ZBNW9uWGx0TVVqaFZtaWZvZWl1VU8tdWZDdWRtdTdEWmZtUjdGcUtMYjl2MzR0cmNXcQ?oc=5",
+       "titre": "북한 TV, 기록영화서 남한 무기 배치 지도 삭제"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|North Korea removes unification references from state broadcasts",
+     "fr": {
+      "titre": "La Corée du Nord supprime les références à la réunification de ses médias d'État",
+      "resume": "Les médias d'État nord-coréens ont modifié des documentaires historiques afin de supprimer les cartes de la péninsule coréenne et les références à la réunification. Ces modifications reflètent le virage politique officiel de Pyongyang, qui s'éloigne de la réconciliation avec Séoul.",
+      "pays": [
+       "Corée du Nord",
+       "Corée du Sud"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🇸🇬",
+     "titre": "RSAF helicopter conducts medical evacuation at sea",
+     "resume": "The Republic of Singapore Air Force deployed a helicopter to execute a medical evacuation from a vessel at sea. The patient was safely transferred to hospital for urgent treatment.",
+     "pourquoi": "",
+     "pays": [
+      "Singapore"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "CNA Singapour",
+       "url": "https://www.channelnewsasia.com/singapore/rsaf-rescue-sea-vessel-christmas-weekend-6737356",
+       "titre": "RSAF helicopter evacuates patient from vessel at sea"
+      },
+      {
+       "source": "Straits Times Singapour",
+       "url": "https://www.straitstimes.com/singapore/rsaf-activated-for-medical-emergency-at-sea-early-on-dec-26",
+       "titre": "RSAF activated for medical emergency at sea early on Dec 26"
+      },
+      {
+       "source": "The Straits Times",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb3ZXYW1zb21FX0NkZzRWUERzZzVMdXJmQmI4YUVYTXlsU0YzX2phY1dtYzBLZDcxUzRnWHAtN2k5QmVkZGlBTUdXV1NvVkpBV0x3M1ZYdXN1SzV1QWRpX3VSdnRnWkxudTFaeXlteE1hcExwc0lESmQtN01JWWdJTXZzdElVeEpYR3JYTW1FeW05VjhGZ0V5WFZzM0tyeFgzbkR6UnYtVDZ5OUEyS2g1WDFwT2VocFdfaHdVSg?oc=5",
+       "titre": "RSAF activated for medical emergency at sea on Christmas Day"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|RSAF helicopter conducts medical evacuation at sea",
+     "fr": {
+      "titre": "Un hélicoptère de la RSAF effectue une évacuation sanitaire en mer",
+      "resume": "La force aérienne de la République de Singapour a déployé un hélicoptère pour exécuter une évacuation sanitaire depuis un navire en mer. Le patient a été transféré en toute sécurité à l'hôpital pour y recevoir des soins urgents.",
+      "pays": [
+       "Singapour"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚢",
+     "titre": "Malaysia strengthens maritime security off Sabah",
+     "resume": "Malaysia stepped up naval and maritime surveillance off the coast of Sabah following renewed territorial claims by the Philippines. The move follows the conviction of seven Philippine nationals in Lahad Datu.",
+     "pourquoi": "",
+     "pays": [
+      "Malaysia",
+      "Philippines"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/malaysia-sabah-security-philippines-territorial-claim-6737421",
+       "titre": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Malaysia strengthens maritime security off Sabah",
+     "fr": {
+      "titre": "La Malaisie renforce la sécurité maritime au large de Sabah",
+      "resume": "La Malaisie a renforcé sa surveillance navale et maritime au large des côtes de Sabah à la suite de nouvelles revendications territoriales des Philippines. Cette mesure intervient après la condamnation de sept ressortissants philippins à Lahad Datu.",
+      "pays": [
+       "Malaisie",
+       "Philippines"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "Japan designates 35 additional ports and airfields for SDF use",
+     "resume": "Japan designated 35 additional civil airports and ports for dual-use operational access by the Self-Defense Forces. The measure increases the total number of designated military-accessible facilities to 92.",
+     "pourquoi": "",
+     "pays": [
+      "Japan"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/",
+       "titre": "Japan designates 35 more airports and seaports for use by SDF"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Japan designates 35 additional ports and airfields for SDF use",
+     "fr": {
+      "titre": "Le Japon désigne 35 ports et terrains d'aviation supplémentaires pour les FAD",
+      "resume": "Le Japon a désigné 35 aéroports et ports civils supplémentaires pour un accès opérationnel à double usage par les Forces d'autodéfense. Cette mesure porte le nombre total d'installations désignées accessibles aux militaires à 92.",
+      "pays": [
+       "Japon"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "elections",
+   "titre": "Elections & Politics",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-26|Serbia pre-election atmosphere shadowed by fatal factory blast",
+     "emoji": "🗳️",
+     "titre": "Serbia holds presidential election following arms plant explosion",
+     "resume": "Serbia held its presidential election on Sunday, with student movement candidate Radomir Saicic entering as frontrunner. The election takes place amid intense scrutiny over a recent fatal munitions plant explosion.",
+     "pourquoi": "",
+     "pays": [
+      "Serbia"
+     ],
+     "region": "Europe",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+       "titre": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+       "titre": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant"
+      },
+      {
+       "source": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qVzBrd0VJOTNPbEo5aWp2TzBQd1dicmY3UGtoeDlVVkl3alhmdVFBajgyZmNxVVplQ1RzMS1QeldPUWUxTzNNZlJMYTJmTXdpLXpQNHNJRUNoMHYzWS0zWTdkWHd4SzRVVGZraU9ZMExWQQ?oc=5",
+       "titre": "Serbia to hold presidential election"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2dvMGxGeE5HU0lOZjc5bjRENnN1aHNubmFGdTR2LUROT2IxMHpZck9RT21DOUN1X01VbkJITS0zNVlVQVpvTXNEdXRyRkFreEpNRFFJVXdqaTlyc21nNE9TZFRNUUhTSnZ3NUVLenZzRU9VMjZ5dVM3TG9KTXRCQkpXcTg4R1ZSR2xiVE9GSGRodnhDaGhWNEgyOFRNZjJTMXJz0gGoAUFVX3lxTE9tY19XYWZDZ3V2UnVGWEp6U3lWakVXekxHRDd4amxnZkpLcDd3enAxbWNGaVBBblBYZlRzanNJdV9uRlJwRVExN3MyRFRzOVotYkxTV01VNGEyMUotekVpUXMtMWVHTGpmd1BCeFRUaGh6ZlNQUlViQU1yZ2dXVjBIdDN4dWRIcHEzeWZCNlZTUzluV0xrX2hNdHE0QUxTYlBLd1JGMDZKcw?oc=5",
+       "titre": "What to expect as Serbia heads to key presidential election?"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Serbia holds presidential election following arms plant explosion",
+     "fr": {
+      "titre": "La Serbie organise son élection présidentielle après l'explosion d'une usine d'armement",
+      "resume": "La Serbie a organisé son élection présidentielle dimanche, le candidat du mouvement étudiant Radomir Saicic se présentant en favori. Le scrutin se déroule sous une vive attention à la suite d'une récente explosion mortelle dans une usine de munitions.",
+      "pays": [
+       "Serbie"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-26|Sheikh Hasina sets December 28 return to Bangladesh",
+     "emoji": "🗳️",
+     "titre": "Sheikh Hasina reaffirms December 28 return to Bangladesh",
+     "resume": "Ousted Prime Minister Sheikh Hasina declared she will return to Bangladesh on December 28 despite facing a death warrant. Widespread protests and violent clashes erupted across the country ahead of her planned arrival.",
+     "pourquoi": "",
+     "pays": [
+      "Bangladesh",
+      "India"
+     ],
+     "region": "South Asia",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/au-bangladesh-le-retour-de-l-ancienne-premiere-ministre-sheikh-hasina-ravive-des-tensions_6825517_6717263.html",
+       "titre": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions"
+      },
+      {
+       "source": "BBC Asia",
+       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+       "titre": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return"
+      },
+      {
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-bangladesh-violences-avant-le-retour-hypoth%C3%A9tique-de-l-ex-premi%C3%A8re-ministre-d%C3%A9chue-sheikh-hasina",
+       "titre": "Bangladesh: violences avant le retour hypothétique de l'ex-Première ministre déchue Sheikh Hasina"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
+       "titre": "Ousted Bangladesh PM Hasina reaffirms Dec 28 return plan, government dismisses it"
+      }
+     ],
+     "visuel": {
+      "nom": "Sheikh Hasina",
+      "description": "Prime Minister of Bangladesh (1996–2001, 2009–2024)",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+      "type": "person"
+     },
+     "id": "2026-12-27|Sheikh Hasina reaffirms December 28 return to Bangladesh",
+     "fr": {
+      "titre": "Sheikh Hasina réaffirme son retour au Bangladesh le 28 décembre",
+      "resume": "La Première ministre destituée Sheikh Hasina a déclaré qu'elle rentrerait au Bangladesh le 28 décembre malgré un mandat d'arrêt assorti d'une peine de mort. De vastes manifestations et de violents affrontements ont éclaté à travers le pays avant son arrivée prévue.",
+      "pays": [
+       "Bangladesh",
+       "Inde"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "defense_aerienne",
+   "titre": "Air & Missile Defence",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Hanwha Systems wins $48.5m counter-drone contract for DMZ",
+     "resume": "South Korea's Hanwha Systems secured a $48.5 million contract to deploy directional drone-jamming systems along the border. The technology aims to neutralise potential North Korean uncrewed aerial intrusions.",
+     "pourquoi": "",
+     "pays": [
+      "South Korea",
+      "North Korea"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWVGU2hBQUFSbjhTNE5SVGVKbW1iMm55dTh5eXRiYW9QTWR0M0IxUmRBZXUzdk5CM0ZoczZhZWY2R3Nsc0w1QVppVWNtMTV3a3RTNG15QUtUSjRfdkd1VTNHalFrS2toVWtvNHpjcVJfZF9EUlU0WlZUU3plNjVkZzFLTW9ocUN2U19NaWpRTjZhS1REYkZuMTdOakRkNkJzZ0lyS2h4THFIcHlEVjJ3?oc=5",
+       "titre": "Hanwha Systems Wins $48.5M Contract to Jam North Korean Drones at Border"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Hanwha Systems wins $48.5m counter-drone contract for DMZ",
+     "fr": {
+      "titre": "Hanwha Systems remporte un contrat de 48,5 millions de dollars de lutte anti-drones pour la DMZ",
+      "resume": "La société sud-coréenne Hanwha Systems a obtenu un contrat de 48,5 millions de dollars pour déployer des systèmes de brouillage dirigé de drones le long de la frontière. Cette technologie vise à neutraliser d'éventuelles intrusions d'aéronefs sans pilote nord-coréens.",
+      "pays": [
+       "Corée du Sud",
+       "Corée du Nord"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "ParaZero secures first German order for DefendAir C-UAS",
+     "resume": "ParaZero announced its first order from Germany for the DefendAir counter-unmanned aerial system. The solution offers automated threat detection and mitigation for critical infrastructure protection.",
+     "pourquoi": "",
+     "pays": [
+      "Germany"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Unmanned airspace",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdjNOVkwyQW0xYWkyX2lKUERrbko0RHVuZ25lZWdHdE5LalpSN0l3RGlzeVIxd0Nkd1BvRzloQ3lIbnAtMmtsMUNnRHI2LW9lU09kME4xazJ3cXZ3X195SWFpelo0UDBaSktMX0M4THdMS3c2S09sdV8waDN6NzhEbzhSR2tTZUFQXzl3N1VfV2ZJZlBDelhtY0pQWkIyUnVkVGRSdGw2RmtZTVJKNG1RMVhOaFlhQ2JXaGNOZkx4VkpEVEgzcGJSRlVURzJnR2pPZkxYbDd5MA?oc=5",
+       "titre": "ParaZero receives first German order for DefendAir counter-drone systems"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|ParaZero secures first German order for DefendAir C-UAS",
+     "fr": {
+      "titre": "ParaZero décroche sa première commande allemande pour le système C-UAS DefendAir",
+      "resume": "ParaZero a annoncé sa première commande en provenance d'Allemagne pour le système anti-drone DefendAir. La solution offre une détection et une neutralisation automatisées des menaces pour la protection des infrastructures critiques.",
+      "pays": [
+       "Allemagne"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Rheinmetall receives new order for Skyranger 35 air defence system",
+     "resume": "Rheinmetall won a new contract to supply Skyranger 35 mobile air defence systems. The 35mm anti-aircraft system provides short-range protection against drones, cruise missiles, and precision-guided weapons.",
+     "pourquoi": "",
+     "pays": [
+      "Germany"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Asia Pacific Defence Reporter",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVZ3MGVuOERTdUQtWnlUd0E0VVVjMktwV3VPWWVRRUlIT25QSjBEUW5Takl3bFpGbUpVd1FJZ3p6YVRSbWtjcWdNekplSU0wbEw5VkdOVW0wZDdqdFpBRGxRdHJGTTNWdUVRMXpOTmU5emlRWG1ZOUhXS29hRkJoZ21UUkpxLXJvc3I0VkJ0OFA3YmNTUGJBaDRvRDVvcFVVT3g4R3R5VmNmdw?oc=5",
+       "titre": "Rheinmetall wins new deal for Skyranger 35 air defence system"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Rheinmetall receives new order for Skyranger 35 air defence system",
+     "fr": {
+      "titre": "Rheinmetall reçoit une nouvelle commande pour le système de défense antiaérienne Skyranger 35",
+      "resume": "Rheinmetall a remporté un nouveau contrat pour la fourniture de systèmes mobiles de défense antiaérienne Skyranger 35. Ce système antiaérien de 35 mm offre une protection à courte portée contre les drones, les missiles de croisière et les armes de précision.",
+      "pays": [
+       "Allemagne"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "industrie",
+   "titre": "Defence Industry & Contracts",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "📝",
+     "titre": "Smart Shooter supplies Smash fire control systems to IDF",
+     "resume": "Israeli firm Smart Shooter delivered additional Smash remote fire control systems to the Israel Defense Forces. The electro-optical sights assist troops in targeting ground forces and small uncrewed aerial vehicles.",
+     "pourquoi": "",
+     "pays": [
+      "Israel"
+     ],
+     "region": "Middle East",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Asia Pacific Defence Reporter",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVm0yNnNtOXVocTJJOUs0bE9vSS0ybEcwRW0yWkJiM0RKTi1Qa1NBZGgzMnlIR0ZfTE9jbGFfcUdoaGdmU3FBbmN0ZzEtb0FxdFpDQXpoOFpUVHJuNktJbDFmSHpVeFJSUnlnLUc3ZlJqNW9oWEprWlZYQnVvNlczbFB1MElINEp3Y2lKMzdfNHlra2JEZjQ4cnFSOUNfSUYzbkJhNg?oc=5",
+       "titre": "Smart Shooter supplies remote fire control systems to IDF"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Smart Shooter supplies Smash fire control systems to IDF",
+     "fr": {
+      "titre": "Smart Shooter fournit des systèmes de conduite de tir Smash à Tsahal",
+      "resume": "L'entreprise israélienne Smart Shooter a livré des systèmes de conduite de tir télécommandés Smash supplémentaires aux Forces de défense d'Israël. Ces viseurs optroniques aident les troupes à cibler les forces terrestres et les petits véhicules aériens sans pilote.",
+      "pays": [
+       "Israël"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "PT Dirgantara Indonesia delivers upgraded CN-235 surveillance aircraft",
+     "resume": "Indonesian defence manufacturer PT Dirgantara Indonesia completed and delivered an upgraded CN-235 maritime surveillance aircraft. The modification enhances sensor suite integration for maritime patrol duties.",
+     "pourquoi": "",
+     "pays": [
+      "Indonesia"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Asia Pacific Defence Reporter",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVN4QWdONGVfdlBuUHhORFZpV2x1TnRMVWhKUmpXc1dSbTBrV0JUS002UVp0cVpjd3E0aUIyc1JobF9hV3l0NHRNZDZNMDJkOUt6S0U2ajRLbF9mcmhIdUtRQjdjU3BhWmZtZlVnUFVtalA4bEc4blU4MlVNUkM3MWcydWtyUklvR3RhQ2tzcWV1R3prMWc?oc=5",
+       "titre": "ISD delivers CN-235 surveillance plane upgrade"
+      }
+     ],
+     "visuel": {
+      "nom": "CASA/IPTN CN-235",
+      "description": "Family of transport aircraft by CASA and IPTN",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Festival_A%C3%A9reo_de_Vigo_2010_%284807526294%29.jpg/960px-Festival_A%C3%A9reo_de_Vigo_2010_%284807526294%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/CASA%2FIPTN_CN-235",
+      "type": "platform"
+     },
+     "id": "2026-12-27|PT Dirgantara Indonesia delivers upgraded CN-235 surveillance aircraft",
+     "fr": {
+      "titre": "PT Dirgantara Indonesia livre un avion de surveillance CN-235 modernisé",
+      "resume": "Le constructeur de défense indonésien PT Dirgantara Indonesia a achevé et livré un avion de surveillance maritime CN-235 modernisé. La modification améliore l'intégration de la suite de capteurs pour les missions de patrouille maritime.",
+      "pays": [
+       "Indonésie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "titre": "Ukraine / Russia",
+   "items": []
+  },
+  {
+   "id": "moyen_orient",
+   "titre": "Middle East",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-24|Houthi drones target Riyadh as oil tankers catch fire near Hormuz",
+     "emoji": "🚀",
+     "titre": "Houthi missile debris kills two women in Riyadh",
+     "resume": "Debris from an intercepted Houthi cruise missile killed two women and injured 24 people in Riyadh on Saturday. The incident caused the first conflict-related civilian deaths in the Saudi capital since October.",
+     "pourquoi": "",
+     "pays": [
+      "Saudi Arabia",
+      "Yemen"
+     ],
+     "region": "Middle East",
+     "rubrique": "moyen_orient",
+     "liens": [
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
+       "titre": "Houthi missile debris kills 2 in Saudi capital"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+       "titre": "Missile debris kills two women in Riyadh as Yemen fighting intensifies"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html",
+       "titre": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste"
+      },
+      {
+       "source": "The Straits Times",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeEJLTU1fWUNjN1dhV0JFSVdYdHA3YVp4RmFKR2Q3QjJuOU02T0xoaDNxRHRNOTNHd2lSY3lDOG5VNVAwTmtkUU5uQTZ5Y2hfZEZfVktzbTZxbVNHNEswNEk3ZUM5LTZpYVNyM3V4NG1UZVRTR0w3Zklhbi0zZjFnWExYNGJ4c01lT09KeEcwQjlCMkRkUUJOZjhnTm1wa2hkZy1xTE5tdklKZFNLd2x6Y0RjTXQzTE9KcUZPeGNndWV0OXdtT1ZGNkI0UGIwVDlyYVFkSTFJZXBWVUJLS3JZ?oc=5",
+       "titre": "2 women killed, 24 hurt in Riyadh by debris from missile blamed on Houthis"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Houthi missile debris kills two women in Riyadh",
+     "fr": {
+      "titre": "Des débris de missile houthi tuent deux femmes à Riyad",
+      "resume": "Des débris d'un missile de croisière houthi intercepté ont tué deux femmes et blessé 24 personnes samedi à Riyad. Il s'agit des premiers décès civils liés au conflit dans la capitale saoudienne depuis octobre.",
+      "pays": [
+       "Arabie saoudite",
+       "Yémen"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-26|Iraqi militia claims drone strike on US base in Kuwait",
+     "emoji": "⚠️",
+     "titre": "Iraq places security forces on high alert following militia threats",
+     "resume": "Iraq raised its military and security forces to maximum combat readiness nationwide following threats by Iran-backed Kataib Hezbollah. The militia ordered civilians to evacuate areas surrounding the US embassy in Baghdad.",
+     "pourquoi": "",
+     "pays": [
+      "Iraq",
+      "United States"
+     ],
+     "region": "Middle East",
+     "rubrique": "moyen_orient",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+       "titre": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know"
+      },
+      {
+       "source": "CNA Monde",
+       "url": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
+       "titre": "Iraq puts nationwide security forces on highest alert after militia threat"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-threats",
+       "titre": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|Iraq places security forces on high alert following militia threats",
+     "fr": {
+      "titre": "L'Irak place ses forces de sécurité en alerte maximale après des menaces de milices",
+      "resume": "L'Irak a relevé ses forces militaires et de sécurité au niveau maximal de préparation au combat sur l'ensemble du territoire à la suite de menaces émises par le Kataeb Hezbollah, soutenu par l'Iran. La milice a ordonné aux civils d'évacuer les zones entourant l'ambassade des États-Unis à Bagdad.",
+      "pays": [
+       "Irak",
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "titre": "Europe",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🤝",
+     "titre": "OSCE reaches diplomatic compromise in Vienna to prevent breakdown",
+     "resume": "Member states of the Organization for Security and Co-operation in Europe reached a last-minute diplomatic agreement in Vienna. The compromise avoids operational deadlock and ensures funding for core activities.",
+     "pourquoi": "",
+     "pays": [
+      "Austria"
+     ],
+     "region": "Europe",
+     "rubrique": "europe",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+       "titre": "How Europe’s security organisation narrowly avoided a breakdown"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|OSCE reaches diplomatic compromise in Vienna to prevent breakdown",
+     "fr": {
+      "titre": "L'OSCE parvient à un compromis diplomatique à Vienne pour éviter le blocage",
+      "resume": "Les États membres de l'Organisation pour la sécurité et la coopération en Europe sont parvenus à un accord diplomatique de dernière minute à Vienne. Ce compromis évite une impasse opérationnelle et garantit le financement des activités principales.",
+      "pays": [
+       "Autriche"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "titre": "Emerging Tech",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-26|Beijing warns of retaliatory measures over US AI chip curbs",
+     "emoji": "⚖️",
+     "titre": "China vows retaliation over planned US AI chip restrictions",
+     "resume": "Beijing promised retaliatory measures as US President Donald Trump prepares to sign legislation tightening AI semiconductor export controls. China warned that further trade curbs would destabilise global tech supply chains.",
+     "pourquoi": "",
+     "pays": [
+      "China",
+      "United States"
+     ],
+     "region": "Global",
+     "rubrique": "tech",
+     "liens": [
+      {
+       "source": "Bangkok Post",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWdib3VkZzZNbkFyWXg1NHVTekdNNHZZLTBhVXpQeHN0T3RFZFZGXzBQQXJPNXR0aVZMYUZQWThuaElwNnhSZWFYbk9EbWl0OThOSTdZSTBJeDRUV0RhN2sxcHZZVk5oYjFlUGFFbk5YWkxmR24yMUxVRTl5U252Y0p0RUt4bTJJWUctcVl2SnV4TnFSWFJialp2d21sZw?oc=5",
+       "titre": "China vows to retaliate against US chip export controls"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+       "titre": "Can the US block China’s access to AI chips?"
+      },
+      {
+       "source": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcV9FYzVJdzNNT2ZWSWlCYVdlcDJPYW1WV0FxV2I4cUU5S1M5NXFHNC1jUWFEcmg3LVRmNEJFM212TlNLYld1XzdLX29vZXJPR1B4SWNJUGVkR3BpcmtfSENIbDB3eThGb2ZDY3Z3VlBpbWhZSXB2aDBxb1V4OGFDT1hSWWdKbDlq?oc=5",
+       "titre": "U.S. Could Widen AI Gap With China by Over Two Months"
+      },
+      {
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+       "titre": "La Chine promet représailles et «chaos» si les États-Unis restreignent davantage l'exportation de puces"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-27|China vows retaliation over planned US AI chip restrictions",
+     "fr": {
+      "titre": "La Chine promet des ripostes face aux nouvelles restrictions américaines sur les puces d'IA",
+      "resume": "Pékin a promis des mesures de rétorsion alors que le président américain Donald Trump s'apprête à signer une loi durcissant le contrôle des exportations de semi-conducteurs pour l'IA. La Chine a averti que de nouvelles restrictions commerciales déstabiliseraient les chaînes d'approvisionnement technologiques mondiales.",
+      "pays": [
+       "Chine",
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "economie",
+   "titre": "Economy & Sanctions",
+   "items": []
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "December 28",
+   "quoi": "Planned return of ousted Prime Minister Sheikh Hasina to Bangladesh",
+   "liens": [
+    {
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
+     "titre": "Ousted Bangladesh PM Hasina reaffirms Dec 28 return plan, government dismisses it"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
+     "titre": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+     "titre": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil"
+    }
+   ]
+  },
+  {
+   "quand": "December 27-29",
+   "quoi": "Visit of Myanmar junta leader Min Aung Hlaing to China",
+   "liens": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
+     "titre": "Myanmar's military-backed leader to visit China ahead of peace conference"
+    }
+   ]
+  }
+ ],
+ "hebdo": null,
+ "stats": {
+  "articles": 295,
+  "sources": 53
+ },
+ "fr": {
+  "accroche": [
+   "Israël vise un haut commandant du Hezbollah lors d'une frappe près de Beyrouth",
+   "La Russie reprend ses frappes de missiles sur Kiev après l'expiration de la trêve de Noël",
+   "L'OTAN en alerte après des incursions de drones et des violations de l'espace aérien par la Russie"
+  ],
+  "a_surveiller": [
+   {
+    "quand": "28 décembre",
+    "quoi": "Retour prévu au Bangladesh de la Première ministre destituée Sheikh Hasina"
+   },
+   {
+    "quand": "27-29 décembre",
+    "quoi": "Visite en Chine du chef de la junte du Myanmar Min Aung Hlaing"
+   }
+  ]
+ }
+}
