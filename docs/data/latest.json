@@ -1,249 +1,196 @@
 {
- "date": "2026-12-29",
- "date_label": "Tuesday, December 29, 2026",
- "genere_le": "2026-12-29T12:27:29+08:00",
+ "date": "2026-12-30",
+ "date_label": "Wednesday, December 30, 2026",
+ "genere_le": "2026-12-30T11:04:31+08:00",
  "mode": "ia",
- "modele": "gemini-3.6-flash",
+ "modele": "gemini-flash-latest",
  "accroche": [
-  "US F-35 fighters strike Havana military sites triggering global diplomatic backlash",
-  "Putin apologises to Finland after Russian Kh-101 missile violates airspace",
-  "Ex-PM Sheikh Hasina turned back at Bangladesh border amid clashes"
+  "Transatlantic rift widens at UN over US air strikes in Cuba",
+  "Kim Jong Un puts new mobile ICBM units on combat alert",
+  "Russia and Ukraine agree major 1,400 prisoner exchange before truce"
  ],
  "essentiel": [
   {
    "suite": true,
-   "remplace": "2026-12-28|US lawmakers urge restraint as Trump weighs military action against Cuba",
-   "emoji": "🚀",
-   "titre": "US F-35s strike military facilities in Havana",
-   "resume": "US F-35A fighters conducted precision strikes on Havana naval facilities targeting alleged drone storage. Cuba severed diplomatic ties and demanded an emergency UN Security Council session.",
+   "remplace": "2026-12-29|US F-35s strike military facilities in Havana",
+   "emoji": "⚠️",
+   "titre": "Transatlantic split deepens at UN over US strikes on Cuba",
+   "resume": "Britain and France broke with Washington at an emergency UN Security Council session, refusing to back US strikes on Havana. UN Secretary-General António Guterres declared the military operation a breach of international law.",
    "pourquoi": "",
    "pays": [
     "United States",
-    "Cuba"
+    "Cuba",
+    "United Kingdom",
+    "France"
    ],
-   "region": "Americas",
+   "region": "Global",
    "rubrique": "monde",
    "liens": [
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-     "titre": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "titre": "Why has the US struck Cuba and what do we know so far?"
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+     "titre": "Cuba backlash puts distance between US and European allies"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-     "titre": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions"
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/us-criticism-cuba-un-trump/",
+     "titre": "U.S. faces broad criticism over Cuba at U.N., leaving Trump isolated"
+    },
+    {
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWUtvTWlQc1Z0QXVvRHcxemRxSU0yTkdFSV9kS2s0bk53dEhIeG5wejhvUnpRZkFCMTFabVByQkVuSUgxWkZBTXhucW0wSDFUTWJFRVdUWE01Ukw3UlhQODZhaHRhR2lLSzdPeTgtTHE0eVE2SkZyeFQwc1h3UTM4STFIeWNpX2QxTUd2ZEdmRFoxRkg0OGZ1ZnF3UmRKMW5ULUtlTXlRTGhZb09sRENUV1B2cl9XNzVpbVFaTFc1SmlGTUJSYV9mYzRKd1FvYTIyLXNnRjhheXFybi14TDFyYzhkZDZ1eW5DbWtnb2J30gHzAUFVX3lxTE9nUU5TNWJiX1ZQWTY3dXhhZGN1YzhUcEhXYjd3MEUzZkJYdlZrZ2R3eXRVSWQtTUxhZ3JaSFowYTFYR1NfWTlsWFNpclFSZkxCUWNuM0JpeVpMOXdLaHJTT1IxVTA1cGd0QUd2TDUwbkd5N1JMemw1cnkxTk9oVVNtcjhYOXF3V1BvNXg0VENpa2tPdGVsYjZOWmFSMVlmbzVoM1E4S2dRSFY3UnBramFPSUN4RG5hUzN4LWk2c0pZeWNBTmZ5b3JrWDJKOTJyUUQtVS02bjFuU1hRMFRiVXpyQnpOd1Rzd3QwVXlqZldhT2tROA?oc=5",
+     "titre": "France, UK refuse to back Trump's Cuba strikes in rare disagreement with NATO ally at UN meeting | World News"
     },
     {
      "source": "CNA Monde",
-     "url": "https://www.channelnewsasia.com/world/un-security-council-emergency-meeting-cuba-6740361",
-     "titre": "UN Security Council to hold emergency meeting on Cuba"
-    }
-   ],
-   "visuel": {
-    "nom": "Lockheed Martin F-35 Lightning II",
-    "description": "American stealth multirole fighter aircraft",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/960px-F-35A_flight_%28cropped%29.jpg",
-    "page": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
-    "type": "platform"
-   },
-   "id": "2026-12-29|US F-35s strike military facilities in Havana",
-   "fr": {
-    "titre": "Des F-35 américains frappent des installations militaires à La Havane",
-    "resume": "Des chasseurs F-35A américains ont mené des frappes de précision contre des installations navales à La Havane, ciblant ce qui est présenté comme des entrepôts de drones. Cuba a rompu ses relations diplomatiques et exigé une réunion d'urgence du Conseil de sécurité de l'ONU.",
-    "pays": [
-     "États-Unis",
-     "Cuba"
-    ]
-   }
-  },
-  {
-   "suite": true,
-   "remplace": "2026-12-28|Finland confirms downed airborne target was Russian Kh-101 cruise missile",
-   "emoji": "🤝",
-   "titre": "Putin apologises for Russian missile incursion into Finland",
-   "resume": "Russian President Vladimir Putin admitted responsibility and apologised to Finland after a Kh-101 cruise missile breached Finnish airspace. Moscow attributed the incident to a technical malfunction.",
-   "pourquoi": "",
-   "pays": [
-    "Russia",
-    "Finland"
-   ],
-   "region": "Europe",
-   "rubrique": "ukraine",
-   "liens": [
-    {
-     "source": "Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
-     "titre": "Russia’s Putin admits Finland missile incursion, blames technical fault"
-    },
-    {
-     "source": "DW.com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckFZM25qN3N3LTZmcXlTZl9lZGRFZm1SbXVaX0lRS2hTSTR5UXZlQWNRUk4tQlpvR3lscXdRZVhrcEd0czBZWW1YYVhkTl9TVk85NTEyTnFqSnVXWWhYQ3Y3LVlMUkZVRDd3Q2RIQ3NyLUNUcXRqc0pkbnc1LTM1bk1BY21NZk5uZFdsWTBiS2xzclBK?oc=5",
-     "titre": "Putin 'apologizes' to Finland for Russian missile incursion"
-    },
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html",
-     "titre": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique"
-    },
-    {
-     "source": "France 24",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlV4Sy1rMl9qZXFkT1Q5NjZUcEZGZlZvU05HbkF1ZkFqZ3FmZ0ZoVGNnUHo3bTJfNFBNYU5HTGF1bVhhdXZNT1hmTGRqY2ZDRlFEZjdZalJvdnZvdzRqd3p2U3U4Y2JzeWlRTXdRZVloZ193am1RUHV0Ump6ZHVrb3ktZjdFT0FBdTAwOWlacWl6V3l6aHVwaGhOaXc3VEM0bHBTMGVNMUU0OUstMGNNVmY5ZHFkaW5xWGZ3Yi1OdW5mTXl1?oc=5",
-     "titre": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland"
-    }
-   ],
-   "visuel": {
-    "nom": "Kh-101",
-    "description": "Russian air-launched cruise missile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/H101_missile.jpg/960px-H101_missile.jpg",
-    "page": "https://en.wikipedia.org/wiki/Kh-101",
-    "type": "platform"
-   },
-   "id": "2026-12-29|Putin apologises for Russian missile incursion into Finland",
-   "fr": {
-    "titre": "Poutine présente ses excuses après l'incursion d'un missile russe en Finlande",
-    "resume": "Le président russe Vladimir Poutine a reconnu sa responsabilité et présenté ses excuses à la Finlande après la violation de l'espace aérien finlandais par un missile de croisière Kh-101. Moscou a attribué l'incident à un dysfonctionnement technique.",
-    "pays": [
-     "Russie",
-     "Finlande"
-    ]
-   }
-  },
-  {
-   "suite": true,
-   "remplace": "2026-12-28|Bangladesh on high alert as Sheikh Hasina attempts return from exile",
-   "emoji": "⚠️",
-   "titre": "Ousted PM Sheikh Hasina denied entry at Bangladesh border",
-   "resume": "Former Bangladeshi Prime Minister Sheikh Hasina was turned back by border officials at the Benapole land port. Protests and clashes along the Indian border left at least seven people dead.",
-   "pourquoi": "",
-   "pays": [
-    "Bangladesh",
-    "India"
-   ],
-   "region": "South Asia",
-   "rubrique": "asie",
-   "liens": [
-    {
-     "source": "RFI Asie-Pacifique",
-     "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle",
-     "titre": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»"
-    },
-    {
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/international/article/2026/12/28/au-bangladesh-la-tentative-de-retour-avortee-de-sheikh-hasina-ancienne-premiere-ministre_6826059_3210.html",
-     "titre": "Au Bangladesh, la tentative de retour avortée de Sheikh Hasina, ancienne première ministre"
-    },
-    {
-     "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/south-asia/sheikh-hasina-unlikely-to-attempt-another-return-to-bangladesh-until-government-changes-son-says",
-     "titre": "Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says"
-    },
-    {
-     "source": "The Diplomat",
-     "url": "https://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry/",
-     "titre": "Ousted Prime Minister Sheikh Hasina Turns Back at Border, Says Bangladesh Denied Her Entry"
-    }
-   ],
-   "visuel": {
-    "nom": "Sheikh Hasina",
-    "description": "Prime Minister of Bangladesh (1996–2001, 2009–2024)",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg",
-    "page": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
-    "type": "person"
-   },
-   "id": "2026-12-29|Ousted PM Sheikh Hasina denied entry at Bangladesh border",
-   "fr": {
-    "titre": "L'ancienne Première ministre destituée Sheikh Hasina refoulée à la frontière du Bangladesh",
-    "resume": "L'ancienne Première ministre bangladaise Sheikh Hasina a été refoulée par les garde-frontières au poste-frontière terrestre de Benapole. Des manifestations et des affrontements le long de la frontière indienne ont fait au moins sept morts.",
-    "pays": [
-     "Bangladesh",
-     "Inde"
-    ]
-   }
-  },
-  {
-   "suite": true,
-   "remplace": "2026-12-28|Malaysia's Barisan Nasional agrees to remain in unity government",
-   "emoji": "🏛️",
-   "titre": "Malaysian Cabinet reshuffled following royal intervention",
-   "resume": "Prime Minister Anwar Ibrahim announced a cabinet reshuffle after King Ibrahim ordered political status quo. BN chairman Ahmad Zahid Hamidi was removed as Deputy PM and offered a minister post.",
-   "pourquoi": "",
-   "pays": [
-    "Malaysia"
-   ],
-   "region": "South-East Asia",
-   "rubrique": "asie",
-   "liens": [
-    {
-     "source": "CNA Asie",
-     "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501",
-     "titre": "UMNO president Zahid not returning as DPM, offered role as minister in Prime Minister’s Department: Anwar"
-    },
-    {
-     "source": "Straits Times Asie",
-     "url": "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role",
-     "titre": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5",
-     "titre": "Malaysia's government to stay after king intervenes to quell political turmoil"
+     "url": "https://www.channelnewsasia.com/world/burnham-says-uk-has-not-seen-evidence-back-us-strike-cuba-6741991",
+     "titre": "Burnham says UK has not seen the evidence to back US strike on Cuba"
     }
    ],
    "visuel": null,
-   "id": "2026-12-29|Malaysian Cabinet reshuffled following royal intervention",
+   "id": "2026-12-30|Transatlantic split deepens at UN over US strikes on Cuba",
    "fr": {
-    "titre": "Remaniement ministériel en Malaisie après une intervention royale",
-    "resume": "Le Premier ministre Anwar Ibrahim a annoncé un remaniement ministériel après que le roi Ibrahim a ordonné le maintien du statu quo politique. Le président du BN, Ahmad Zahid Hamidi, a été démis de ses fonctions de vice-Premier ministre et s'est vu proposer un poste de ministre.",
+    "titre": "Frappes américaines à Cuba : la fracture transatlantique s'approfondit à l'ONU",
+    "resume": "Le Royaume-Uni et la France se sont désolidarisés de Washington lors d'une session d'urgence du Conseil de sécurité de l'ONU, refusant d'approuver les frappes américaines sur La Havane. Le secrétaire général des Nations unies, António Guterres, a qualifié l'opération militaire de violation du droit international.",
     "pays": [
-     "Malaisie"
+     "États-Unis",
+     "Cuba",
+     "Royaume-Uni",
+     "France"
     ]
    }
   },
   {
    "suite": false,
    "remplace": null,
-   "emoji": "🛩️",
-   "titre": "Bangladesh orders 20 Chengdu J-10CE fighters from China",
-   "resume": "The Bangladesh Air Force signed a $2.3 billion contract to procure 20 J-10CE multirole fighters from China. The deal marks a defeat for European Eurofighter bids.",
+   "emoji": "🚀",
+   "titre": "North Korea to activate two mobile ICBM units in January",
+   "resume": "Leader Kim Jong Un announced that two newly formed strategic missile units will enter combat readiness next month. In a policy address, he condemned US strikes on Cuba while reiterating personal rapport with Donald Trump.",
    "pourquoi": "",
    "pays": [
-    "Bangladesh",
-    "China"
+    "North Korea",
+    "United States",
+    "South Korea"
    ],
-   "region": "South Asia",
-   "rubrique": "industrie",
+   "region": "North-East Asia",
+   "rubrique": "defense_aerienne",
    "liens": [
     {
-     "source": "Asian Military Review",
-     "url": "https://www.asianmilitaryreview.com/2026/12/bangladesh-signs-on-the-dotted-line-for-j-10-fighters/",
-     "titre": "Bangladesh signs on the dotted line for J-10 fighters"
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/key-points-from-north-korean-leader-kim-jong-uns-year-end-policy-speech",
+     "titre": "Key points from North Korean leader Kim Jong Un's year-end policy speech"
     },
     {
-     "source": "Opex360",
-     "url": "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/",
-     "titre": "Le Bangladesh commande vingt avions de combat J-10CE auprès de la Chine, aux dépens de l’Eurofighter"
+     "source": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIcFlMNGVvWUhIVUJ3MFRPWDJIWDdhM0plUlUtdHBmcjdGekFhS2RLWlBGeDZwSHJjWS1LQWVfZENTVW4wUjAxVVpZMTdBLTV3aE80SFp2enZXYW1USkpINkt6aV9tcVkw?oc=5",
+     "titre": "김정은 “새 대륙간탄도미사일 부대 2곳, 내년 1월 전투태세 진입”"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CRWlTaXNLSEM4NmoxczdybUxoM2ZIZDJwZWRZVWpwR2FSNXhwRGJzOEZRZkQ5MzAzMTdjSmJuLUJhSVh1RXdXV2hYQ3RXRzljZjM1dlFSOXluSjN2VUJ0c0JQQ2YyRHM?oc=5",
+     "titre": "김정은이 꺼낸 '지하배치형 ICBM'…北, 전략핵 운용체계 재편하나"
+    },
+    {
+     "source": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5TnFZU0tTMDdCZ3ZsSnRwakJVa25kWUJ1MHRSX3N1M2ZhVzZlMHZrMlZ1Wk1YTW5jTHpUdl9uTzZlYmhLQXVEaUtvZzBsS1pkRmhyRXV2aldYem1TMnJFLVZrMjd3SEx5cjFuTjdlcHBmN3ZfQmc?oc=5",
+     "titre": "김정은 \"ICBM 전개, 내년 추가 운용...완벽한 핵태세 갱신\""
     }
    ],
    "visuel": {
-    "nom": "Chengdu J-10",
-    "description": "Chinese multi-role fighter aircraft family",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/J-10B_with_PL-10_and_PL-12.jpg/960px-J-10B_with_PL-10_and_PL-12.jpg",
-    "page": "https://en.wikipedia.org/wiki/Chengdu_J-10",
-    "type": "platform"
+    "nom": "Kim Jong Un",
+    "description": "Leader of North Korea since 2011",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+    "type": "person"
    },
-   "id": "2026-12-29|Bangladesh orders 20 Chengdu J-10CE fighters from China",
+   "id": "2026-12-30|North Korea to activate two mobile ICBM units in January",
    "fr": {
-    "titre": "Le Bangladesh commande 20 chasseurs Chengdu J-10CE à la Chine",
-    "resume": "L'armée de l'air du Bangladesh a signé un contrat de 2,3 milliards de dollars pour l'acquisition de 20 chasseurs polyvalents J-10CE auprès de la Chine. Cet accord marque un échec pour les offres européennes d'Eurofighter.",
+    "titre": "La Corée du Nord va activer deux unités mobiles de missiles ICBM en janvier",
+    "resume": "Le dirigeant Kim Jong Un a annoncé que deux unités de missiles stratégiques récemment formées passeraient au niveau d'alerte opérationnelle le mois prochain. Lors d'un discours de politique générale, il a condamné les frappes américaines contre Cuba tout en réaffirmant ses relations personnelles avec Donald Trump.",
     "pays": [
-     "Bangladesh",
-     "Chine"
+     "Corée du Nord",
+     "États-Unis",
+     "Corée du Sud"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "🤝",
+   "titre": "Russia and Ukraine agree record 1,400 prisoner exchange",
+   "resume": "Moscow and Kyiv agreed to swap 700 prisoners each on December 30 and 31. The transfer represents the largest exchange of the war ahead of an expected New Year ceasefire.",
+   "pourquoi": "",
+   "pays": [
+    "Russia",
+    "Ukraine"
+   ],
+   "region": "Russia-Ukraine",
+   "rubrique": "ukraine",
+   "liens": [
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811",
+     "titre": "Russia, Ukraine to exchange 1,400 prisoners of war on Dec 30 to 31"
+    },
+    {
+     "source": "ABC News & Headlines",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYk1FOE1sTzlqeTR0aFpwZzNMYlBURl90WDNpTjhkd2NzNE5IR2F6aHF2ajRyaU9wbWRQblFfZzFNdXpBVU8yN3ItM2xHNzZNSFNfLUlFV3hqRUZiR0NwdVNUaGxaNG4wcW5fX2dZX2NqbU1RNV9SVGR6QXlFcXFsNXdZWTZsWkNkLUE?oc=5",
+     "titre": "Russia and Ukraine to hold prisoner swap as New Year truce approaches"
+    },
+    {
+     "source": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUh1ZDRIZEVHWlVLU0FJRXBRVmhoWklPbEJfbFh4RVptN2FUdEdfSTJHWWp0blBadkY4R1JFOXoyQVBCMFpiQVVoS293amZ1ZE1sZzBnbDFUSWZabk5GaVN1NzRXVS11WDN6RkxwUlJldzBZeWNRSVYzNGpGeGhadVhkdE5Ob1g4MmVkZFRrMHlxMUZvSUhiN1ZFdEFHSDRuYVFreUZtT04tSnp5V3BYa2ZTOFRLYXlJLUZHeUp2NS1GUVdLZHBsTWJnMDNzZl9CVzNIatIB1AFBVV95cUxPMUdXR2hqUXE1cTk2N0d1aGtwU0gxYUltWWpnVzVrb3pESktxV282dUdEQ0dMSncteVFQV3h0VEo5UG5iV1JKQ0l5M0JGWHJZZEtvOUVpN2J0VHh2Mk4xRGx3TWJISHRBdmJOaDM2dVp6SUdxSWRCa0xIZmliY0VLc3hVa2sxeUhpRXg0di1aRWFvM0lvTFE4VlFGaUdWQmt0bnpnZFZyQkJWc3ctUG9EWXhCWDFsRml0c2R4ejM0TF83MzhjSUIwUHo5ZkRiY1lmNEJtMQ?oc=5",
+     "titre": "Russia and Ukraine to swap POWs as Kyiv warns of missile strike before ceasefire"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5",
+     "titre": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-30|Russia and Ukraine agree record 1,400 prisoner exchange",
+   "fr": {
+    "titre": "La Russie et l'Ukraine s'accordent sur un échange record de 1 400 prisonniers",
+    "resume": "Moscou et Kiev ont convenu d'échanger 700 prisonniers chacun les 30 et 31 décembre. Il s'agit du plus grand transfert de détenus depuis le début de la guerre, en amont d'un cessez-le-feu attendu pour le Nouvel An.",
+    "pays": [
+     "Russie",
+     "Ukraine"
+    ]
+   }
+  },
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "💻",
+   "titre": "Google confirms cutting-edge Gemini AI models breached",
+   "resume": "Google disclosed that hackers stole underlying code for two Gemini artificial intelligence models during a Christmas cyber-attack. The intruder compromised an employee credential to access an internal cloud testing environment.",
+   "pourquoi": "",
+   "pays": [
+    "United States"
+   ],
+   "region": "Americas",
+   "rubrique": "tech",
+   "liens": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "titre": "Google says cutting-edge AI code stolen in Christmas hack"
+    },
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/",
+     "titre": "Google says hacker stole code of two Gemini AI models in data breach"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-30|Google confirms cutting-edge Gemini AI models breached",
+   "fr": {
+    "titre": "Google confirme le piratage de ses modèles d'IA de pointe Gemini",
+    "resume": "Google a révélé que des pirates informatiques avaient dérobé le code source de deux modèles d'intelligence artificielle Gemini lors d'une cyberattaque perpétrée à Noël. L'intrus a compromis les identifiants d'un employé pour accéder à un environnement interne de test dans le cloud.",
+    "pays": [
+     "États-Unis"
     ]
    }
   }
@@ -254,38 +201,33 @@
    "titre": "Airbus News",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "✈️",
-     "titre": "Airbus highlights UK apprenticeships and CAC 40 performance",
-     "resume": "Airbus expanded its UK apprenticeship programmes to enhance workforce security. The company also featured among the top industrial drivers supporting France's CAC 40 index.",
+     "suite": true,
+     "remplace": "2026-12-29|Airbus highlights UK apprenticeships and CAC 40 performance",
+     "emoji": "💰",
+     "titre": "Airbus completes initial €600 million share buyback tranche",
+     "resume": "Airbus has finalised the first tranche of its share buyback programme, repurchasing shares worth €600 million. The programme supports employee share ownership schemes and capital reduction plans.",
      "pourquoi": "",
      "pays": [
       "France",
-      "United Kingdom"
+      "Netherlands"
      ],
      "region": "Europe",
      "rubrique": "airbus",
      "liens": [
       {
-       "source": "Le Figaro",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRHdRRFJ3dzlmWS1rTHlJMU5nQ0VNUnAtbzhWNnNsT3ZqTk1CY2I0SzZ0dTZESmZpbUJNMl9ZV1pVSHdJNEw0Nk1uU1djZDRzOTFKTFdhQWRGOEdtRldDcTExekMwSDhvT0FraW54aEtzYktPNVhURDc1Nk5mUXFtRmR5UnFURkpucGdOQXkzQWVtZjJfd25iU0dnWEpickdvODN1Vy04cVI1bW9IaEVnY25LVDJLQmE1dlkwOW5nZXVNUms?oc=5",
-       "titre": "CAC 40 : TotalEnergies, Airbus… Le retour en force des champions industriels en 2026"
-      },
-      {
-       "source": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kN21SZW0yRU5XSHlMMVNQZ2Q5cUU2MlozdXI5M3BhbkE1TXVEenVRbXlYa2YxNWE2YTRxM0xsaFdvLVhfQ05EUGl3RG13cHg2Z0FJb2gtWEk?oc=5",
-       "titre": "Airbus apprenticeships giving young people 'security'"
+       "source": "Investir Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMDFYd1pjdDU5aTdFZVZjVTZMS1Q3V3BOcld3bldUakFJLUpoQmZqNEVGanRzdzdKTk0zQldEY2c3THZoMHBHNkJPZHdFZ2tLX2xBMGVLQzRvMzVLOERXcGI4OTgySFRKWWw3c0E5Wnpra0dxQ0FFT1dHMU00OFVwVzdETnRIdFBVNzJCb3ZtVElKbVlDN3pCY1RYU3FUbHB1TEZUbUZFSzBzdnVCYWYzLWlaQjg4QjJPeWNidkZDQktUZVV1blF5dEV3QnF4NE9Ja2c0LVUyZFNjXy11QWZfbkpFSkgyWEY2aWZCaHltVFhSVms3WXBqQzhxRQ?oc=5",
+       "titre": "Airbus boucle la première tranche de son programme de rachat d'actions pour 600 millions d'euros"
       }
      ],
      "visuel": null,
-     "id": "2026-12-29|Airbus highlights UK apprenticeships and CAC 40 performance",
+     "id": "2026-12-30|Airbus completes initial €600 million share buyback tranche",
      "fr": {
-      "titre": "Airbus met en avant ses programmes d'apprentissage au Royaume-Uni et ses performances au CAC 40",
-      "resume": "Airbus a élargi ses programmes d'apprentissage au Royaume-Uni afin de renforcer la pérennité de ses effectifs. Le groupe s'est également hissé parmi les principaux moteurs industriels soutenant l'indice CAC 40 en France.",
+      "titre": "Airbus finalise une première tranche de rachat d'actions de 600 millions d'euros",
+      "resume": "Airbus a achevé la première tranche de son programme de rachat d'actions, pour un montant de 600 millions d'euros. Cette opération soutient les plans d'actionnariat salarié ainsi que les projets de réduction de capital.",
       "pays": [
        "France",
-       "Royaume-Uni"
+       "Pays-Bas"
       ]
      }
     }
@@ -296,38 +238,48 @@
    "titre": "World",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-26|Sudanese forces and RSF clash along Ethiopian border",
+     "suite": false,
+     "remplace": null,
      "emoji": "⚠️",
-     "titre": "Sudan accuses Ethiopia of backing cross-border RSF raids",
-     "resume": "Tensions escalated along the border as Sudan declared Ethiopia an aggressor state over alleged support for RSF militia attacks. Thousands of civilians fled fighting near the frontier.",
+     "titre": "Trump cited Israeli intelligence in justifying Cuba air strikes",
+     "resume": "US President Donald Trump was briefed on Israeli intelligence alleging Iranian drone deliveries to Cuba prior to ordering air strikes on Havana. Independent experts and lawmakers continue to question whether Cuba possessed operational strike capabilities.",
      "pourquoi": "",
      "pays": [
-      "Sudan",
-      "Ethiopia"
+      "United States",
+      "Cuba",
+      "Israel",
+      "Iran"
      ],
-     "region": "Africa",
+     "region": "Americas",
      "rubrique": "monde",
      "liens": [
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-       "titre": "Thousands flee Sudan border fighting as Ethiopia tensions rise"
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/",
+       "titre": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say"
       },
       {
-       "source": "Le Monde International",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
-       "titre": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale"
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/exclusive-trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat",
+       "titre": "Exclusive-Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-29|Sudan accuses Ethiopia of backing cross-border RSF raids",
+     "visuel": {
+      "nom": "Donald Trump",
+      "description": "President of the United States (2017–2021; since 2025)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "type": "person"
+     },
+     "id": "2026-12-30|Trump cited Israeli intelligence in justifying Cuba air strikes",
      "fr": {
-      "titre": "Le Soudan accuse l'Éthiopie de soutenir des raids transfrontaliers des FSR",
-      "resume": "Les tensions ont monté d'un cran le long de la frontière, le Soudan ayant qualifié l'Éthiopie d'État agresseur en raison d'un soutien présumé aux attaques de la milice des FSR. Des milliers de civils ont fui les combats près de la frontière.",
+      "titre": "Trump invoque le renseignement israélien pour justifier les frappes aériennes sur Cuba",
+      "resume": "Le président américain Donald Trump a été informé de renseignements israéliens faisant état de livraisons de drones iraniens à Cuba avant d'ordonner des frappes aériennes sur La Havane. Des experts indépendants et des parlementaires continuent de s'interroger sur la réalité des capacités de frappe opérationnelles de Cuba.",
       "pays": [
-       "Soudan",
-       "Éthiopie"
+       "États-Unis",
+       "Cuba",
+       "Israël",
+       "Iran"
       ]
      }
     }
@@ -338,115 +290,11 @@
    "titre": "APAC",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "💬",
-     "titre": "Trump remarks describing Taiwan as part of China trigger backlash",
-     "resume": "US President Donald Trump sparked concern by characterising Taiwan as part of China during discussions on chip exports. Authorities in Taipei rejected the statement, reaffirming Taiwan's sovereignty.",
-     "pourquoi": "",
-     "pays": [
-      "Taiwan",
-      "United States",
-      "China"
-     ],
-     "region": "North-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/east-asia/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift",
-       "titre": "Trump’s Taiwan remarks raise concerns over US policy shift"
-      },
-      {
-       "source": "조선일보",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjlSelJIUFhhekVwUkVsRFNneUM4d1pUNXFTZ0IyN2Y3YTFybmw1d0RmOGtXUkRnUnN4NXlDRTZYaDI1WmZSR01VM294SlNIbkx1bGpUS0pNeGt6RWRna0lWTFhTSEx3RGMtM2xYRHlaS1NpVFdmOFVlQ25YcnpxcGRPcGE?oc=5",
-       "titre": "Trump Touches Alliance Red Lines With Taiwan Remarks"
-      },
-      {
-       "source": "RFI Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-ta%C3%AFwan-vives-inqui%C3%A9tudes-apr%C3%A8s-que-donald-trump-a-d%C3%A9sign%C3%A9-l-%C3%AEle-comme-faisant-partie-de-la-chine",
-       "titre": "Taïwan: vives inquiétudes après que Donald Trump a désigné l'île comme faisant partie de la Chine"
-      },
-      {
-       "source": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVN0UjE5aGptX3lmV1JlU0dkSW5pWVZQNGQtMXp5UVR1ei0yY1pub0d3NzlobnJUMmV0VFR6cVE4VU91VkVQYVNObFl2Um9tNHl0eFp6QWFXZWZRd29KejdHMDlZWUIwTFJ4cGtkeVJ3OWl3YTNXcGExd3RvVjBXZUI1b3RyM0hadlI4a0c1ZWlDVDVkTjdydG9UNWpSVTZVeXc?oc=5",
-       "titre": "Trump calls Taiwan part of China and is met with pushback by the island"
-      }
-     ],
-     "visuel": {
-      "nom": "Donald Trump",
-      "description": "President of the United States (2017–2021; since 2025)",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Donald_Trump",
-      "type": "person"
-     },
-     "id": "2026-12-29|Trump remarks describing Taiwan as part of China trigger backlash",
-     "fr": {
-      "titre": "Les propos de Trump qualifiant Taïwan de partie intégrante de la Chine provoquent de vives réactions",
-      "resume": "Le président américain Donald Trump a suscité l'inquiétude en qualifiant Taïwan de partie intégrante de la Chine lors de discussions sur les exportations de puces. Les autorités de Taipei ont rejeté cette déclaration, réaffirmant la souveraineté de Taïwan.",
-      "pays": [
-       "Taïwan",
-       "États-Unis",
-       "Chine"
-      ]
-     }
-    },
-    {
      "suite": true,
-     "remplace": "2026-12-27|North Korea removes unification references from state broadcasts",
-     "emoji": "📜",
-     "titre": "North Korea formally reverses position on unified state",
-     "resume": "Kim Jong-un led an oath to North Korea's updated constitution, officially abandoning its 34-year unified state stance. Pyongyang cited enhanced nuclear deterrence and new operational units.",
-     "pourquoi": "",
-     "pays": [
-      "North Korea"
-     ],
-     "region": "North-East Asia",
-     "rubrique": "asie",
-     "liens": [
-      {
-       "source": "Yonhap (Corée du Nord)",
-       "url": "https://en.yna.co.kr/view/AEN20261229001351315",
-       "titre": "(LEAD) N. Korea touts regional development campaign as year-end parliamentary session nears"
-      },
-      {
-       "source": "뉴스1",
-       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRMG9LaUlvY1d3QXRyTTRUa3YyWHBERUZ5QlhYYjFNaHN4Y3hsMm5kdXhsSE4ya3pvTnhTcEx4OHljOUdNMzhYM0R5c0lLTG9OZ21mdjZfX28?oc=5",
-       "titre": "North Korea, Which Said 'Certainly Not Two States,' Reverses Its 'One Joseon' Position After 34 Years"
-      },
-      {
-       "source": "The Diplomat",
-       "url": "https://thediplomat.com/2026/12/kim-says-north-korea-has-strengthened-its-nuclear-posture/",
-       "titre": "Kim Says North Korea Has Strengthened Its Nuclear Posture"
-      },
-      {
-       "source": "Korea JoongAng Daily",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeEhuNzlZYVFZSTA2VnZrd1VESzRvUTBGYzZzZG1jeFJTUDZVMVhIRFB5aWJzNFFKMS1QMWlsaGV4aVRvZGVJM3M1a2tVMHhLX19Uc1UtQnZPOGpfSTZPNFViaGZGUm12azZ5MUdzZGkyeGVubHhEWHRVZG5JT1ZBVE9GVHExY042eF9qMnJZMlQ4SkFPNVBwRGc3aUhET21xeG4wZXFqS1dUMG1RTnA2akwwUXg4QQ?oc=5",
-       "titre": "Kim Jong-un leads oath to defend North Korea’s updated constitution"
-      }
-     ],
-     "visuel": {
-      "nom": "Kim Jong Un",
-      "description": "Leader of North Korea since 2011",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg",
-      "page": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
-      "type": "person"
-     },
-     "id": "2026-12-29|North Korea formally reverses position on unified state",
-     "fr": {
-      "titre": "La Corée du Nord renonce officiellement à l'objectif d'un État unifié",
-      "resume": "Kim Jong-un a présidé la prestation de serment relative à la constitution révisée de la Corée du Nord, abandonnant officiellement sa doctrine d'État unifié vieille de 34 ans. Pyongyang a invoqué le renforcement de sa dissuasion nucléaire et la création de nouvelles unités opérationnelles.",
-      "pays": [
-       "Corée du Nord"
-      ]
-     }
-    },
-    {
-     "suite": true,
-     "remplace": "2026-12-28|Singapore agencies warn of overseas breaches using agentic AI tools",
+     "remplace": "2026-12-29|Singapore healthcare and wealth providers hit by data breaches",
      "emoji": "🇸🇬",
-     "titre": "Singapore healthcare and wealth providers hit by data breaches",
-     "resume": "Mount Alvernia Hospital reported potential access to 12,300 patient records, while Endowus suffered data theft via a third-party vendor. Singapore cybersecurity teams face growing workloads amid rising threats.",
+     "titre": "Singapore Pools hit by major data breach affecting 494,000 users",
+     "resume": "Singapore Pools confirmed unauthorised access to personal data including identity numbers and addresses for 494,000 customers. Concurrently, Action for AIDS Singapore received extortion demands after sensitive patient test results were compromised.",
      "pourquoi": "",
      "pays": [
       "Singapore"
@@ -456,22 +304,152 @@
      "liens": [
       {
        "source": "Straits Times Singapour",
-       "url": "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor",
-       "titre": "Endowus hit by data breach after security incident involving third-party vendor"
+       "url": "https://www.straitstimes.com/singapore/talk-to-your-loved-ones-about-scams-amid-surge-in-data-breaches-tan-kiat-how",
+       "titre": "Talk to your loved ones about scams amid surge in data breaches: Tan Kiat How"
       },
       {
        "source": "CNA Singapour",
-       "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
-       "titre": "Endowus customer data downloaded without authorisation in third-party security breach"
+       "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+       "titre": "About 494,000 Singapore Pools users’ data compromised in cybersecurity incident"
       }
      ],
      "visuel": null,
-     "id": "2026-12-29|Singapore healthcare and wealth providers hit by data breaches",
+     "id": "2026-12-30|Singapore Pools hit by major data breach affecting 494,000 users",
      "fr": {
-      "titre": "Des prestataires de santé et de gestion de patrimoine touchés par des violations de données à Singapour",
-      "resume": "L'hôpital Mount Alvernia a fait part d'un accès potentiel aux dossiers de 12 300 patients, tandis qu'Endowus a subi un vol de données via un prestataire tiers. Les équipes de cybersécurité de Singapour font face à une charge de travail accrue face à la montée des menaces.",
+      "titre": "Singapore Pools visé par une fuite de données majeure touchant 494 000 utilisateurs",
+      "resume": "Singapore Pools a confirmé un accès non autorisé à des données personnelles, notamment les numéros d'identité et les adresses de 494 000 clients. Dans le même temps, Action for AIDS Singapore a fait l'objet de tentatives de rançonnage après la compromission de résultats médicaux confidentiels.",
       "pays": [
        "Singapour"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🇸🇬",
+     "titre": "Singapore opposes use of force following US strikes on Cuba",
+     "resume": "The Ministry of Foreign Affairs expressed deep concern over US military action in Cuba, reiterating opposition to the threat or use of force under the UN Charter. Singapore confirmed no registered citizens were harmed.",
+     "pourquoi": "",
+     "pays": [
+      "Singapore",
+      "United States",
+      "Cuba"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "CNA Singapour",
+       "url": "https://www.channelnewsasia.com/singapore/cuba-mfa-us-strike-travel-advisory-6741176",
+       "titre": "Singapore 'deeply concerned' by US military strikes on Cuba, urges restraint"
+      },
+      {
+       "source": "Straits Times Singapour",
+       "url": "https://www.straitstimes.com/singapore/singapore-opposes-threat-use-of-force-against-any-state-following-us-strikes-on-cuba-mfa",
+       "titre": "Singapore opposes threat or use of force against any state, MFA says following US strikes on Cuba"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-30|Singapore opposes use of force following US strikes on Cuba",
+     "fr": {
+      "titre": "Singapour s'oppose à l'usage de la force après les frappes américaines à Cuba",
+      "resume": "Le ministère des Affaires étrangères a exprimé sa vive préoccupation après l'action militaire américaine à Cuba, rappelant son opposition à la menace ou à l'emploi de la force conformément à la Charte de l'ONU. Singapour a confirmé qu'aucun de ses ressortissants enregistrés n'avait été touché.",
+      "pays": [
+       "Singapour",
+       "États-Unis",
+       "Cuba"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-29|Ousted PM Sheikh Hasina denied entry at Bangladesh border",
+     "emoji": "⚠️",
+     "titre": "Bangladesh protests Indian role in Hasina border return bid",
+     "resume": "Clashes over ousted leader Sheikh Hasina's aborted border return left 17 dead, prompting Dhaka to accuse New Delhi of orchestrating the provocation. India rejected the accusations as bilateral tensions deteriorated further.",
+     "pourquoi": "",
+     "pays": [
+      "Bangladesh",
+      "India"
+     ],
+     "region": "South Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+       "titre": "Bangladesh lashes out at India over ex-leader’s return bid"
+      },
+      {
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-la-venue-de-sheikh-hasina-%C3%A0-sa-fronti%C3%A8re-new-delhi-d%C3%A9ment",
+       "titre": "Le Bangladesh accuse l'Inde d'avoir facilité la venue de Sheikh Hasina à sa frontière, New Delhi dément"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/south-asia/india-rejects-bangladesh-criticism-over-hasinas-border-appearance",
+       "titre": "India rejects Bangladesh criticism over Hasina’s border appearance"
+      },
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/bangladesh-unrest-17-deaths-sheikh-hasina-arrests-6741456",
+       "titre": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricket captain among those arrested"
+      }
+     ],
+     "visuel": {
+      "nom": "Sheikh Hasina",
+      "description": "Prime Minister of Bangladesh (1996–2001, 2009–2024)",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+      "type": "person"
+     },
+     "id": "2026-12-30|Bangladesh protests Indian role in Hasina border return bid",
+     "fr": {
+      "titre": "Le Bangladesh dénonce le rôle de l'Inde dans la tentative de retour de Hasina à la frontière",
+      "resume": "Des affrontements entourant la tentative avortée de retour à la frontière de l'ancienne dirigeante déchue Sheikh Hasina ont fait 17 morts, conduisant Dacca à accuser New Delhi d'avoir orchestré cette provocation. L'Inde a rejeté ces allégations alors que les tensions bilatérales s'aggravent.",
+      "pays": [
+       "Bangladesh",
+       "Inde"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-29|Malaysian Cabinet reshuffled following royal intervention",
+     "emoji": "🤝",
+     "titre": "Anwar cements control as Zahid denied Deputy PM return",
+     "resume": "Prime Minister Anwar Ibrahim announced UMNO chief Ahmad Zahid Hamidi will not return as Deputy Prime Minister, offering him a ministerial post instead. The manoeuvre consolidates Anwar's authority over the governing coalition.",
+     "pourquoi": "",
+     "pays": [
+      "Malaysia"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/se-asia/the-kings-gambit-advantage-anwar-after-agong-mediates-battle-with-umno",
+       "titre": "The King’s Gambit: Advantage Anwar after Agong mediates battle with UMNO"
+      },
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/commentary/malaysia-umno-crisis-zahid-failed-gambit-anwar-6739936",
+       "titre": "Commentary: Zahid’s failed gambit is becoming UMNO’s crisis"
+      }
+     ],
+     "visuel": {
+      "nom": "Anwar Ibrahim",
+      "description": "Prime Minister of Malaysia since 2022",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Anwar_Ibrahim_in_June_2026.jpg",
+      "page": "https://en.wikipedia.org/wiki/Anwar_Ibrahim",
+      "type": "person"
+     },
+     "id": "2026-12-30|Anwar cements control as Zahid denied Deputy PM return",
+     "fr": {
+      "titre": "Anwar renforce son autorité en refusant le poste de vice-Premier ministre à Zahid",
+      "resume": "Le Premier ministre Anwar Ibrahim a annoncé que le chef de l'UMNO, Ahmad Zahid Hamidi, ne réintégrerait pas son poste de vice-Premier ministre, lui proposant à la place un portefeuille ministériel. Cette manœuvre permet à Anwar de consolider son autorité sur la coalition gouvernementale.",
+      "pays": [
+       "Malaisie"
       ]
      }
     }
@@ -485,87 +463,39 @@
      "suite": false,
      "remplace": null,
      "emoji": "🗳️",
-     "titre": "Thai Supreme Court suspends 25 senators over vote manipulation",
-     "resume": "Thailand's Supreme Court suspended 25 senators following Election Commission claims of vote-rigging in the 2024 elections. The decision affects nearly a third of the upper house.",
+     "titre": "Spanish parliament schedules Feijoo investiture for January 12-13",
+     "resume": "Spain's parliament will debate the investiture of conservative leader Alberto Nunez Feijoo on January 12-13. Feijoo's bid for the premiership relies on support from the far-right Vox party.",
      "pourquoi": "",
      "pays": [
-      "Thailand"
-     ],
-     "region": "South-East Asia",
-     "rubrique": "elections",
-     "liens": [
-      {
-       "source": "CNA Asie",
-       "url": "https://www.channelnewsasia.com/asia/thai-court-suspends-senators-vote-manipulation-case-6740516",
-       "titre": "Thai court suspends 25 senators in vote manipulation case"
-      },
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-       "titre": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case"
-      },
-      {
-       "source": "The Washington Post",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTjZUVEdXWXNOZURzNm5wM1FwVm5JdUhRd09XTFJ4TUc3VEhKLWNuajBKbGNpM0Q2eEpxWUE3aGlHc3BSVVRjZS1XSi1JQVZyX2F4c3JXdEZWbHNWTDJ0WFBpbnA2SXZudHJHN1ExWV9teURpVWhzMlctMnFhb2hSeVhmaHN5cXV6X29XZE5kODQzTjZjV0I0SEhrWi1zbTJCS2VFdU9tRmJXbzlVdy1JVE5RRVpsQ3hfWUhfdnl4cjVxaDg3UVliRWlYMUJEY2hCUUNWQjVOQ2pKZw?oc=5",
-       "titre": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election"
-      },
-      {
-       "source": "Straits Times Asie",
-       "url": "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
-       "titre": "Thai court suspends 25 senators accused of vote rigging"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-29|Thai Supreme Court suspends 25 senators over vote manipulation",
-     "fr": {
-      "titre": "La Cour suprême thaïlandaise suspend 25 sénateurs pour manipulation du scrutin",
-      "resume": "La Cour suprême thaïlandaise a suspendu 25 sénateurs à la suite des accusations de fraudes électorales formulées par la Commission électorale lors des élections de 2024. Cette décision frappe près d'un tiers de la chambre haute.",
-      "pays": [
-       "Thaïlande"
-      ]
-     }
-    },
-    {
-     "suite": true,
-     "remplace": "2026-12-28|Student-backed Radomir Saicic secures landslide Serbian presidential victory",
-     "emoji": "🗳️",
-     "titre": "Student candidate Radomir Saicic confirmed winner in Serbia",
-     "resume": "Official results confirmed chemistry professor Radomir Saicic won the Serbian presidency with over 83% of votes. The victory represents a major milestone for the Student List movement.",
-     "pourquoi": "",
-     "pays": [
-      "Serbia"
+      "Spain"
      ],
      "region": "Europe",
      "rubrique": "elections",
      "liens": [
       {
-       "source": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkQzZW1wQ3ZtNlRqQjRCRjFyS3F3WG1veVpOMFU1Znh6M19UdzRCRWxOakROZWpja1ppY2h5dTZxdlFTNVJiNG9DTWd0ekVnZTNQZDVnXzlKM2RTREZpLS11Wmx1TGRWMW9TQll4NWZ2NHpNa01ia3lvamlSeHhfbGVSNml4ejNXSXFRQTRCbUZsV2FZRWt1RGxsTVZ1a1JuMnpFUlpB?oc=5",
-       "titre": "Serbia’s student movement faces ideological reckoning after presidential election"
+       "source": "CNA Monde",
+       "url": "https://www.channelnewsasia.com/world/spanish-mps-debate-voting-in-new-right-wing-pm-jan-12-13-6741916",
+       "titre": "Spanish MPs to debate voting in new right-wing PM on Jan 12-13"
       },
       {
-       "source": "DW.com",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZm5pdUhOR0VScHliU2djenpQdDNkUmdPWFNhNVlqTHFWNEwyd2xtNTU1ZU5sdWU0VTRiVmpDMlJobXktSGdZb1lWSUEzaGtZTWFvSXRqc2JDdXgtbFA5Rjh1X2NKeHlhcVR3ZG5tQjlEZk9tM29JbVZlZVg3d0Fzb2ZuajBNUm1iYlk3WkdTN1p4Q3hvUTU2MF9BWHdZaHdiQm9J?oc=5",
-       "titre": "What Radomir Saicic's election win means for Serbia's Student List"
-      },
-      {
-       "source": "The Straits Times",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcGNWRG9RM0plMHZVTldwOWh1XzZtbkdUcVBlLWVGcnRpYTVfVV9UZlU4bEVMUTVBRl8xcUMzYWg3RGxVU0Y4RGJ5eXQ5aDlCNU5PdEYxcUV6RllYMV9jaDBZWElXV2xsVERqZ2d2TjNTZ0RfWjhGa0pIaDBfVjBQeFZvX21HOGdISnJpcmxENUZaQ1Z2ZnQzVkVITzBJVnJnQ1I3M1JDRTJSZG10LUJKTUowQTlBdmVqeXNVTzBVMDhraVdpdnZiOWgzTGVia3JpTGg3TGlSb3YxSmZFUVE?oc=5",
-       "titre": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy"
-      },
-      {
-       "source": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
-       "titre": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election"
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html",
+       "titre": "Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement"
       }
      ],
-     "visuel": null,
-     "id": "2026-12-29|Student candidate Radomir Saicic confirmed winner in Serbia",
+     "visuel": {
+      "nom": "Alberto Núñez Feijóo",
+      "description": "Spanish politician (born 1961)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/960px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg",
+      "page": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o",
+      "type": "person"
+     },
+     "id": "2026-12-30|Spanish parliament schedules Feijoo investiture for January 12-13",
      "fr": {
-      "titre": "Le candidat issu du mouvement étudiant Radomir Saicic confirmé vainqueur en Serbie",
-      "resume": "Les résultats officiels ont confirmé la victoire du professeur de chimie Radomir Saicic à la présidence serbe avec plus de 83 % des voix. Ce succès constitue un jalon majeur pour le mouvement de la Liste étudiante.",
+      "titre": "Le Parlement espagnol fixe le vote d'investiture de Feijóo aux 12 et 13 janvier",
+      "resume": "Le Parlement espagnol débattra de l'investiture du dirigeant conservateur Alberto Núñez Feijóo les 12 et 13 janvier. Les chances de Feijóo d'accéder à la présidence du gouvernement dépendent du soutien du parti d'extrême droite Vox.",
       "pays": [
-       "Serbie"
+       "Espagne"
       ]
      }
     }
@@ -576,73 +506,79 @@
    "titre": "Air & Missile Defence",
    "items": [
     {
-     "suite": false,
-     "remplace": null,
-     "emoji": "🚀",
-     "titre": "Australia purchases 200 Tomahawk cruise missiles from Raytheon",
-     "resume": "Australia announced a contract to purchase over 200 Raytheon Tomahawk cruise missiles with a range of 2,500 km. The weapons will bolster long-range naval strike capabilities.",
-     "pourquoi": "",
-     "pays": [
-      "Australia",
-      "United States"
-     ],
-     "region": "Oceania",
-     "rubrique": "defense_aerienne",
-     "liens": [
-      {
-       "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZTh0b0o1QWZoYmpuaWk4T2JqdzJNREJjckZReW40cS00UnBQcFhCU2NXRjFkZkRzUEhhM1JxSzZoXzNWdHZTQlhCSUwtX0N0RE9oRlZsN3haQmJhaDU2YnVFbUNhb1o2TllzT3V6ZFk0SzRMaHR5b0l5WXlHeG1PT1lTcTE2SkRjeWVpNHRtYVU1azZ0Vnh5WXZqX09zX0dtXzQ2Rm11NHEzbXBDaUlZMElzMUNFNHg3bDBzNTYwV09pS1VDNjNRQ1hZbXBodw?oc=5",
-       "titre": "Australia says it will buy more than 200 Raytheon Tomahawk cruise missiles with a range of up to 2,500 km"
-      }
-     ],
-     "visuel": {
-      "nom": "Tomahawk missile",
-      "description": "American long-range, subsonic cruise missile",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tomahawk_Block_IV_cruise_missile_-crop.jpg/960px-Tomahawk_Block_IV_cruise_missile_-crop.jpg",
-      "page": "https://en.wikipedia.org/wiki/Tomahawk_missile",
-      "type": "platform"
-     },
-     "id": "2026-12-29|Australia purchases 200 Tomahawk cruise missiles from Raytheon",
-     "fr": {
-      "titre": "L'Australie acquiert 200 missiles de croisière Tomahawk auprès de Raytheon",
-      "resume": "L'Australie a annoncé la signature d'un contrat pour l'achat de plus de 200 missiles de croisière Raytheon Tomahawk d'une portée de 2 500 km. Ces armes renforceront ses capacités de frappe navale à longue portée.",
-      "pays": [
-       "Australie",
-       "États-Unis"
-      ]
-     }
-    },
-    {
      "suite": true,
-     "remplace": "2026-12-28|UK restricts airspace over 155 defence and military sites against drones",
+     "remplace": "2026-12-29|Putin apologises for Russian missile incursion into Finland",
      "emoji": "🛡️",
-     "titre": "Bavaria drafts law allowing arms plants to shoot down drones",
-     "resume": "The German state of Bavaria drafted legislation enabling strategic defence plants to directly shoot down unauthorized drones. The law aims to counter recurring aerial reconnaissance over military sites.",
+     "titre": "Finland orders €75 million counter-drone radar network",
+     "resume": "Helsinki approved the procurement of an €75 million anti-drone radar surveillance system following a Russian cruise missile incursion into its airspace. The sensors will strengthen low-altitude detection along Finland's eastern frontier.",
      "pourquoi": "",
      "pays": [
-      "Germany"
+      "Finland",
+      "Russia"
      ],
      "region": "Europe",
      "rubrique": "defense_aerienne",
      "liens": [
       {
-       "source": "Opex360",
-       "url": "https://www.opex360.com/2026/12/28/allemagne-la-baviere-veut-autoriser-les-entreprises-strategiques-a-abattre-les-drones-indesirables/",
-       "titre": "Allemagne : La Bavière veut autoriser les entreprises «stratégiques» à abattre les drones indésirables"
+       "source": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkhha05OMUVobzlTZW9xelF0VThnRk0yd0pnam5XazJPaEo1SHF6QlhIWnhFb29PdFlESWFxNkpjN2c3bmktYW5ZcXhlSmdwX1hSVTdxXzlDdGh0RVh5UGR0UF9uelZXNTVKSVE5MF80UXNNTkRnck8zVExRV2hUVjl0XzZKeUtYQ0hqekN5OXhjSmduRHhFeXAxTnhlbmhVX29ROTFKNXLSAa4BQVVfeXFMT3pTbFpZbGpxZkF2cDVDLXlOTXhFS0hzZEVKYVlERUJqaGllR1lha2RRWnlqMk83dUV6Z085RUlMUFppdF9qN3NRQ01RRG9ZUWNpOUhNR0dvRUU0TDE3NFpfbGJqQmlrSVdmOTZScTBYTG5qX0VPMktNTnNKalEwQWZzTEdlOGhtRXl2VU1rckwtYnoxYkU5ZDdEVDB3VWJVa1VKaGIyVFhMNS1ta2pR?oc=5",
+       "titre": "Finland boosts air defences after shooting down Russian missile"
       },
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNDFMaDMtSmFwdENOOUFIRDB5eFJ3amhKX29XNzZrcm9nT1NMM0RDSGU4NnJYYXF4Zy1HNUxKU19zM0dEaXNlSDZQT0l6RnBsbW94NlVLSkN4emF1dDF6SnNISHJIejRYeDVXd25lREVGLWZsSEFoSF81eGZxeTgtdHZjNWcycFY1V19FUUhZdWxPUGtfMEh3azlkN1RMWGlVUkZ3M1pYYkhKV2lRN0l2eUE1TU8yYU0?oc=5",
-       "titre": "German State of Bavaria Drafts Law Letting Arms Plants Down Drones Themselves"
+       "source": "Aviation Week",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmFtODh6SXZyWkpqRlVnN2tRQXE4RTg1dlozeGtzYl8xdXZUbXJQZFRtcUVyVmpPLVlVQTVkenZYZENuTUFLalBVTF9Nc05zVWdJU3pfcEljOWp4bGxNc1pVM2tWQkw2QW9hb3FudFdWdDBnekdLLUNTS2p2Y1ZRb2VhU25haFdfMFNuSERyZnpUNXQyYktTMDNxVV9YM3Z6X214dGl3eXlIOGNtSnFsVjNPX0VCZw?oc=5",
+       "titre": "Finland To Acquire Counter-UAS Radars After Missile Incursion"
+      },
+      {
+       "source": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52YUtQYVlrN1JFSmR1UXBKVlIwTm5VcnVrTGhhZUd5eUU1UURrcTNGS0VSTndfcWlsXzQzSVZHLWJ0anVwbkFQSHd5Sk83b3QtT1FZ?oc=5",
+       "titre": "러 미사일 영공 침범 뒤…핀란드, 1100억원대 드론 탐지 레이더 도입"
+      },
+      {
+       "source": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FTkhWUmFPazFOZS1nNFIwNW9adFRDcm03NWN3TlJzZEQ0Q01ObnNnWHBvb0NhMTlGVTNMTDZkenR6dE9YQUdtd3BOTW1wRHZhenAyTU9FTEhZUWfSAWBBVV95cUxOQzJsem5lNHE0bXhqMVlmZDBCN2VUWldIc1BKd2J1Y3lLOVJmamM2aHZiMGVsOVZFQXV6aFNFVUI0SE1yYjFaQ1I5VFBsSmZ0R0tfaEVFUGdMQ0JweWxTVm0?oc=5",
+       "titre": "러 미사일에 놀란 핀란드, 1천100억원대 대드론 레이더망 도입"
       }
      ],
      "visuel": null,
-     "id": "2026-12-29|Bavaria drafts law allowing arms plants to shoot down drones",
+     "id": "2026-12-30|Finland orders €75 million counter-drone radar network",
      "fr": {
-      "titre": "La Bavière prépare une loi autorisant les usines d'armement à abattre les drones",
-      "resume": "Le Land allemand de Bavière a préparé un projet de loi permettant aux usines de défense stratégiques d'abattre directement les drones non autorisés. Le texte vise à contrer les reconnaissances aériennes répétées au-dessus des sites militaires.",
+      "titre": "La Finlande commande un réseau radar antidrone de 75 millions d'euros",
+      "resume": "Helsinki a approuvé l'acquisition d'un système de surveillance radar antidrone de 75 millions d'euros à la suite de l'incursion d'un missile de croisière russe dans son espace aérien. Ces capteurs renforceront la détection à basse altitude le long de la frontière orientale finlandaise.",
       "pays": [
-       "Allemagne"
+       "Finlande",
+       "Russie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛰️",
+     "titre": "Norway deploys first Lockheed Martin TPY-4 radar",
+     "resume": "Norway has installed the first of 11 Lockheed Martin TPY-4 active electronically scanned array radars to enhance northern NATO airspace surveillance. The system provides advanced long-range detection against ballistic, cruise missile and air threats.",
+     "pourquoi": "",
+     "pays": [
+      "Norway",
+      "United States"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNHNUTmJMUFcxSFlrajhZSlI0OHhqWUpndDdxVy01cEVqMHhtZGpyaUR5NzVUQmRTQ3hONnhIRG1PSC1iYVlMNDhYN3FFWHFiU2VMVHFNNl9pZjZBdDY1MjREbnJQVkRvTndTeGltRzhUYkp3UklyZGNfRFBtWEtZY2xwWVEzejMwcFBPRHhrb2lIWFRPUnZNNjBtWmplcWdKWnRISTJ1S0dVX1JZdWRwb0FzSnIzQXg5WU1VY21Qbm83clhyc0F1RA?oc=5",
+       "titre": "Norway says first of 11 Lockheed Martin TPY-4 radars installed, strengthening 'NATO's eyes in the north'"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-30|Norway deploys first Lockheed Martin TPY-4 radar",
+     "fr": {
+      "titre": "La Norvège déploie son premier radar Lockheed Martin TPY-4",
+      "resume": "La Norvège a installé le premier de ses 11 radars à antenne active (AESA) Lockheed Martin TPY-4 afin de renforcer la surveillance de l'espace aérien de l'OTAN dans le Grand Nord. Ce système offre des capacités avancées de détection à longue portée contre les menaces balistiques, aérodynamiques et les missiles de croisière.",
+      "pays": [
+       "Norvège",
+       "États-Unis"
       ]
      }
     }
@@ -654,35 +590,69 @@
    "items": [
     {
      "suite": true,
-     "remplace": "2026-12-27|Hanwha Systems wins $48.5m counter-drone contract for DMZ",
+     "remplace": "2026-12-29|Bangladesh orders 20 Chengdu J-10CE fighters from China",
      "emoji": "📝",
-     "titre": "Hanwha Systems wins $124m laser air defence order",
-     "resume": "Hanwha Systems secured a $124 million follow-on contract to mass-produce Cheongwang laser air defence weapons. The directed-energy system targets low-altitude drones and precision-guided threats.",
+     "titre": "Bangladesh orders six Turkish T129 ATAK combat helicopters",
+     "resume": "Bangladesh has signed a contract with Turkey to acquire six TAI T129 ATAK attack helicopters. The acquisition comes days after Dhaka finalised a procurement deal for Chinese J-10CE fighter jets.",
      "pourquoi": "",
      "pays": [
-      "South Korea"
+      "Bangladesh",
+      "Turkey"
      ],
-     "region": "North-East Asia",
+     "region": "South Asia",
      "rubrique": "industrie",
      "liens": [
       {
-       "source": "Aviation Week",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXdUbUlaS3c3NFhtRVZtUXdrVWFPSlh4MWVYdU90SHE0emNrR1FORVp2cHNNUXhYbnh5SkJZd3JLVncwZXZoY0N2UjIzXzJKUUhheUZtaW5qU0xxclo2bU50ZXlQYl8wRDFMYS13QVhGLUxnX3VodXdZbHlTLWJLZF9CVVZrX1ZLYXdQY3ZRVjZaNWFuZktud081UFhGWHhHTHZNOExXalJZTjVSZDNOYk1R?oc=5",
-       "titre": "Hanwha Receives Production Order For Localized Laser Weapon"
-      },
+       "source": "ThePrint",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkJNdkM4elFQeERuWWh5VEpZX3E3YzhoRFI5bkdRRERkc1p4TlNaVmdxbzRBVGxPLWotajFmWkcxdzB2UjlnQmpDa1dKU015bXRpSTFMSjNmLUJuZERxemIxOUVuR05FWm9nT2hlbFpib05FN0VCRk1JSVZoWUxjOXFuZnhPU2Q0aEJDY0VFdWJ0dnNPT1hVMVVHWkcxRTBzMHlrT2dXU2pTZGJ0MkhZUHczYlNpbVRlc1pDQUhOdFlTR3pMSWRuUtIBzgFBVV95cUxOZjZpYTh2aWFuZXlCUDBrT0J0eVlBOHVMQXNFMXB1VVlnWkdGMzlFVlZVemhYX0w3NlRZTlVyQlpYZkJZSmcxNzFEX1QwS2RPN1o5NEVrVHRhR1pySzl5YWx4aEhfWksxZkg4eWNPamlYelJnazJUS2xfbFBhc2ZTQmROMTdFZ0ZZQ0FPV0ROa3oxVUNWa21Bc0JCdDhJOVdmYzB1TUlCN2plYXo0dkptVnBLU2RvcWVBYUNvTDZwR1RRdFc5Zmd2SS1temFhdw?oc=5",
+       "titre": "Bangladesh, Turkey ink deal for six T129 ATAK helicopters days after Chinese J-10CE jets pact"
+      }
+     ],
+     "visuel": {
+      "nom": "TAI/AgustaWestland T129 ATAK",
+      "description": "Turkish attack and armed reconnaissance helicopter",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/BG12-1001_%2814662033896%29.jpg/960px-BG12-1001_%2814662033896%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/TAI%2FAgustaWestland_T129_ATAK",
+      "type": "platform"
+     },
+     "id": "2026-12-30|Bangladesh orders six Turkish T129 ATAK combat helicopters",
+     "fr": {
+      "titre": "Le Bangladesh commande six hélicoptères de combat turcs T129 ATAK",
+      "resume": "Le Bangladesh a signé un contrat avec la Turquie pour l'acquisition de six hélicoptères d'attaque TAI T129 ATAK. Cette commande intervient quelques jours après la finalisation par Dacca d'un accord d'achat d'avions de chasse chinois J-10CE.",
+      "pays": [
+       "Bangladesh",
+       "Turquie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "Indonesian Army establishes drone squadron with Turkish UAVs",
+     "resume": "The Indonesian Army has stood up a dedicated unmanned aerial squadron operating Turkish Anka-S and Bayraktar TB3 platforms. The unit aims to bolster persistent long-range surveillance and maritime strike capabilities.",
+     "pourquoi": "",
+     "pays": [
+      "Indonesia",
+      "Turkey"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "industrie",
+     "liens": [
       {
-       "source": "Defence Industry Europe",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczZzbWJsaGVGdU4xYnk3aWR3a0NiSnhkbDREclVKbjRNeVN1dXFENkN0Zmc5M0JOaXpuVy04Q3puVVRRSGJGYjM1RkVIUkpWUzU2QlI0WkdjOXJXZHpudm8ydm03dFgxSjNwNjJJNHM3YmtiQVhzYzZUOTdQZ3d5VWQ4cGF0bFBremFqRFBVVURmdlVWSzgydkpsRzlXazNQQUVwUkVBQXN3YUpOQ2ctUjZ0RXEwZWFqQ05z?oc=5",
-       "titre": "Hanwha Systems wins $124 million follow-on contract for Cheongwang laser air defence weapon"
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mc3diM1duUE1NNVVIN2ctSmdkbzdPSFAzX2lsUWdpQ0VNQkl4b250LWYxTWFYVm1HZlNOUDBZMHFaa2J6RXdzZTM5Z0hsM2dyV2RJZTUxWVotZTNyM1B6elFlM2RYU0hpQzVyb3lpbE5sZzNiMkIw?oc=5",
+       "titre": "Indonesia’s Army Forms Drone Squadron With Turkish Anka-S, Bayraktar TB3"
       }
      ],
      "visuel": null,
-     "id": "2026-12-29|Hanwha Systems wins $124m laser air defence order",
+     "id": "2026-12-30|Indonesian Army establishes drone squadron with Turkish UAVs",
      "fr": {
-      "titre": "Hanwha Systems remporte une commande de 124 millions de dollars pour un système de défense antiaérienne laser",
-      "resume": "Hanwha Systems a décroché un contrat de suivi de 124 millions de dollars pour la production en série d'armes de défense antiaérienne laser Cheongwang. Ce système à énergie dirigée vise les drones volant à basse altitude et les menaces guidées de précision.",
+      "titre": "L'armée de terre indonésienne crée un escadron de drones équipé d'appareils turcs",
+      "resume": "L'armée de terre indonésienne a mis sur pied un escadron dédié opérant des drones turcs Anka-S et Bayraktar TB3. Cette unité a pour mission de renforcer la surveillance continue à longue portée et les capacités de frappe maritime.",
       "pays": [
-       "Corée du Sud"
+       "Indonésie",
+       "Turquie"
       ]
      }
     }
@@ -694,10 +664,10 @@
    "items": [
     {
      "suite": true,
-     "remplace": "2026-12-28|Ukraine strikes Russian arms plant with homegrown ballistic missiles",
-     "emoji": "🚀",
-     "titre": "Ukraine warns of 70-missile barrage as domestic output scales up",
-     "resume": "President Volodymyr Zelenskyy warned Russia is preparing to fire 70 missiles at energy infrastructure. Kyiv also announced it achieved sovereign domestic ballistic missile manufacturing capability.",
+     "remplace": "2026-12-29|Ukraine warns of 70-missile barrage as domestic output scales up",
+     "emoji": "🛡️",
+     "titre": "Ukraine secures agreements for new air defence interceptors",
+     "resume": "Ukraine's foreign minister announced agreements with several partner nations to supply additional air defence interceptor missiles. The accords precede an anticipated Russian barrage targeting energy infrastructure before the New Year.",
      "pourquoi": "",
      "pays": [
       "Ukraine",
@@ -707,31 +677,31 @@
      "rubrique": "ukraine",
      "liens": [
       {
-       "source": "뉴스1",
-       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwcUk0SndPb2lubWhMTkJtQWoxOGt4SlpXazhQQkFwVF94Mm1ndTRiV0V0djR2TmRZTnBTcnctcTM5M21LTFpoZ0F3RTVNUlVENnpJ?oc=5",
-       "titre": "젤렌스키 \"탄도미사일 자체개발 역량 확보…유럽 2번째·세계 13번째\""
+       "source": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
+       "titre": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire"
       },
       {
-       "source": "조선일보",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMHBnMDJ6VEdIdmlwbDJKNFU3Yi11NzlOTk15R1RMQkJ2WU9LLWNZWFBGR3l4S09vQ091amFQYnJqY3h0S3Nzb2VtMkRTYVJhQ1ZEV2R0Sk00VnI2aW0xZm82WjdZN0pyVFNwZ0FZV2YxeUNKdHBWVHdEZmE5RGctUUREaVQ?oc=5",
-       "titre": "Ukraine Strikes Russia With Domestic Missiles as U.S.-Iran Talks Stall"
+       "source": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDUwUW84bnRZOExRU0pzVG1nem0tX05nVlFaM2owdndoUFlwRVNrU1NuNDhnTzB1MWM0bFI3Zmd4RURmWXVpWHo1WUwwOUwzUFVDbEo4bmo4OUluWHFMOUlCbTNUUTIxMG1nYzJBRnFUVFVidWlHTmdLQUxiUnNzdVNEM1J4cG5hUk5jSUdFWTV3SU1EYVVaRlJnU2EycVFtMW9ubjluSDZFSjFZ?oc=5",
+       "titre": "Russian missile attack hits Kyiv hours before New Year ceasefire"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcnBrRGJINTNnQlJWSEJUbVEwdnNjOE01b3gwSU1KT0pmclJaZldfZ0M0MzBfTEd0OXVtWThWVVdGR3QyZWxFall0djE5WEFyaHlqb0VPN3B4cU5Tc3NFS3o5bTVPc3NTbHhZOEZGWWRzUlBqU0gzVjVGd0xtTDJCZkxZeVF0Zw?oc=5",
+       "titre": "ウクライナ、防空用迎撃ミサイルの供給で複数国と合意"
       },
       {
        "source": "The Straits Times",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmlsbkhjQm03SVBVZVZoZTROVFpkWlcwWU5pOHcyRnVvWHNSTzNVTXBKb0szMy00UldPdy1BY0EzSkxKeENFVTFST1RDTUdGZlBrZzdJc3hXeUFHZXlrOFpGSXBsUDZLRWoxaS1wZWQ3RDVjc05kQ0ZGWWRZM2J5Uklub05UdGR5TlVqN1JzVkhaTlJYWGFreGpOMVB3MXpPbFExYTdONzNLcFRmNXJnN3d6SQ?oc=5",
-       "titre": "Zelensky says Russia gearing up for new mass attacks on infrastructure"
-      },
-      {
-       "source": "Le Monde International",
-       "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html",
-       "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve"
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNanYydFhpd1ktLVVSNUlOTHhnMHY5NDVreU84UzlIbnJpS2hpZ3R4NjlqMHJ0RUVkMXE0SnJtb2pJS1Z3X003cXdjdWVGbnFxTDRaQ0tsajVZWHNkbWxKQW9nNno0V0wyUW01eHJwVmljTHZoWGpJX19MdXRTSzA0WFdEb1VHd3plN3llOC0xdE96cTJ6aVhkZTZwVGF1NXNWbUVrQmtTXzEyNFZfUFJUajNWV19IN3lGMmpTbDAtSFRSSXl5LUNQYm93?oc=5",
+       "titre": "Ukraine’s foreign minister says agreement reached to secure new air defence interceptors"
       }
      ],
      "visuel": null,
-     "id": "2026-12-29|Ukraine warns of 70-missile barrage as domestic output scales up",
+     "id": "2026-12-30|Ukraine secures agreements for new air defence interceptors",
      "fr": {
-      "titre": "L'Ukraine met en garde contre une frappe de 70 missiles alors que sa production nationale s'accroît",
-      "resume": "Le président Volodymyr Zelensky a averti que la Russie se préparait à tirer 70 missiles contre des infrastructures énergétiques. Kiev a également annoncé avoir acquis une capacité souveraine de fabrication de missiles balistiques.",
+      "titre": "L'Ukraine conclut des accords pour de nouveaux intercepteurs de défense aérienne",
+      "resume": "Le ministre ukrainien des Affaires étrangères a annoncé la conclusion d'accords avec plusieurs pays partenaires pour la fourniture de missiles d'interception antiaériens supplémentaires. Ces accords interviennent avant une salve de frappes russes attendue contre les infrastructures énergétiques à l'approche du Nouvel An.",
       "pays": [
        "Ukraine",
        "Russie"
@@ -745,48 +715,40 @@
    "titre": "Middle East",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-28|Israel intensifies Lebanon strikes after killing Hezbollah chief of staff",
-     "emoji": "💥",
-     "titre": "IDF strikes Bekaa Valley while denying Beirut explosion",
-     "resume": "Israeli forces struck Hezbollah assets in Lebanon's Bekaa Valley following the elimination of its chief of staff. The IDF denied carrying out strikes in Beirut, citing a chemical fire.",
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚀",
+     "titre": "Houthis attack Saudi energy infrastructure as regional strikes intensify",
+     "resume": "Yemen's Houthis claimed strikes on Saudi energy sites and issued fresh warnings against Red Sea shipping, prompting retaliatory coalition raids on missile workshops. Meanwhile, a drone strike in the Strait of Hormuz killed an Indian seafarer.",
      "pourquoi": "",
      "pays": [
-      "Israel",
-      "Lebanon"
+      "Yemen",
+      "Saudi Arabia",
+      "Iran"
      ],
      "region": "Middle East",
      "rubrique": "moyen_orient",
      "liens": [
       {
-       "source": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/israel-military-denies-strikes-caused-large-fire-near-beirut",
-       "titre": "Israel military denies strikes that caused large fire near Beirut"
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+       "titre": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
       },
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SQlRTXzhhWk1VV3lJOUpwOUktek1VemM3Y0JMV1I3MTh1a3g2eUJLQjFFU3ZGd3BGaUltT1p3SVlFYzdjWHZIbmN5YTkzN0hja001cEFsS1VBZ3lRb0ZLNG8zZzZXYTJtSUJXMjF0ek1KVjNlMlE?oc=5",
-       "titre": "Israel Strikes Hezbollah Sites in Lebanon’s Bekaa After Killing Group’s Military Chief"
-      },
-      {
-       "source": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-       "titre": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander"
-      },
-      {
-       "source": "The Times of Israel",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjJHT2V6SURNU09RTE0xdVF2U1RlT3lIT2t0dXJHaDdkY1BnbE9vQXdrMGgtcllHQW5qSHBxVlBtWmZ6QWo4TkJ3RDBTRFFmQng3eDVwMVRlRExzWFRWY2tOd2wwbEJIWmhxYlJfYnoxSWx3RDNMSnE0STBJMTRDRkJrYkJQOXQya3F0R0h6Z282V25ROVR4N1Q0M1B5S2xVbVJfNzc4TUhQTWVoWXh1bUZyd2dLU1UtalE?oc=5",
-       "titre": "IDF says it did not conduct any strikes overnight in Beirut"
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/drone-attack-kills-indian-seafarer-in-strait-of-hormuz",
+       "titre": "Drone attack kills Indian seafarer in Strait of Hormuz"
       }
      ],
      "visuel": null,
-     "id": "2026-12-29|IDF strikes Bekaa Valley while denying Beirut explosion",
+     "id": "2026-12-30|Houthis attack Saudi energy infrastructure as regional strikes intensify",
      "fr": {
-      "titre": "L'armée israélienne frappe la vallée de la Békaa tout en niant toute explosion à Beyrouth",
-      "resume": "Les forces israéliennes ont frappé des positions du Hezbollah dans la vallée de la Békaa, au Liban, après l'élimination de son chef d'état-major. L'armée israélienne a nié avoir mené des frappes à Beyrouth, évoquant un incendie chimique.",
+      "titre": "Les Houthis attaquent des sites énergétiques saoudiens sur fond d'intensification des frappes régionales",
+      "resume": "Les Houthis du Yémen ont revendiqué des frappes sur des installations énergétiques saoudiennes et lancé de nouvelles menaces contre le trafic maritime en mer Rouge, entraînant des raids de représailles de la coalition contre des ateliers de missiles. Parallèlement, une attaque de drone dans le détroit d'Ormuz a tué un marin indien.",
       "pays": [
-       "Israël",
-       "Liban"
+       "Yémen",
+       "Arabie saoudite",
+       "Iran"
       ]
      }
     }
@@ -797,44 +759,33 @@
    "titre": "Europe",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-27|Russian airspace violations trigger NATO alerts in Poland and Finland",
-     "emoji": "🛰️",
-     "titre": "NATO deploys AWACS radar plane following Finnish airspace breach",
-     "resume": "NATO ordered an AWACS radar aircraft to Scandinavia after a Russian Kh-101 missile penetrated Finnish airspace. The deployment aims to reinforce early-warning coverage against low-altitude incursions.",
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Denmark establishes experimental Ranger unit in Greenland",
+     "resume": "The Danish Ministry of Defence announced the creation of an experimental Arctic Ranger unit stationed in Greenland. The force is designed to bolster surveillance, sovereignty enforcement and cold-weather reconnaissance in the High North.",
      "pourquoi": "",
      "pays": [
-      "Finland",
-      "Russia"
+      "Denmark",
+      "Greenland"
      ],
      "region": "Europe",
      "rubrique": "europe",
      "liens": [
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwMHdSV1E2UU1hcnRxZzZrYm05X2xXc0dwUFN1NkIzRFkzTDQ2ZDQ3dE1QZzhjNFJxU3BlQk96MWp4ZHJTaEtZZk83NUNyUElIOHR6N3czTHRKN0RITWYzbEtobm1Pb08wX0ZZVldXYWYwNkcxNDVRVjFOSm4?oc=5",
-       "titre": "NATO to Send AWACS Radar Plane North After Finland Downs Russian Missile: Report"
-      },
-      {
-       "source": "Le Point",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWFJqd28wY1BKN2RMaFZ3V2pMMVRra3MwSlNhb19DaWREZUlpZHR5Rkt6VFZZMnppNGNDeGhvQTB0X05lckZDN3U5eFVPYzdnbjd2bExfU0ZHT2lZQlQxd1BQeXNTT2g4ZU5VT2llcnhFYncwZTVLd3dGU1YwMWx1bXdzWHJLMkVHN0lwRDJWVmhRVm1kaXMzLXo0cW1HY19wMVUzUm9BSDNSSWtDUDd5a0dPMjROYm13QVNaVmJlWm9tb3hfOHdrRVFrNA?oc=5",
-       "titre": "227 incidents en trois mois : comment Poutine teste les limites de l’Otan et tente de faire plier l’Europe"
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental/",
+       "titre": "Le ministère danois de la Défense va créer une unité de «Rangers» au Groenland à titre expérimental"
       }
      ],
-     "visuel": {
-      "nom": "Boeing E-3 Sentry",
-      "description": "Airborne early warning and control aircraft based on Boeing 707 airframe",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/E-3_Sentry_Airborne_Warning_and_Control_System_%28AWACS%29_conducts_a_mission.jpg/960px-E-3_Sentry_Airborne_Warning_and_Control_System_%28AWACS%29_conducts_a_mission.jpg",
-      "page": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry",
-      "type": "platform"
-     },
-     "id": "2026-12-29|NATO deploys AWACS radar plane following Finnish airspace breach",
+     "visuel": null,
+     "id": "2026-12-30|Denmark establishes experimental Ranger unit in Greenland",
      "fr": {
-      "titre": "L'OTAN déploie un avion-radar AWACS après la violation de l'espace aérien finlandais",
-      "resume": "L'OTAN a ordonné le déploiement d'un avion-radar AWACS en Scandinavie après qu'un missile russe Kh-101 a pénétré dans l'espace aérien finlandais. Ce déploiement vise à renforcer la couverture de préalerte contre les incursions à basse altitude.",
+      "titre": "Le Danemark met sur pied une unité expérimentale de rangers au Groenland",
+      "resume": "Le ministère danois de la Défense a annoncé la création d'une unité expérimentale de rangers arctiques déployée au Groenland. Ce détachement est destiné à renforcer la surveillance, l'exercice de la souveraineté et la reconnaissance en milieu polaire dans le Grand Nord.",
       "pays": [
-       "Finlande",
-       "Russie"
+       "Danemark",
+       "Groenland"
       ]
      }
     }
@@ -847,63 +798,34 @@
     {
      "suite": false,
      "remplace": null,
-     "emoji": "🎯",
-     "titre": "Pentagon offers $300k prize for interceptors targeting jet drones",
-     "resume": "The US Department of Defense launched a $300,000 prize contest for interceptors capable of neutralising jet-powered attack drones. The initiative addresses threat profiles seen in Ukraine and the Middle East.",
+     "emoji": "🤖",
+     "titre": "Israel reveals plans for one million military drones and robots",
+     "resume": "The Israel Defense Forces outlined an ambitious modernisation doctrine calling for the deployment of one million drones and 10,000 robotic systems. The strategy prioritises autonomous swarm capabilities and algorithmic command across land and air operations.",
      "pourquoi": "",
      "pays": [
-      "United States"
+      "Israel"
      ],
-     "region": "Americas",
+     "region": "Middle East",
      "rubrique": "tech",
      "liens": [
       {
-       "source": "Defense News",
-       "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
-       "titre": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
+       "source": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjREWF8yWkF2ZGg2V3BWUjdFR2x6UXRHRlQzSHFJVHVYc2dRNGp5YWwzNzZuOThrMUNvaV9ONzJrTERXVHNsWEQxaXNTQ1ZzRTNtRkRaUU9zb1I4cnM3SHg2TkRGeGZvWU5Eb3l2SkpWN0pleTVDM0h3bUZTeE5PczgzLTNLZzg4ZmVGOTJxVFVocVFfdWwzeWl0SDB3UGpOdG1SR3llQVB6U0U?oc=5",
+       "titre": "Israel Plans One Million Drones in Robotics Warfare Push"
       },
       {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb210eEd1dDVVanpTaFY5TGVHMU9vRUxFR1VLejJWdEtzUUtjWnU4RXJGVHJQUFZDdkxxeTFOYlVsVTRiRUltWlRvUnI0NXlxbDg2MjNxOFluZ2lTbXpndW91NVRBRWgzYWUzNDZXYjdZTzV0bkJ0NXRSTFR0UWI5d1ZoWkY?oc=5",
-       "titre": "Aurelius Advances Archimedes Laser as US Expands Anti-Drone Weapons"
+       "source": "The National",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHRENnlXZlA5MXRNbWhtN01nX0NtdlN1MkdBeTVSbUtLM2Q0bTc1bHVWY2FRRnF4dC1rWjhCWkhoTzgtQ28xTjNWY3JMbXpfNzNwNWk1d0Z1YzNuUEVsNWEwN2JLUkthMW84NTdvMGdyUGJTUXEyN1FHOEtNQ25yVU1Rbmh4c2QwcGJJWnUzUlRGU2xGc1BwVXRESDJ4MVltWm1VR1FfbUhuZjF0T0hUaDlpOEdmdGpGMGhIRUphbFVpaGc?oc=5",
+       "titre": "One million drones and 10,000 robots: Israel's new plan for future warfare"
       }
      ],
      "visuel": null,
-     "id": "2026-12-29|Pentagon offers $300k prize for interceptors targeting jet drones",
+     "id": "2026-12-30|Israel reveals plans for one million military drones and robots",
      "fr": {
-      "titre": "Le Pentagone offre un prix de 300 000 dollars pour des intercepteurs de drones à réaction",
-      "resume": "Le département de la Défense des États-Unis a lancé un concours doté de 300 000 dollars pour des intercepteurs capables de neutraliser des drones d'attaque à réaction. Cette initiative répond aux profils de menace observés en Ukraine et au Moyen-Orient.",
+      "titre": "Israël dévoile un plan prévoyant un million de drones et robots militaires",
+      "resume": "L'armée israélienne a présenté une doctrine de modernisation ambitieuse prévoyant le déploiement d'un million de drones et de 10 000 systèmes robotiques. Cette stratégie met l'accent sur les capacités d'essaims autonomes et le commandement algorithmique pour les opérations terrestres et aériennes.",
       "pays": [
-       "États-Unis"
-      ]
-     }
-    },
-    {
-     "suite": true,
-     "remplace": "2026-12-26|Japan approves record $82.7 billion draft defence budget",
-     "emoji": "🌊",
-     "titre": "Japan funds submarine-launched hypersonic missile research",
-     "resume": "Tokyo allocated dedicated funding under its FY2027 defence plan to develop submarine-launched hypersonic missiles. The project forms part of Japan's expanding stand-off deterrence arsenal.",
-     "pourquoi": "",
-     "pays": [
-      "Japan"
-     ],
-     "region": "North-East Asia",
-     "rubrique": "tech",
-     "liens": [
-      {
-       "source": "The Defense Post",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HUEl6eXBSTW1nSm93UXJNRlA2OTE5elRHaUtlRGNFaWlwbE9qNmNrZlJZSHpRTDBqbDFWaU1QRmw0aDhnX0lXTkMwb1hIaWJRMXRpWHVyTWhJYUptRGZuR0pKMXlJQUx4el93eUJTYTFrM1JQU0R6OUpnVVJ0UQ?oc=5",
-       "titre": "Japan Funds Hypersonic Missile That Launches From Beneath the Sea"
-      }
-     ],
-     "visuel": null,
-     "id": "2026-12-29|Japan funds submarine-launched hypersonic missile research",
-     "fr": {
-      "titre": "Le Japon finance la recherche sur des missiles hypersoniques tirés depuis des sous-marins",
-      "resume": "Dans le cadre de son plan de défense pour l'exercice 2027, Tokyo a alloué des fonds spécifiques au développement de missiles hypersoniques tirés depuis des sous-marins. Ce projet s'inscrit dans l'extension de l'arsenal de dissuasion à distance du Japon.",
-      "pays": [
-       "Japon"
+       "Israël"
       ]
      }
     }
@@ -914,43 +836,84 @@
    "titre": "Economy & Sanctions",
    "items": [
     {
-     "suite": true,
-     "remplace": "2026-12-28|Trump allows China AI chip export restrictions to become law",
+     "suite": false,
+     "remplace": null,
      "emoji": "💰",
-     "titre": "US AI chip export bill becomes law without Trump's signature",
-     "resume": "President Donald Trump allowed the Export Controls Modernization Act of 2026 to take effect without signing it. Simultaneously, the US Department of Defense removed Chinese memory maker CXMT from its military blacklist.",
+     "titre": "US removes Chinese chipmaker CXMT from military blacklist",
+     "resume": "The US Department of Defense removed leading Chinese memory manufacturer ChangXin Memory Technologies from its Chinese military enterprise list. The decision offers temporary relief amidst broader bilateral semiconductor tensions and export restrictions.",
      "pourquoi": "",
      "pays": [
       "United States",
       "China"
      ],
-     "region": "Americas",
+     "region": "Global",
      "rubrique": "economie",
      "liens": [
       {
-       "source": "CNA Monde",
-       "url": "https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981",
-       "titre": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows"
+       "source": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenRIeUxYVks1c05nUzA1aW1sbHhkSUJEMUZibGNMaWJoMEViUFZVZzVrVmlIcmdhUEgxZG1XbWJNMHNrWlVTb1RtV0xNeTZKMzhFUVF3M1IxejhSUDhzZkJfTmwtN3d2ZzhGS1Fic1l3bHJnckZ6VEVROTFLc2VqbmlzWV9QWDJn?oc=5",
+       "titre": "U.S. Removes ChangXin Memory Technologies From Military Enterprise List"
       },
       {
-       "source": "BBC World",
-       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-       "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports"
-      },
-      {
-       "source": "DW.com",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkg4ell5TEFybGpJcDE1VUdoTTJBcEhkNUFLNkVRaDdkeFlNcl96QW5YenZreFZwcFJXR1ZadThTZEpUbVhuZFNLd1FmajE2TkpWQ01tT3Z4S1JEbW5OSmdrU05XSlpaZUYtb29ZMHFzSXRHSzJTdi1JTDFjRThKeHZvYXM2bFJnOEFzdG5iTGtkU215aWhocGpaTTdOT29McFpB0gGjAUFVX3lxTE02cFk2VUxiN1NsUm1iTE1KaWtSS1BwdktUdGhNWENLc08zNE53OXB6OGhldUxnVlV2YktpUW8xZDNXOHRkWXVYZVNvQWF1eUw4SzZEVG8yd1hiOW9JSjJ5SDB2NEVBRUt2UENLdUJkVmR5NGZ5dUkwaW8wVkM0cGh3aWZGeTBkQm42OFBNR0pLcFdFal9hMHdjRWFLSWtIYkozbkE?oc=5",
-       "titre": "US: Trump rejects export controls bill on AI chips, but allows passage"
+       "source": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+       "titre": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test"
       }
      ],
      "visuel": null,
-     "id": "2026-12-29|US AI chip export bill becomes law without Trump's signature",
+     "id": "2026-12-30|US removes Chinese chipmaker CXMT from military blacklist",
      "fr": {
-      "titre": "La loi américaine sur l'exportation de puces d'IA entre en vigueur sans la signature de Trump",
-      "resume": "Le président Donald Trump a laissé entrer en vigueur la loi sur la modernisation des contrôles à l'exportation de 2026 sans la signer. Dans le même temps, le département de la Défense américain a retiré le fabricant chinois de mémoires CXMT de sa liste noire militaire.",
+      "titre": "Washington retire le fabricant chinois de semi-conducteurs CXMT de sa liste noire militaire",
+      "resume": "Le département américain de la Défense a retiré le grand producteur chinois de puces mémoire ChangXin Memory Technologies de sa liste d'entreprises militaires chinoises. Cette décision offre un répit temporaire dans un climat de vives tensions bilatérales autour des semi-conducteurs et des restrictions à l'exportation.",
       "pays": [
        "États-Unis",
        "Chine"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "💰",
+     "titre": "North Korean hackers stole record $7 billion in crypto during 2026",
+     "resume": "South Korean intelligence reported North Korean cyber operatives stole a record US$7 billion in cryptocurrency throughout 2026. The operations increasingly deployed artificial intelligence tools to target financial institutions and fund weapons programmes.",
+     "pourquoi": "",
+     "pays": [
+      "North Korea",
+      "South Korea"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "economie",
+     "liens": [
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896",
+       "titre": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/east-asia/north-korea-stole-record-9-1-billion-in-cryptocurrency-in-2026-seoul",
+       "titre": "North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul"
+      },
+      {
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-l-ann%C3%A9e-2026-marqu%C3%A9e-par-un-record-de-vols-de-cryptomonnaies-par-des-hackers-nord-cor%C3%A9ens",
+       "titre": "L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens"
+      },
+      {
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5URTY2RWtqYmpvdXdOSTQ2OUhBQUNOVUxsb3RHTExlUjJoOUxma2Q5aWlxRkhMblNUQzdhYi1uczZhYUFRQWFXVFAxYVhBVlczOG5JOFplYzRTTWw4UlFUMVZwY1A2RHF2V3dzRkluNlQ?oc=5",
+       "titre": "North Korea Stole Record $6.9 Billion in Crypto in 2026, South Korea Says"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-30|North Korean hackers stole record $7 billion in crypto during 2026",
+     "fr": {
+      "titre": "Les cyberattaquants nord-coréens ont dérobé un montant record de 7 milliards de dollars en cryptomonnaies en 2026",
+      "resume": "Le renseignement sud-coréen rapporte que les pirates informatiques de Corée du Nord ont dérobé la somme record de 7 milliards de dollars en cryptomonnaies tout au long de l'année 2026. Leurs opérations exploitent de plus en plus l'intelligence artificielle pour cibler des institutions financières et financer les programmes d'armement du régime.",
+      "pays": [
+       "Corée du Nord",
+       "Corée du Sud"
       ]
      }
     }
@@ -959,67 +922,92 @@
  ],
  "a_surveiller": [
   {
-   "quand": "January 1",
-   "quoi": "Implementation of mandatory MDAC digital arrival card for Singaporeans entering Malaysia",
+   "quand": "December 30-31",
+   "quoi": "Russia and Ukraine to conduct 1,400 prisoner-of-war exchange ahead of New Year truce",
    "liens": [
     {
-     "source": "Straits Times Singapour",
-     "url": "https://www.straitstimes.com/singapore/mdac-required-for-spore-passport-holders-entering-malaysia-from-jan-1-heres-what-you-need-to-know",
-     "titre": "MDAC required for S’pore passport holders entering Malaysia from Jan 1: Here’s what you need to know"
-    }
-   ]
-  },
-  {
-   "quand": "February 12",
-   "quoi": "Singapore Second Minister for Finance Jeffrey Siow delivers Budget 2027",
-   "liens": [
-    {
-     "source": "CNA Singapour",
-     "url": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496",
-     "titre": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on Feb 12"
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811",
+     "titre": "Russia, Ukraine to exchange 1,400 prisoners of war on Dec 30 to 31"
     },
     {
-     "source": "Straits Times Singapour",
-     "url": "https://www.straitstimes.com/singapore/second-finance-minister-jeffrey-siow-to-deliver-budget-2027-speech-on-feb-12",
-     "titre": "Second Finance Minister Jeffrey Siow to deliver Budget 2027 speech on Feb 12"
+     "source": "ABC News & Headlines",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYk1FOE1sTzlqeTR0aFpwZzNMYlBURl90WDNpTjhkd2NzNE5IR2F6aHF2ajRyaU9wbWRQblFfZzFNdXpBVU8yN3ItM2xHNzZNSFNfLUlFV3hqRUZiR0NwdVNUaGxaNG4wcW5fX2dZX2NqbU1RNV9SVGR6QXlFcXFsNXdZWTZsWkNkLUE?oc=5",
+     "titre": "Russia and Ukraine to hold prisoner swap as New Year truce approaches"
+    },
+    {
+     "source": "ABC News",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5",
+     "titre": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike"
     }
    ]
   },
   {
-   "quand": "Spring 2027",
-   "quoi": "Expected launch of Turkey's first nuclear reactor built by Russia's Rosatom",
+   "quand": "January 2027",
+   "quoi": "North Korea's two newly formed mobile ICBM units enter combat readiness",
    "liens": [
     {
-     "source": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/russias-rosatom-prepares-turkeys-first-nuclear-reactor-launch",
-     "titre": "Russia's Rosatom prepares Turkey's first nuclear reactor for launch"
+     "source": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIcFlMNGVvWUhIVUJ3MFRPWDJIWDdhM0plUlUtdHBmcjdGekFhS2RLWlBGeDZwSHJjWS1LQWVfZENTVW4wUjAxVVpZMTdBLTV3aE80SFp2enZXYW1USkpINkt6aV9tcVkw?oc=5",
+     "titre": "김정은 “새 대륙간탄도미사일 부대 2곳, 내년 1월 전투태세 진입”"
+    }
+   ]
+  },
+  {
+   "quand": "January 12-13",
+   "quoi": "Spanish parliament debates investiture of Alberto Nunez Feijoo as prime minister",
+   "liens": [
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/spanish-mps-debate-voting-in-new-right-wing-pm-jan-12-13-6741916",
+     "titre": "Spanish MPs to debate voting in new right-wing PM on Jan 12-13"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html",
+     "titre": "Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement"
+    }
+   ]
+  },
+  {
+   "quand": "February 5-9, 2027",
+   "quoi": "Myanmar junta hosts national peace conference in Naypyidaw",
+   "liens": [
+    {
+     "source": "RFI Asie-Pacifique",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
+     "titre": "Birmanie: la junte lance des consultations locales de paix, mais exclut d'importants groupes armés ethniques"
     }
    ]
   }
  ],
  "hebdo": null,
  "stats": {
-  "articles": 363,
+  "articles": 391,
   "sources": 53
  },
  "fr": {
   "accroche": [
-   "Des chasseurs F-35 américains frappent des sites militaires à La Havane, provoquant de vives réactions diplomatiques internationales",
-   "Poutine présente ses excuses à la Finlande après la violation de son espace aérien par un missile russe Kh-101",
-   "L'ancienne Première ministre Sheikh Hasina refoulée à la frontière du Bangladesh sur fond d'affrontements"
+   "La fracture transatlantique s'élargit à l'ONU après les frappes américaines à Cuba",
+   "Kim Jong Un place de nouvelles unités mobiles de missiles ICBM en état d'alerte opérationnelle",
+   "La Russie et l'Ukraine s'accordent sur un échange massif de 1 400 prisonniers avant la trêve"
   ],
   "a_surveiller": [
    {
-    "quand": "1er janvier",
-    "quoi": "Mise en œuvre de la carte d'arrivée numérique obligatoire (MDAC) pour les Singapouriens entrant en Malaisie"
+    "quand": "30-31 décembre",
+    "quoi": "La Russie et l'Ukraine doivent procéder à un échange de 1 400 prisonniers de guerre avant la trêve du Nouvel An"
    },
    {
-    "quand": "12 février",
-    "quoi": "Le ministre délégué aux Finances de Singapour, Jeffrey Siow, présente le budget 2027"
+    "quand": "Janvier 2027",
+    "quoi": "Passage en alerte opérationnelle des deux unités mobiles de missiles ICBM récemment formées en Corée du Nord"
    },
    {
-    "quand": "Printemps 2027",
-    "quoi": "Lancement prévu du premier réacteur nucléaire de Turquie, construit par le groupe russe Rosatom"
+    "quand": "12-13 janvier",
+    "quoi": "Débat au Parlement espagnol sur l'investiture d'Alberto Núñez Feijóo à la présidence du gouvernement"
+   },
+   {
+    "quand": "5-9 février 2027",
+    "quoi": "La junte birmane organise une conférence nationale pour la paix à Naypyidaw"
    }
   ]
  }
