@@ -1,0 +1,994 @@
+{
+ "date": "2026-12-31",
+ "date_label": "Thursday, December 31, 2026",
+ "genere_le": "2026-12-31T11:09:15+08:00",
+ "mode": "ia",
+ "modele": "gemini-3.6-flash",
+ "accroche": [
+  "Turkey removes Russian S-400 systems opening path for US F-35s",
+  "Ukraine and Russia enter New Year ceasefire following major POW swap",
+  "Singapore tightens banking security after Maybank breach and health leaks"
+ ],
+ "essentiel": [
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "🛡️",
+   "titre": "Turkey removes Russian S-400 systems",
+   "resume": "Turkey has confirmed that its Russian-made S-400 air defence systems have left the country. The move removes a long-standing obstacle to Ankara acquiring American F-35 fighter jets.",
+   "pourquoi": "",
+   "pays": [
+    "Turkey",
+    "Russia",
+    "United States"
+   ],
+   "region": "Europe",
+   "rubrique": "defense_aerienne",
+   "liens": [
+    {
+     "source": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+     "titre": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute"
+    },
+    {
+     "source": "France 24 Asie",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
+     "titre": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mNk9EamRqeThXS3Q3Z0VfR1liXzVJcDlyTFlhOElUM2JOYThGN0VTdEYtMWlhUjE3TDVKdXIxTEcxWWt1bmJkYTlOR1VZOHpVSUZCT2o2TUlIQ1VEWlFuZFNR?oc=5",
+     "titre": "튀르키예 \"S-400 반출 완료, 美에 통보\"…F-35 100대 도입 가시화(종합)"
+    }
+   ],
+   "visuel": {
+    "nom": "S-400 missile system",
+    "description": "Mobile surface-to-air missile air defense",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/960px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+    "page": "https://en.wikipedia.org/wiki/S-400_missile_system",
+    "type": "platform"
+   },
+   "id": "2026-12-31|Turkey removes Russian S-400 systems",
+   "fr": {
+    "titre": "La Turquie retire les systèmes russes S-400",
+    "resume": "La Turquie a confirmé que ses systèmes de défense antiaérienne S-400 de fabrication russe avaient quitté son territoire. Cette décision lève un obstacle de longue date à l'acquisition par Ankara d'avions de combat américains F-35.",
+    "pays": [
+     "Turquie",
+     "Russie",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-30|Russia and Ukraine agree record 1,400 prisoner exchange",
+   "emoji": "🕊️",
+   "titre": "Ukraine and Russia begin 48-hour ceasefire",
+   "resume": "A 48-hour US-brokered New Year truce took effect after Russia launched heavy drone and missile attacks on Ukraine's energy grid. The ceasefire followed a 350-prisoner-of-war exchange between both sides.",
+   "pourquoi": "",
+   "pays": [
+    "Ukraine",
+    "Russia",
+    "United States"
+   ],
+   "region": "Russia-Ukraine",
+   "rubrique": "ukraine",
+   "liens": [
+    {
+     "source": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1MtOWZMRzlKWEgzQWExaWNEVGRvc0RyVExwYXZtOFhudThrUzRDMDUwWHVlOTZzYUJpQmowYTNEaFVWdU1qSjlKVVM2QnV5cDFBcTJVcmFHNDlzYTM4bnlpMk44UTNvRUNaSXVqUk1wS0dRM3o5R2VyTUhQVTh1UTVpc0hPS29HRUthS1lvMTFUdFpNUE5aNGpWUzVfZUNmb2NPZnZlVGpKNTRTTFVFU0ktbTZTcVRH?oc=5",
+     "titre": "Ukraine Says Russia Fired 55 Missiles, 350 Drones at Grid Before New Year Truce"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/ukraine-russia-pow-swap-new-year-truce-6743751",
+     "titre": "New Year truce goes into effect after Kyiv, Moscow swap POWs"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "titre": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-31|Ukraine and Russia begin 48-hour ceasefire",
+   "fr": {
+    "titre": "L'Ukraine et la Russie entament un cessez-le-feu de 48 heures",
+    "resume": "Une trêve du Nouvel An de 48 heures, négociée sous l'égide des États-Unis, est entrée en vigueur après d'importantes frappes russes de drones et de missiles contre le réseau énergétique ukrainien. Ce cessez-le-feu fait suite à un échange de 350 prisonniers de guerre entre les deux pays.",
+    "pays": [
+     "Ukraine",
+     "Russie",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-30|Transatlantic split deepens at UN over US strikes on Cuba",
+   "emoji": "⚠️",
+   "titre": "Cuba rejects US justification for Havana strikes",
+   "resume": "Cuban President Miguel Díaz-Canel stated Havana's weapons posed no threat to the US following recent air strikes on the capital. International law experts and global powers condemned the American military action as unlawful.",
+   "pourquoi": "",
+   "pays": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "Americas",
+   "rubrique": "monde",
+   "liens": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "titre": "Cuba 'will not kneel before the empire', President Díaz-Canel says"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/article/2026/12/30/le-president-cubain-miguel-diaz-canel-affirme-que-les-drones-cubains-n-ont-represente-a-aucun-moment-une-menace-pour-les-etats-unis_6826598_3210.html",
+     "titre": "Bombardement américain à Cuba : le président cubain affirme que les drones cubains n’ont représenté « à aucun moment » une menace pour les Etats-Unis"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+     "titre": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-31|Cuba rejects US justification for Havana strikes",
+   "fr": {
+    "titre": "Cuba rejette les justifications américaines des frappes sur La Havane",
+    "resume": "Le président cubain Miguel Díaz-Canel a affirmé que l'arsenal de La Havane ne posait aucune menace pour les États-Unis, après de récentes frappes aériennes sur la capitale. Des experts en droit international et plusieurs puissances étrangères ont condamné cette opération militaire américaine, jugée illégale.",
+    "pays": [
+     "Cuba",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-29|Singapore healthcare and wealth providers hit by data breaches",
+   "emoji": "🇸🇬",
+   "titre": "Singapore addresses major banking and health data breaches",
+   "resume": "Authorities confirmed authentication weaknesses allowed a S$227,000 cyber theft at Maybank Singapore, while NHG Health exposed 246,000 Healthier SG profiles. Local banks are preparing to restrict transaction limits to protect accounts.",
+   "pourquoi": "",
+   "pays": [
+    "Singapore"
+   ],
+   "region": "South-East Asia",
+   "rubrique": "asie",
+   "liens": [
+    {
+     "source": "CNA Singapour",
+     "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+     "titre": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities"
+    },
+    {
+     "source": "Straits Times Singapour",
+     "url": "https://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa",
+     "titre": "Maybank cyberbreach stemmed from weakness in bank’s authentication process: MAS, CSA"
+    }
+   ],
+   "visuel": null,
+   "id": "2026-12-31|Singapore addresses major banking and health data breaches",
+   "fr": {
+    "titre": "Singapour réagit à des fuites massives de données bancaires et médicales",
+    "resume": "Les autorités ont confirmé que des failles d'authentification avaient permis un vol informatique de 227 000 dollars de Singapour chez Maybank Singapore, tandis que NHG Health a exposé les données de 246 000 profils de Healthier SG. Les banques locales s'apprêtent à plafonner les transactions afin de sécuriser les comptes.",
+    "pays": [
+     "Singapour"
+    ]
+   }
+  }
+ ],
+ "rubriques": [
+  {
+   "id": "airbus",
+   "titre": "Airbus News",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "Airbus pushes for delivery target amidst new airline orders",
+     "resume": "Airbus is accelerating deliveries to meet the lower end of its 2026 commercial jet target. Icelandair added four A321XLRs to its order, while Uzbekistan Airways received an A350-900.",
+     "pourquoi": "",
+     "pays": [
+      "France",
+      "Iceland",
+      "Uzbekistan"
+     ],
+     "region": "Europe",
+     "rubrique": "airbus",
+     "liens": [
+      {
+       "source": "FlightGlobal",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlhuVlp1QjU3dk9zd3c2XzgzbFRxeFFmYlFDallJZFJYZmN4QndqUFpBR0dCYkFSQXV1aUdkWXFqaFFTQW0xbTZwVmhuRHhnU1J1ak9lMGFiUVh5d19xWEFsSHhCc0dlVDZtZzFRdXVlZTc5RG9GajM2NkhMVWpTNVVLTWFRYy1yT1dzOThyYTQwQkUweVJlQXd2a1Y5TzU1QTJCWEN3cjd5Y2VtQjRvcTViWQ?oc=5",
+       "titre": "Icelandair expands A321XLR order as it reshapes Boeing-heavy fleet"
+      },
+      {
+       "source": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjREUmw0WUxlYkZBR1h4WjZMQnB5ZUZuM1pWeTdzSFNibjdLbFp2NWIyQ05FbGVmTmo4YlBPR3RYZ1pjaWJfTVdSZlRhWnRaRzg1QXd0T0V4VmhqWEoyTmgtVm82RXBFRkJjSjBDdGE4MjdzWHRTR2dScjVpNDNBaWhxVnFRUGVJdzE5YlNoeng2MVVYN3p3OEd4Vnc4RU45cjVnRzlUOGxXUS1NZThwMFJJQQ?oc=5",
+       "titre": "Airbus Set to Come in at Low End of Annual Jet Delivery Target"
+      },
+      {
+       "source": "AeroTime",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUFyWkg2RDQyM3FweFdvcEphUW91ZEllMk1kRXo1QzlPYktXaGUwTlVtRFEyMkdLUG5KcEJmUXU3czI1SUZuVmVzRHVJMWN3V05FMXRIUW9SbndlUXJ6NXZaQ21EMW51RV9QendGX3g1SzNtWGRkQW9UWjVFUEZTN3gyLVZLYzUwM2fSAY8BQVVfeXFMT1lSUEREMHBSTHFzTVROOE5EazNBNU9VS2pqZ1h1Z2ItbTRLb21WNXB4REUxRVVYZGNKUlM5WXlZR1NZVl9NTExuSmxtR1NSUkhIZlk3SnRONnJoMFkwU2xncWNrVm9Sc0lDMjhTZUFsX3c0UVZjVlcxOUtlRUxFVVpIUjRWNWNDaWliRFVHWkE?oc=5",
+       "titre": "Icelandair bumps up Airbus order to include four additional A321XLR aircraft"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Airbus pushes for delivery target amidst new airline orders",
+     "fr": {
+      "titre": "Airbus accélère ses livraisons sur fond de nouvelles commandes",
+      "resume": "Airbus intensifie son rythme de livraisons pour atteindre le bas de sa fourchette d'objectifs d'avions commerciaux pour 2026. Icelandair a ajouté quatre A321XLR à son carnet de commandes, tandis qu'Uzbekistan Airways a réceptionné un A350-900.",
+      "pays": [
+       "France",
+       "Islande",
+       "Ouzbékistan"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "titre": "World",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚠️",
+     "titre": "Tens of thousands flee Niger ahead of expulsion deadline",
+     "resume": "Tens of thousands of Mahamid Arabs are fleeing Niger for Chad and Nigeria following a government expulsion deadline of December 31. Many face statelessness after having their documents confiscated.",
+     "pourquoi": "",
+     "pays": [
+      "Niger",
+      "Chad",
+      "Nigeria"
+     ],
+     "region": "Africa",
+     "rubrique": "monde",
+     "liens": [
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html",
+       "titre": "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Tens of thousands flee Niger ahead of expulsion deadline",
+     "fr": {
+      "titre": "Des dizaines de milliers de personnes fuient le Niger avant la date limite d'expulsion",
+      "resume": "Des dizaines de milliers d'Arabes Mahamid fuient le Niger vers le Tchad et le Nigeria, à l'approche de la date butoir d'expulsion fixée au 31 décembre par la junte. Beaucoup se retrouvent menacés d'apatridie après la confiscation de leurs pièces d'identité.",
+      "pays": [
+       "Niger",
+       "Tchad",
+       "Nigeria"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "asie",
+   "titre": "APAC",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-30|North Korea to activate two mobile ICBM units in January",
+     "emoji": "🤝",
+     "titre": "Kim Jong Un labels Japan top threat while offering US dialogue",
+     "resume": "North Korean leader Kim Jong Un described Japan's military buildup as the most serious regional threat during a year-end speech. He offered open dialogue with Donald Trump while rejecting talks with South Korea.",
+     "pourquoi": "",
+     "pays": [
+      "North Korea",
+      "Japan",
+      "United States",
+      "South Korea"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-calls-japan-grave-security-threat-state-media",
+       "titre": "North Korea’s Kim calls Japan grave ‘security threat’: State media"
+      },
+      {
+       "source": "한겨레",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSUEtYXhkNVJFZGhQbjFOSE8ybGpPLVQ3SEhjSmJYc3EzTzNOWGhWdDlDdmlGZmxCMnVOMF84bFo1NEx5WTB6OEZ2TU9ST3drV25PaG12T19wQnUxcm1QRkhwSWFGRDZ4?oc=5",
+       "titre": "북-미 대화 여지 둔 김정은, 한국엔 “배척 대상”"
+      },
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+       "titre": "North Korea’s Kim calls Japan ‘most serious’ regional threat and offers Trump olive branch"
+      }
+     ],
+     "visuel": {
+      "nom": "Kim Jong Un",
+      "description": "Leader of North Korea since 2011",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+      "type": "person"
+     },
+     "id": "2026-12-31|Kim Jong Un labels Japan top threat while offering US dialogue",
+     "fr": {
+      "titre": "Kim Jong-un désigne le Japon comme principale menace tout en tendant la main à Washington",
+      "resume": "Lors d'un discours de fin d'année, le dirigeant nord-coréen Kim Jong-un a qualifié le réarmement du Japon de menace régionale la plus critique. Il s'est dit ouvert au dialogue avec Donald Trump, tout en écartant tout pourparler avec la Corée du Sud.",
+      "pays": [
+       "Corée du Nord",
+       "Japon",
+       "États-Unis",
+       "Corée du Sud"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-29|Malaysian Cabinet reshuffled following royal intervention",
+     "emoji": "🗳️",
+     "titre": "Malaysia's UMNO delays Cabinet entry decision to January 9",
+     "resume": "UMNO has deferred its decision on accepting Cabinet posts offered by Prime Minister Anwar Ibrahim until a special assembly on January 9. The delay prolongs political uncertainty in Malaysia's ruling coalition.",
+     "pourquoi": "",
+     "pays": [
+      "Malaysia"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/malaysias-umno-delays-decision-on-remaining-in-government-to-january",
+       "titre": "Malaysia's UMNO delays decision on remaining in government to January"
+      },
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451",
+       "titre": "Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Malaysia's UMNO delays Cabinet entry decision to January 9",
+     "fr": {
+      "titre": "En Malaisie, l'UMNO reporte au 9 janvier sa décision d'entrer au gouvernement",
+      "resume": "L'UMNO a repoussé à une assemblée extraordinaire le 9 janvier sa décision d'accepter les portefeuilles ministériels proposés par le Premier ministre Anwar Ibrahim. Ce délai prolonge l'incertitude politique au sein de la coalition au pouvoir en Malaisie.",
+      "pays": [
+       "Malaisie"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-29|Trump remarks describing Taiwan as part of China trigger backlash",
+     "emoji": "⚓",
+     "titre": "Pentagon report details Chinese carrier and fighter developments",
+     "resume": "A Pentagon report indicated China is advancing military options for a Taiwan invasion, including nuclear carrier construction and a sixth-generation naval fighter. It also questioned whether Beijing's nuclear arsenal will reach 1,000 warheads by 2030.",
+     "pourquoi": "",
+     "pays": [
+      "China",
+      "Taiwan",
+      "United States"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "The War Zone",
+       "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
+       "titre": "China Eying Sixth-Generation Naval Fighter: Pentagon Report"
+      },
+      {
+       "source": "公視新聞",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rWlRzeXBDbGFrT2p5dUJtNnphamxZdTZlVE5oRHdiUW5YVUpfR0tVZG5fSDBvQkRUYzRQM3FOWFVYdFJTQzFwLWp3NG0xZVE?oc=5",
+       "titre": "美公布《2026中國軍力報告》 示警中對台動武方針未變"
+      },
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+       "titre": "China making strides in options for invading Taiwan, Pentagon report says"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Pentagon report details Chinese carrier and fighter developments",
+     "fr": {
+      "titre": "Un rapport du Pentagone détaille les avancées chinoises sur les porte-avions et les chasseurs",
+      "resume": "Un rapport du Pentagone indique que la Chine étoffe ses options militaires en vue d'une invasion de Taïwan, développant notamment un porte-avions à propulsion nucléaire et un chasseur naval de sixième génération. Le document met également en doute la capacité de Pékin à atteindre 1 000 têtes nucléaires d'ici à 2030.",
+      "pays": [
+       "Chine",
+       "Taïwan",
+       "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "Taiwanese F-16 fighters collide on Arizona runway",
+     "resume": "Two Taiwanese F-16 fighter jets collided on the tarmac during ground operations at Tucson International Airport in Arizona. No injuries were reported, but both aircraft sustained damage.",
+     "pourquoi": "",
+     "pays": [
+      "Taiwan",
+      "United States"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona/",
+       "titre": "Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona"
+      },
+      {
+       "source": "ANTARA News Bangka Belitung",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjBpR1pzbWdkc0x3QmRGdk5MNzNsNXBQYk8wYzZMSXhxLWV0V3g4anhpekRNb2ZvLWRNd3FpQmJINmtzcTI5THIwYUVOZ3BNRG1TVFFUb253Z1F1UURSeGotX0dHX2pKbndibmNZWFdkYkx1d0xteEtoZmhIRXpKdTJiQUV2R0JZQnZMeXNkU1dFZDVwWnk1QmxnQkJxTi00UGZ6SG96TW54eUFUdGY4bElR0gG3AUFVX3lxTE5Ndlh4TzRZVGdIcXJCd3I3UVhNclh1a1ZhSWFxM0R2akpqcFpUVFJyVENjOUJtZmRzUFY0Tzl0ZEM4UFR2SGZZVzN0YjhVRnZab2pWZ0cwWEtDcWNSbTRDTHNacEZNRU1ZRGhvVE16OWhxQmZFRm9aSUN1Tkd5dU9NdEFKNkpEc1VCSTJoS0JWbGt0TGNQZEpFRHREOEJVSkxrVFFHVHJLTG56OEEzcXRlYTFycXpCNA?oc=5",
+       "titre": "Dua jet tempur F-16 Garda Nasional Arizona tabrakan di Bandara Tucson"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
+       "titre": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac"
+      }
+     ],
+     "visuel": {
+      "nom": "General Dynamics F-16 Fighting Falcon",
+      "description": "American multi-role fighter aircraft",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/960px-F-16_June_2008.jpg",
+      "page": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+      "type": "platform"
+     },
+     "id": "2026-12-31|Taiwanese F-16 fighters collide on Arizona runway",
+     "fr": {
+      "titre": "Deux chasseurs F-16 taïwanais entrent en collision sur une piste en Arizona",
+      "resume": "Deux avions de combat F-16 taïwanais se sont heurtés sur le tarmac lors de manœuvres au sol à l'aéroport international de Tucson, en Arizona. L'incident n'a fait aucun blessé, mais les deux appareils sont endommagés.",
+      "pays": [
+       "Taïwan",
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "elections",
+   "titre": "Elections & Politics",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🗳️",
+     "titre": "Kazakhstan ruling party proposes snap presidential election",
+     "resume": "Kazakhstan's ruling party suggested holding an early presidential election following recent constitutional referendums. The move aligns with a historical pattern of snap votes since independence.",
+     "pourquoi": "",
+     "pays": [
+      "Kazakhstan"
+     ],
+     "region": "Global",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "The Diplomat",
+       "url": "https://thediplomat.com/2026/12/kazakhstans-ruling-party-suggests-snap-presidential-election/",
+       "titre": "Kazakhstan’s Ruling Party Suggests Snap Presidential Election"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Kazakhstan ruling party proposes snap presidential election",
+     "fr": {
+      "titre": "Le parti au pouvoir au Kazakhstan propose une élection présidentielle anticipée",
+      "resume": "Le parti au pouvoir au Kazakhstan a suggéré d'organiser une élection présidentielle anticipée à la suite des récents référendums constitutionnels. Cette initiative s'inscrit dans la pratique récurrente des scrutins anticipés observée depuis l'indépendance.",
+      "pays": [
+       "Kazakhstan"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "defense_aerienne",
+   "titre": "Air & Missile Defence",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-29|Putin apologises for Russian missile incursion into Finland",
+     "emoji": "🚀",
+     "titre": "France evaluates direct interception of Russian missiles",
+     "resume": "French defence officials are evaluating direct interception of Russian missiles flying near NATO airspace over Ukraine. The proposal follows repeated airspace incursions, including a Kh-101 cruise missile incident in Finland.",
+     "pourquoi": "",
+     "pays": [
+      "France",
+      "Russia",
+      "Ukraine",
+      "Finland"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXZuNWVIbmRJbk81WFNGQkg4UVEzaFllZ3IwVTN1TmxuYXl2cnlPUFhKNkd4ZmdpeV82eDlFcWpHd0ZsRUdnbEV5cmhWT08wMUNtZXpVUS1EVFBCMTBzMjhoS2ZQU09FLUZzbGpmNFlIWDFuZzZoMVo2di1XTjZjRVp0YmM?oc=5",
+       "titre": "France Reviews Direct Interception of Russian Missiles Over Ukraine"
+      },
+      {
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/30/pour-proteger-lotan-le-general-bellanger-plaide-pour-linterception-des-missiles-russes-au-dessus-de-lukraine/",
+       "titre": "Pour protéger l’Otan, le général Bellanger plaide pour l’interception des missiles russes au-dessus de l’Ukraine"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|France evaluates direct interception of Russian missiles",
+     "fr": {
+      "titre": "La France étudie l'interception directe de missiles russes",
+      "resume": "Les autorités françaises de défense évaluent l'opportunité d'intercepter directement les missiles russes survolant l'Ukraine à proximité de l'espace aérien de l'OTAN. Cette réflexion fait suite à des incursions répétées, notamment un incident impliquant un missile de croisière Kh-101 en Finlande.",
+      "pays": [
+       "France",
+       "Russie",
+       "Ukraine",
+       "Finlande"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-28|Israel intensifies Lebanon strikes after killing Hezbollah chief of staff",
+     "emoji": "🛩️",
+     "titre": "Israeli strike hits passenger bus in northern Lebanon",
+     "resume": "An Israeli drone struck a passenger bus in Tripoli, northern Lebanon, claiming to target a Hezbollah arms shipment from Syria. Lebanese military authorities reported no weapons were found at the scene.",
+     "pourquoi": "",
+     "pays": [
+      "Israel",
+      "Lebanon",
+      "Syria"
+     ],
+     "region": "Middle East",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+       "titre": "Israeli strike in Tripoli marks first attack in northern Lebanon since June"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah",
+       "titre": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah"
+      },
+      {
+       "source": "The Times of Israel",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHotTDNGZGR6RE05V0JPRkFWOFdhQ09INFd2WmxuRGtlN3dqS2NfcTdJUW9BTkk1YURvNW5PUkR5T1ZfUWZmT2dvdEtrdjcyQzF0S2NaQndreUJQZ0ozVXF0QnMyeHlnSm10TnRialNWY255a0pSbTFIaDVmT0JJOFhQNWZDbi1fOU5xOFNiejV6UG80MXlrck5FdTJCRUVmc1VpdWxMdVF6cm5BMTJmeUNuUHE1eTBsUWE3aGM5SHpwVHBm?oc=5",
+       "titre": "IDF confirms strike in Lebanon’s Tripoli, says it targeted Hezbollah arms shipment"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Israeli strike hits passenger bus in northern Lebanon",
+     "fr": {
+      "titre": "Une frappe israélienne vise un bus de passagers dans le nord du Liban",
+      "resume": "Un drone israélien a frappé un bus de passagers à Tripoli, dans le nord du Liban, Israël affirmant viser un convoi d'armes du Hezbollah en provenance de Syrie. L'armée libanaise a indiqué qu'aucune arme n'avait été découverte sur place.",
+      "pays": [
+       "Israël",
+       "Liban",
+       "Syrie"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-30|Ukraine secures agreements for new air defence interceptors",
+     "emoji": "🛡️",
+     "titre": "Ukraine allocates €1bn EU loan for air defence and drones",
+     "resume": "Kyiv will direct €1 billion from an EU financial package to produce domestic air defence systems, jet-powered interceptors, and electronic warfare assets. The funds aim to reinforce critical infrastructure defences.",
+     "pourquoi": "",
+     "pays": [
+      "Ukraine"
+     ],
+     "region": "Russia-Ukraine",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "Unmanned airspace",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYlpXNEdUS2FzV3FCRFVEbm5XdVJjdGhLWDVtV1B1LTU3Qm9sLVdmVkozRERBSDhUTWpHV3JvTjJydmtuYVViZ3V1MERRd3llWFcxYlFXeFlHZmswZGl1dHJQVjlBeDc0VEtVVXpidWY5bmFMX0NqYjBDYjhaV3NsSndoM1FiTGJSamRGWFhnUXJtMkx0Y0xYQjlxMkVKT1o0NG54bHNKaThxM0VKTlRXSTd6MEt3SVJqTThtcWlLSDZ5bUhfZFpfdzFtUllmVkdsXzlUV2VZVktvQm5WUlFIMWJNWUlmOGNS?oc=5",
+       "titre": "Ukraine to reinforce Zaporizhzhia air defence with EW systems and jet-powered interceptors"
+      },
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEJPMXNfM01Jd09SRUJLbzVIX0d2MzlGb045VXdyRE1qNDFKOWpyc05FcXhkekFuTzVITjlnNFJBMGVUTER2dnp0QjN5d1pualF1S0Y5TXlnMkZnRGZHYTVFNlZyWlRJSlBHZHZHY3Z0NkVVcXFaMzJ3a3ozQ29lWHoxLTM3UlFUcUh6X3lOc2hhSFJvTkN1MWdWZGVPNkNrbWNKU1gxZFE3LTF4SkxQc203cXJTRWstWnUwei15T1B6S0Z2eXc?oc=5",
+       "titre": "Ukraine will spend €1 billion of its EU defence loan on drones, missiles and air defence production"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Ukraine allocates €1bn EU loan for air defence and drones",
+     "fr": {
+      "titre": "L'Ukraine consacre 1 milliard d'euros de prêts de l'UE à la défense antiaérienne et aux drones",
+      "resume": "Kiev va allouer 1 milliard d'euros issus d'un mécanisme financier de l'UE à la production locale de systèmes antiaériens, d'intercepteurs à réaction et d'équipements de guerre électronique. Ces fonds visent à renforcer la protection des infrastructures critiques.",
+      "pays": [
+       "Ukraine"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "industrie",
+   "titre": "Defence Industry & Contracts",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "📝",
+     "titre": "US Army accepts first M1E3 Abrams tank prototype",
+     "resume": "The US Army has taken delivery of the first M1E3 Abrams main battle tank prototype from General Dynamics Land Systems. The design features a three-person crew, unmanned turret, autoloader, and hybrid propulsion.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
+       "titre": "US Army accepts first M1E3 Abrams prototype"
+      },
+      {
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2026/12/30/lus-army-a-pris-possession-du-premier-prototype-de-son-futur-char-m1e3-abrams-concu-par-gdls/",
+       "titre": "L’US Army a pris possession du premier prototype de son futur char M1E3 Abrams, conçu par GDLS"
+      }
+     ],
+     "visuel": {
+      "nom": "M1 Abrams",
+      "description": "American third-generation main battle tank",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/M1A2_SEP_v3.jpg/960px-M1A2_SEP_v3.jpg",
+      "page": "https://en.wikipedia.org/wiki/M1_Abrams",
+      "type": "platform"
+     },
+     "id": "2026-12-31|US Army accepts first M1E3 Abrams tank prototype",
+     "fr": {
+      "titre": "L'US Army prend livraison du premier prototype du char M1E3 Abrams",
+      "resume": "L'US Army a réceptionné le premier prototype de char de combat M1E3 Abrams auprès de General Dynamics Land Systems. Le blindé intègre un équipage de trois militaires, une tourelle téléopérée, un rechargement automatique et une motorisation hybride.",
+      "pays": [
+       "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2026-12-28|Lockheed Martin to establish first overseas guided weapons facility in Australia",
+     "emoji": "🚀",
+     "titre": "Australia to manufacture PrSM missiles up to four years early",
+     "resume": "Australia announced that Lockheed Martin's local GMLRS manufacturing facility could begin producing Precision Strike Missiles by 2028. This accelerates original manufacturing timelines by up to four years.",
+     "pourquoi": "",
+     "pays": [
+      "Australia",
+      "United States"
+     ],
+     "region": "Oceania",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYTNVaFhrNFpRWDB4YWhBWE94dEZ2anppWks5ZFRFY3lwV3BtbmpTY3FxZzl4NFcyN0lPRXhiRE5aY3cwMWRJdVZzRTNpbUpHQ0JnVUdlSDJnOWFvYzdMeEhDb2xhWFhYVWtNRjdJM3pkdFRxenR0bzVremkyNHdJejZSTWxmQnE2RHFUbC1FbFZ2RlBWbnRzR3BRRWZXNzgyVi1aUFhQcXdSLTJiRWloTmJOOE5maUVqcnp3?oc=5",
+       "titre": "Australia says Lockheed Martin’s GMLRS plant could build PrSM missiles from 2028, up to four years early"
+      }
+     ],
+     "visuel": {
+      "nom": "Precision Strike Missile",
+      "description": "U.S. rocket artillery fired tactical ballistic missile",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg/960px-Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg",
+      "page": "https://en.wikipedia.org/wiki/Precision_Strike_Missile",
+      "type": "platform"
+     },
+     "id": "2026-12-31|Australia to manufacture PrSM missiles up to four years early",
+     "fr": {
+      "titre": "L'Australie avancera la fabrication de missiles PrSM de près de quatre ans",
+      "resume": "L'Australie a annoncé que l'usine locale de Lockheed Martin dédiée aux GMLRS pourrait débuter la production de missiles Precision Strike Missile dès 2028. Ce virage industriel raccourcit les délais initiaux de quatre ans.",
+      "pays": [
+       "Australie",
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "titre": "Ukraine / Russia",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🤝",
+     "titre": "Kremlin signals readiness for January peace talks",
+     "resume": "Kremlin aide Yuri Ushakov stated a new round of US-coordinated peace talks between Russia and Ukraine could take place in January. President Vladimir Putin urged Donald Trump for a permanent settlement rather than temporary truces.",
+     "pourquoi": "",
+     "pays": [
+      "Russia",
+      "Ukraine",
+      "United States"
+     ],
+     "region": "Russia-Ukraine",
+     "rubrique": "ukraine",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+       "titre": "New Ukraine peace talks possible in January, Kremlin says"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says",
+       "titre": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Kremlin signals readiness for January peace talks",
+     "fr": {
+      "titre": "Le Kremlin se dit ouvert à des négociations de paix en janvier",
+      "resume": "Le conseiller du Kremlin Iouri Ouchakov a déclaré qu'un nouveau cycle de négociations de paix entre Moscou et Kiev, sous l'égide des États-Unis, pourrait intervenir en janvier. Le président Vladimir Poutine a enjoint Donald Trump de rechercher un règlement permanent plutôt que des trêves temporaires.",
+      "pays": [
+       "Russie",
+       "Ukraine",
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "moyen_orient",
+   "titre": "Middle East",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-30|Houthis attack Saudi energy infrastructure as regional strikes intensify",
+     "emoji": "⚠️",
+     "titre": "US weighs renewed Iran action as Hormuz tanker strikes continue",
+     "resume": "Top US national security advisers met to discuss potential renewed strikes against Iran as additional oil tankers caught fire in the Strait of Hormuz. The military escalation follows multiple mine detonations in the strategic waterway.",
+     "pourquoi": "",
+     "pays": [
+      "Iran",
+      "United States"
+     ],
+     "region": "Middle East",
+     "rubrique": "moyen_orient",
+     "liens": [
+      {
+       "source": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5",
+       "titre": "Trump reportedly mulling new attacks on Iran"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+       "titre": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines"
+      },
+      {
+       "source": "The Times of Israel",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdGZZMUhZdVJlaC1ZTUZOSzZvbm5OaDV3OUhOcEZfbzFYaE1weFg3S0wyeDMxZWtaaW9YOERWWTItVnVPa3pPZl9LeU1MaXpkOXZuUGxPR1RiUF84MFVUeHZmSkRrZDgweEtVS0VNb1A4QUlVbS1UVmtGQlJ0YWIzQXhWb1VGUGFNakJYYi1GYlBZdGJ5VFZUaVQwcWUxSzR6TEpENWxWUGgxMWNwdEwwaWpZdkhsajU3MHEyRGNTd0EyQjkxVWc?oc=5",
+       "titre": "Israel on high alert as Trump huddles with aides on whether to renew Iran strikes"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say",
+       "titre": "Trump aides meet on Iran next steps, possibly Cuba, sources say"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|US weighs renewed Iran action as Hormuz tanker strikes continue",
+     "fr": {
+      "titre": "Washington étudie de nouvelles représailles contre l'Iran face aux attaques de pétroliers dans le détroit d'Ormuz",
+      "resume": "Les plus hauts responsables de la sécurité nationale américaine se sont réunis pour examiner d'éventuelles frappes ciblées contre l'Iran, alors que plusieurs pétroliers ont pris feu dans le détroit d'Ormuz. Cette escalade militaire fait suite à plusieurs explosions de mines dans ce goulet maritime stratégique.",
+      "pays": [
+       "Iran",
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "titre": "Europe",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Russia plans 4,000 troop deployment to Kaliningrad",
+     "resume": "NATO officials reported that Russia plans to redeploy up to 4,000 soldiers to its Kaliningrad exclave. The military movement follows escalating tensions along NATO's eastern flank.",
+     "pourquoi": "",
+     "pays": [
+      "Russia"
+     ],
+     "region": "Europe",
+     "rubrique": "europe",
+     "liens": [
+      {
+       "source": "The Straits Times",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbW1mVEdDd3FTdDdTbDhWelhUNWFad2MwSVhxaUM4c3J1SWhwTzJhanJGOTlXN2pycEkyVzVBbXN1WXBldXA4YnNxUkNhTm0wNnFRaEZPaXdvQ1NScFEtd0l3RDFQMzhxd1lnUDhPdXlQZEk1Z2t1NFdXZTFhdVlkQUpYekYzT1ZhZVVzcnNEeEJXS0lqTWpnUDNtcjhHZVZHdEFVeXVpS1lPZmdqU1VhZg?oc=5",
+       "titre": "Russia to redeploy up to 4,000 troops to Kaliningrad, says NATO general"
+      },
+      {
+       "source": "Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOXzhZLXdiWEFBVE9nT1JSX2I1UE0tZjFyVmhISnItcmV2dnExQkcxWmZic0puMXdjSUFGUXg3RmxuNDJPSUtHTzQ2RzZLMFdHRk9vVGg1R3NRYnJCMFM1WVJ4azhOcWxuT3ROM192X2F6QWhVRkdYX0hzUy1pMWV6V1FpRUtWR1Y2TFdPX0x4d2RSbUVCQU5jcVBHRTg1SmRDcUZfTHVQNlJFQkplMWN6ZkdUV282a1ZvX3NyUW9OTW5wbE9BZ2ZF?oc=5",
+       "titre": "Kaliningrad : Moscou va renforcer ses troupes de près de 4 000 soldats, selon l’Otan"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|Russia plans 4,000 troop deployment to Kaliningrad",
+     "fr": {
+      "titre": "La Russie prévoit de déployer 4 000 soldats à Kaliningrad",
+      "resume": "Des responsables de l'OTAN rapportent que la Russie prévoit de redéployer jusqu'à 4 000 soldats dans son enclave de Kaliningrad. Ces mouvements de troupes interviennent dans un contexte de fortes tensions sur le flanc oriental de l'Alliance.",
+      "pays": [
+       "Russie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "titre": "Emerging Tech",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-29|Pentagon offers $300k prize for interceptors targeting jet drones",
+     "emoji": "🛩️",
+     "titre": "US forces deploy autonomous high-speed drone interceptor",
+     "resume": "US SOCOM and the Marine Corps have fielded an autonomous drone-killing platform capable of speeds near 200 mph. The system is designed to intercept low-cost kamikaze UAVs like the Shahed.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "tech",
+     "liens": [
+      {
+       "source": "Defense News",
+       "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+       "titre": "SOCOM, Marines get autonomous drone killer that can take out Shaheds"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|US forces deploy autonomous high-speed drone interceptor",
+     "fr": {
+      "titre": "L'armée américaine déploie un drone intercepteur autonome à grande vitesse",
+      "resume": "L'US SOCOM et le Marine Corps ont déployé un système autonome d'interception anti-drones capable de voler à près de 320 km/h. La plateforme est conçue pour neutraliser les drones suicides low cost comme les Shahed.",
+      "pays": [
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "economie",
+   "titre": "Economy & Sanctions",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-29|US AI chip export bill becomes law without Trump's signature",
+     "emoji": "💰",
+     "titre": "US AI semiconductor export controls to China take effect",
+     "resume": "Sweeping US export controls barring advanced AI semiconductors and manufacturing equipment from China become law on January 2. Beijing warned of measured retaliation and criticized Taiwan's involvement in US chip supply chains.",
+     "pourquoi": "",
+     "pays": [
+      "United States",
+      "China",
+      "Taiwan"
+     ],
+     "region": "Global",
+     "rubrique": "economie",
+     "liens": [
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/east-asia/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show",
+       "titre": "China reliant on foreign chipmaking gear as US curbs loom, records show"
+      },
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
+       "titre": "China set to start with measured retaliation over U.S. chip curbs"
+      },
+      {
+       "source": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
+       "titre": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know."
+      },
+      {
+       "source": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEVuTlVLcE0yemVfLXU4TnpBTGZJUzA5X2lidjJ0c3FrTWpMaUppbWlTUjVTd0p3TWhmaVlaS0dLalJiME5tX0RQcE9icDItbHJFZ3NVRUxhREVkV1VnREUyQTAwcGdUS1l3UnNIMjZTNHJseEFfRDVXSzVkdjktLUI5M1llTDFRN3BhZVBMdnFibGJTd1RMVk1IeThuUnZwaGV6cVJKSjNkTU5oRUlYaFM1V3psR0JVRy1COHhxMlF6ZHBoaGdJZ2tuYkJuNDJ1X001cw?oc=5",
+       "titre": "U.S.-China chip curbs risk retaliation, not just rare earths: Asia Society Policy Institute's Cutler"
+      }
+     ],
+     "visuel": null,
+     "id": "2026-12-31|US AI semiconductor export controls to China take effect",
+     "fr": {
+      "titre": "Entrée en vigueur des restrictions américaines sur l'exportation de semi-conducteurs d'IA vers la Chine",
+      "resume": "De rigoureuses restrictions américaines interdisant l'exportation vers la Chine de semi-conducteurs d'IA de pointe et d'équipements de fabrication entrent en vigueur le 2 janvier. Pékin a promis une riposte proportionnée et dénoncé l'implication de Taïwan dans la chaîne d'approvisionnement technologique des États-Unis.",
+      "pays": [
+       "États-Unis",
+       "Chine",
+       "Taïwan"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "January 2",
+   "quoi": "Entry into force of new US export controls banning advanced AI chip sales and gear to China",
+   "liens": [
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
+     "titre": "China set to start with measured retaliation over U.S. chip curbs"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
+     "titre": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know."
+    }
+   ]
+  },
+  {
+   "quand": "January 9",
+   "quoi": "UMNO special general assembly to decide on remaining in Malaysia's Cabinet",
+   "liens": [
+    {
+     "source": "CNA Asie",
+     "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451",
+     "titre": "Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9"
+    },
+    {
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/se-asia/umno-kicks-decision-to-return-to-anwars-cabinet-to-jan-9",
+     "titre": "UMNO kicks decision to return to Anwar’s Cabinet to Jan 9"
+    }
+   ]
+  },
+  {
+   "quand": "January 2027",
+   "quoi": "Proposed US-brokered peace negotiations between Russia and Ukraine",
+   "liens": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+     "titre": "New Ukraine peace talks possible in January, Kremlin says"
+    },
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says",
+     "titre": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says"
+    }
+   ]
+  }
+ ],
+ "hebdo": null,
+ "stats": {
+  "articles": 386,
+  "sources": 53
+ },
+ "fr": {
+  "accroche": [
+   "La Turquie retire ses S-400 russes et dégage la voie vers le F-35 américain",
+   "L'Ukraine et la Russie entament une trêve pour le Nouvel An après un vaste échange de prisonniers",
+   "Singapour durcit sa cybersécurité bancaire après une attaque contre Maybank et des fuites sanitaires"
+  ],
+  "a_surveiller": [
+   {
+    "quand": "2 janvier",
+    "quoi": "Entrée en vigueur des nouvelles restrictions américaines sur l'exportation d'équipements et de puces d'IA avancées vers la Chine"
+   },
+   {
+    "quand": "9 janvier",
+    "quoi": "Assemblée générale extraordinaire de l'UMNO pour statuer sur sa présence au sein du gouvernement malaisien"
+   },
+   {
+    "quand": "Janvier 2027",
+    "quoi": "Proposition de pourparlers de paix entre la Russie et l'Ukraine sous médiation américaine"
+   }
+  ]
+ }
+}
