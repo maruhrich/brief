@@ -1,0 +1,1018 @@
+{
+ "date": "2027-01-01",
+ "date_label": "Friday, January 1, 2027",
+ "genere_le": "2027-01-01T11:19:58+08:00",
+ "mode": "ia",
+ "modele": "gemini-flash-latest",
+ "accroche": [
+  "Pyongyang claims ballistic missile interception as Kim visits munitions plant",
+  "Singapore mobilises national defences after surge in December cyberattacks",
+  "Trump pauses imminent Iran strikes while intelligence contradicts Cuba claims"
+ ],
+ "essentiel": [
+  {
+   "suite": false,
+   "remplace": null,
+   "emoji": "🛡️",
+   "titre": "Pyongyang claims breakthrough in ballistic missile interception",
+   "resume": "North Korean leader Kim Jong Un visited a munitions facility, touting a successful air defence test against ballistic targets. Kim declared Pyongyang has achieved advanced missile defence capabilities to deter external strikes.",
+   "pourquoi": "",
+   "pays": [
+    "North Korea",
+    "South Korea",
+    "United States"
+   ],
+   "region": "North-East Asia",
+   "rubrique": "defense_aerienne",
+   "liens": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+     "titre": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes"
+    },
+    {
+     "source": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGYxT3NsOXNKWUR1QVh3OHQxdTRraENkemc0WTJ3STR3MTQ4TXZTeC1PanBlS0NPQkE3OFNJLUsxMDNtVF9ORjctOGxKS3Q5NzFya1dmZURBMVl1NXFMZFFCUmF4RmZrZF9OLUVDTlB1YTFnQV9Dak9XVTdXWk43SE1PTDgtT2tlSHRhWnZlREd3Tjd5OXUzbDE5ZS0xQnNxaUdsaWZYLWhZQdIBX0FVX3lxTE5BcFlQaDYtdzVoVWowck9QbS1kcXd3dXJxdXVMcEoyU2hCZWFEaDZ6djZLM0dOdm5UNnVFSW9xZGdLWV9yUzFtT09KSVpaNzhkSjFhTkpDb05wZUhrYWFj?oc=5",
+     "titre": "김정은, 새해 벽두 “각이한 탄도미사일 요격 성공”…‘우리는 쿠바와 다르다’ 강조"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zS0YzbmFPS0pnaEZGVmYtQ0VZVURTdTNxVXBDVzRjWUNyb2tua3pEV0lMVF9OR1piYWZlbkRSNVJndkFLWkM3Y09xeWFpQUVsZzdBT2hn?oc=5",
+     "titre": "North Korea: 'Successful Air Defense Interception of a Ballistic Missile'; JCS: 'Monitoring From Launch'"
+    },
+    {
+     "source": "Yonhap (Corée du Nord)",
+     "url": "https://en.yna.co.kr/view/AEN20270101001700315",
+     "titre": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception"
+    }
+   ],
+   "visuel": null,
+   "id": "2027-01-01|Pyongyang claims breakthrough in ballistic missile interception",
+   "fr": {
+    "titre": "Pyongyang revendique une avancée dans l'interception de missiles balistiques",
+    "resume": "Le dirigeant nord-coréen Kim Jong-un a visité une usine d'armement, vantant le succès d'un essai de défense antiaérienne contre des cibles balistiques. Il a affirmé que Pyongyang disposait désormais de capacités de défense antimissile avancées pour dissuader toute frappe extérieure.",
+    "pays": [
+     "Corée du Nord",
+     "Corée du Sud",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-31|Singapore addresses major banking and health data breaches",
+   "emoji": "🇸🇬",
+   "titre": "Singapore mobilises resources against severe surge in cyberattacks",
+   "resume": "Prime Minister Lawrence Wong announced full resource mobilisation after December cyberattacks exceeded the previous four months combined. The Health Ministry affirmed core infrastructure remains secure despite breaches at healthcare support vendors.",
+   "pourquoi": "",
+   "pays": [
+    "Singapore"
+   ],
+   "region": "South-East Asia",
+   "rubrique": "asie",
+   "liens": [
+    {
+     "source": "Straits Times Singapour",
+     "url": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore",
+     "titre": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore"
+    },
+    {
+     "source": "CNA Singapour",
+     "url": "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481",
+     "titre": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing"
+    }
+   ],
+   "visuel": null,
+   "id": "2027-01-01|Singapore mobilises resources against severe surge in cyberattacks",
+   "fr": {
+    "titre": "Singapour mobilise ses ressources face à une forte recrudescence de cyberattaques",
+    "resume": "Le Premier ministre Lawrence Wong a annoncé une mobilisation générale des ressources après un mois de décembre où les cyberattaques ont dépassé le total des quatre mois précédents. Le ministère de la Santé a affirmé que les infrastructures critiques restaient sécurisées malgré des intrusions chez des prestataires médicaux.",
+    "pays": [
+     "Singapour"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-31|US weighs renewed Iran action as Hormuz tanker strikes continue",
+   "emoji": "⚠️",
+   "titre": "Trump pauses imminent Iran action amid Strait of Hormuz naval tensions",
+   "resume": "US President Donald Trump stated no strikes against Iran are imminent, though options remain under review. Tehran warned it is prepared for war as naval mines damaged commercial tankers in regional waterways.",
+   "pourquoi": "",
+   "pays": [
+    "United States",
+    "Iran",
+    "Israel"
+   ],
+   "region": "Middle East",
+   "rubrique": "moyen_orient",
+   "liens": [
+    {
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5",
+     "titre": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+     "titre": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’"
+    },
+    {
+     "source": "The War Zone",
+     "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+     "titre": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+     "titre": "Oil surges 7% as Trump weighs resuming Iran strikes"
+    }
+   ],
+   "visuel": null,
+   "id": "2027-01-01|Trump pauses imminent Iran action amid Strait of Hormuz naval tensions",
+   "fr": {
+    "titre": "Trump suspend toute action imminente contre l'Iran sur fond de tensions navales dans le détroit d'Ormuz",
+    "resume": "Le président américain Donald Trump a déclaré qu'aucune frappe contre l'Iran n'était imminente, bien que les options restent à l'étude. Téhéran a prévenu être prêt à la guerre, alors que des mines navales ont endommagé des pétroliers commerciaux dans les voies navigables de la région.",
+    "pays": [
+     "États-Unis",
+     "Iran",
+     "Israël"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-29|Trump remarks describing Taiwan as part of China trigger backlash",
+   "emoji": "🤝",
+   "titre": "Lai rejects Beijing claims after Trump remarks as Xi urges reunification",
+   "resume": "President Lai Ching-te declared Taiwan and China are distinct, citing semiconductor investments in the US and urging military preparedness. In his New Year speech, Xi Jinping called for Taiwanese support for peaceful reunification.",
+   "pourquoi": "",
+   "pays": [
+    "Taiwan",
+    "China",
+    "United States"
+   ],
+   "region": "North-East Asia",
+   "rubrique": "asie",
+   "liens": [
+    {
+     "source": "軍事新聞通訊社",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFUzQ3gyVzluRnNiMUFsTWprMWFNcmFzVUEydUxPcHBlQUJIMFFsMndMTXAtOERnV3N0M3dYWjdLN3hBejBkVFVPZWh2OU0wTWRfdWNubHhNaXJGeldKaFg0TXExTDFKUnZiejJwMHVKX2N3MU5oTjJzN1ZjM1A2R3NjNnFkWW8?oc=5",
+     "titre": "賴總統出席元旦升旗典禮 與國人共同迎新年"
+    },
+    {
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/east-asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark",
+     "titre": "Taiwan president says ‘Taiwan is Taiwan, China is China’ after Trump remark"
+    },
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+     "titre": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+     "titre": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address"
+    }
+   ],
+   "visuel": null,
+   "id": "2027-01-01|Lai rejects Beijing claims after Trump remarks as Xi urges reunification",
+   "fr": {
+    "titre": "Lai rejette les revendications de Pékin après les propos de Trump, tandis que Xi appelle à la réunification",
+    "resume": "Le président Lai Ching-te a déclaré que Taïwan et la Chine étaient distincts, mettant en avant les investissements taïwanais dans les semi-conducteurs aux États-Unis et appelant à la préparation militaire. Dans son discours du Nouvel An, Xi Jinping a appelé la population taïwanaise à soutenir une réunification pacifique.",
+    "pays": [
+     "Taïwan",
+     "Chine",
+     "États-Unis"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2026-12-31|Cuba rejects US justification for Havana strikes",
+   "emoji": "🔍",
+   "titre": "US intelligence finds no evidence of Cuban missile programme",
+   "resume": "US intelligence agencies have found no evidence that Cuba possesses the missile development programme cited by Donald Trump to justify recent air strikes. Trump reiterated claims of potential drone threats against his Florida estate.",
+   "pourquoi": "",
+   "pays": [
+    "United States",
+    "Cuba"
+   ],
+   "region": "Americas",
+   "rubrique": "monde",
+   "liens": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "titre": "Trump says US working to get stranded Americans out of Cuba"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/cuba-us-intelligence-not-developing-missiles-6744316",
+     "titre": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say"
+    },
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida",
+     "titre": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nSWFlVi1mS3dEclJXRnFRRlljRFlWamtSRXZqcy1zMmlJcS1HWS1jc3FIVzloNEtwWDNJYmdHMWt5YjNSaGQzNVdWNTBKOEFwbmZDTjg2MTI4bTRD?oc=5",
+     "titre": "트럼프 지목한 쿠바 미사일 대체 어디에…\"美 정보당국도 확인 못 해\""
+    }
+   ],
+   "visuel": null,
+   "id": "2027-01-01|US intelligence finds no evidence of Cuban missile programme",
+   "fr": {
+    "titre": "Le renseignement américain ne trouve aucune preuve d'un programme de missiles cubain",
+    "resume": "Les agences de renseignement américaines n'ont trouvé aucune preuve attestant que Cuba possède le programme de développement de missiles invoqué par Donald Trump pour justifier de récentes frappes aériennes. Trump a réitéré ses allégations concernant de potentielles menaces de drones contre sa résidence en Floride.",
+    "pays": [
+     "États-Unis",
+     "Cuba"
+    ]
+   }
+  }
+ ],
+ "rubriques": [
+  {
+   "id": "airbus",
+   "titre": "Airbus News",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "✈️",
+     "titre": "Turkish Airlines converts 25 A350-900 orders to A350-1000s",
+     "resume": "Turkish Airlines has restructured its widebody order book with Airbus, switching 25 A350-900 aircraft to the larger A350-1000 variant. The decision reflects carrier efforts to expand long-haul passenger and cargo capacity.",
+     "pourquoi": "",
+     "pays": [
+      "Turkey",
+      "France"
+     ],
+     "region": "Europe",
+     "rubrique": "airbus",
+     "liens": [
+      {
+       "source": "AeroTime",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZDRCSVVYZkxFMjFyNGZGY2gzR1pBUDZhWVE3dllqemVnOGZud1owOFpmQzl1R1pqOTBuSG84ckdzMlZjWVNCRmFlclNSam15WmtJMXZMRUhGblNlUTFVb1htME1wS0tCU1NwUkt2UFpaR2tlNWhNNjhwd05ickhHNVh5WTE4blg5U1U4dnZqNm93M3lUYklpSld1OTFsZzJxOXYzeHFDWjFPYmhERlHSAbMBQVVfeXFMT0Rha2R6cUxBbV9HZkNIX2ZvdzZUUlpMS3BHRjk2VTJuSmxOZXV5aWtCRm1XTEFfaGRkMWU1UVNFRHgwQWJvdkhoVHpscndMb2N2ekxVa2NLbTNrTGNWMTZHMzFxVnJscldIQmwwSTV4N2FUcWhzeWFvNDF5bWlZNVJGVW4wTWR0Q2FfOXhaRXJrcnFfanVhRlJRemcyalh1eTJjNGdlY1libDF4SGRVYWdqMk0?oc=5",
+       "titre": "Turkish Airlines reshapes Airbus order, switches 25 A350-900s to A350-1000s"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Turkish Airlines converts 25 A350-900 orders to A350-1000s",
+     "fr": {
+      "titre": "Turkish Airlines convertit 25 commandes d'A350-900 en A350-1000",
+      "resume": "Turkish Airlines a restructuré son carnet de commandes de gros-porteurs auprès d'Airbus, convertissant 25 appareils A350-900 vers la version plus grande A350-1000. Cette décision reflète la volonté du transporteur d'accroître ses capacités passagers et fret sur le long-courrier.",
+      "pays": [
+       "Turquie",
+       "France"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "📝",
+     "titre": "Air Europa and AerCap agree financing for 17 Airbus A350-900s",
+     "resume": "Air Europa has formed an alliance with lessor AerCap to finance up to 17 new Airbus A350-900 widebody aircraft. The arrangement supports the Spanish carrier's long-haul fleet renewal and transatlantic operations.",
+     "pourquoi": "",
+     "pays": [
+      "Spain",
+      "Ireland",
+      "France"
+     ],
+     "region": "Europe",
+     "rubrique": "airbus",
+     "liens": [
+      {
+       "source": "AeroTime",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHZveTg3cThfWU0xalE3ZHZDLUdYajEzYnBzNEQwY0M5NFVIWWxocXUyaFJaVzM2dHA5TVZiVFROd1doVWJtNGcwV2UxUzREN0pnazNLMTJkRjBRdy1oSVVMMGpEVzBKMzVqUEFMTVVYRFVtSGc2ZjNvbHN6a2JpSld0VEZpZ2lSUUMzYXJyQkXSAZYBQVVfeXFMT2VDSHFnT3VUQkNjMjdrRTkyUkEyMklXejZKSXRaZk1QR0plbXFzRWxoOHduZFVJeXFXTjNLQTJhSXlmZXBob3dwdVc1VXE1d0hDWlJOb1hlRFZub2U3b3RGVzlmaXphci1GNG1aMWdCT0FUU1libURVbnVqUFAwYkZWNUM3REVyVlNMaDVwNEJHcW1ILWdB?oc=5",
+       "titre": "Air Europa and AerCap form ‘innovative’ alliance to finance up to 17 A350s"
+      },
+      {
+       "source": "FlightGlobal",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0hwOVViVU1NOGdXdXQtME1UUEJDeGFLekZOaFZyN1ZyaTR2M0R3NmxoWmpUNXVtYUpKdFMwQzlZZVdtRWtFcWY4STdlX21hakh6YTJ4dFZ4YkJheXNsVW9BVHZ4Y0ZXMUNDaS1jMFR6bnYtNi1mTnFRQ1ItMjE3ZUdBckdFNGltLVFYbmFjUTNDNEhQeXh5N3lxcS02RlY2cGNISXlUUU5HSnNRelg2RkFpY0FtYjhSXzNZ?oc=5",
+       "titre": "Air Europa enters joint venture deal with AerCap to finance 17 A350-900s"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdzczNGFTeFRDUTNtNU1vRDB0dXlOQjNxS2s1VTZTTGtENFp3VjV0TUtLSHhnZDQ2dEpnQXE4REE4XzJVc2xORHY5U1g2cDROM2ZKM0ltaDY0d0ZiTUhLQWduZG1FTnJiN1phNGNuNGRjSkR0aUtScXlkRGdSSGRyOEFxYURVQ2JJNXJlcW1QSW5Dd29XTm5NaWh2SzNkajkxLWttMjc0elUwXzdZdzhkMzZQRXNuR0Q1a3VCbGllME5pNThfVHI0UXcyZHhrWndyaTRR?oc=5",
+       "titre": "Air Europa teams up with AerCap to finance up to 17 new Airbus A350-900 aircraft"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Air Europa and AerCap agree financing for 17 Airbus A350-900s",
+     "fr": {
+      "titre": "Air Europa et AerCap s'accordent sur le financement de 17 Airbus A350-900",
+      "resume": "Air Europa s'est alliée au loueur AerCap pour financer jusqu'à 17 nouveaux gros-porteurs Airbus A350-900. L'accord soutient le renouvellement de la flotte long-courrier de la compagnie espagnole et ses opérations transatlantiques.",
+      "pays": [
+       "Espagne",
+       "Irlande",
+       "France"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "titre": "World",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🤝",
+     "titre": "DR Congo and FRN rebel alliance agree one-month humanitarian truce",
+     "resume": "The Democratic Republic of Congo government and the anti-government FRN rebel coalition enacted a 30-day humanitarian ceasefire on December 31. The truce aims to enable aid access and health responses to an Ebola outbreak.",
+     "pourquoi": "",
+     "pays": [
+      "Democratic Republic of the Congo"
+     ],
+     "region": "Africa",
+     "rubrique": "monde",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+       "titre": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
+       "titre": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|DR Congo and FRN rebel alliance agree one-month humanitarian truce",
+     "fr": {
+      "titre": "La RD Congo et l'alliance rebelle FRN s'accordent sur une trêve humanitaire d'un mois",
+      "resume": "Le gouvernement de la République démocratique du Congo et la coalition rebelle antigouvernementale FRN ont instauré un cessez-le-feu humanitaire de 30 jours le 31 décembre. La trêve vise à permettre l'accès des secours et la riposte sanitaire face à une épidémie d'Ebola.",
+      "pays": [
+       "République démocratique du Congo"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "asie",
+   "titre": "APAC",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🇸🇬",
+     "titre": "Johor Bahru-Singapore RTS Link completes trial runs ahead of February launch",
+     "resume": "The cross-border rapid transit link between Johor Bahru and Singapore concluded systems integration and trial operations. The rail project enters final safety certification and licensing ahead of scheduled passenger service in February.",
+     "pourquoi": "",
+     "pays": [
+      "Singapore",
+      "Malaysia"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
+       "titre": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening"
+      },
+      {
+       "source": "Straits Times Singapour",
+       "url": "https://www.straitstimes.com/singapore/transport/jb-spore-rts-link-trial-runs-and-system-tests-complete-next-stage-is-safety-certification-licences",
+       "titre": "JB-S’pore RTS Link trial runs and system tests complete, next stage is safety certification, licences"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Johor Bahru-Singapore RTS Link completes trial runs ahead of February launch",
+     "fr": {
+      "titre": "La liaison RTS Johor Bahru-Singapour achève ses essais avant son lancement en février",
+      "resume": "La liaison ferroviaire transfrontalière entre Johor Bahru et Singapour a conclu l'intégration de ses systèmes et ses essais d'exploitation. Le projet entre dans la phase finale d'homologation et de certification de sécurité avant sa mise en service commerciale prévue en février.",
+      "pays": [
+       "Singapour",
+       "Malaisie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚠️",
+     "titre": "Avalanche in Indian Kashmir leaves at least 65 dead in Gurez valley",
+     "resume": "A devastating avalanche buried the village of GG Sheikh in Indian-administered Kashmir following the heaviest snowfall in decades. Authorities confirmed at least 65 deaths, with severed communications and severe weather hampering rescue operations.",
+     "pourquoi": "",
+     "pays": [
+      "India"
+     ],
+     "region": "South Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "BBC Asia",
+       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+       "titre": "At least 60 dead after avalanche buries Kashmir village"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+       "titre": "Gurez avalanche in Kashmir region reported days after it struck"
+      },
+      {
+       "source": "The Diplomat",
+       "url": "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/",
+       "titre": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir"
+      },
+      {
+       "source": "RFI Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues",
+       "titre": "Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Avalanche in Indian Kashmir leaves at least 65 dead in Gurez valley",
+     "fr": {
+      "titre": "Une avalanche au Cachemire indien fait au moins 65 morts dans la vallée de Gurez",
+      "resume": "Une avalanche dévastatrice a enseveli le village de GG Sheikh, dans le Cachemire sous administration indienne, après les plus fortes chutes de neige enregistrées depuis des décennies. Les autorités ont confirmé au moins 65 morts, les coupures de communications et les intempéries entravant les secours.",
+      "pays": [
+       "Inde"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛩️",
+     "titre": "US Marine Corps conducts first F-35B LRASM loading drill in Japan",
+     "resume": "The US Marine Corps conducted its first Western Pacific loading drill of AGM-158C Long-Range Anti-Ship Missiles onto F-35B stealth fighters at MCAS Iwakuni. The exercise demonstrates expanded maritime strike capabilities in the region.",
+     "pourquoi": "",
+     "pays": [
+      "United States",
+      "Japan"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Naval News",
+       "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
+       "titre": "U.S. Marine Corps F-35B Loads LRASM in Japan"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|US Marine Corps conducts first F-35B LRASM loading drill in Japan",
+     "fr": {
+      "titre": "L'US Marine Corps mène au Japon son premier exercice de chargement de LRASM sur F-35B",
+      "resume": "L'US Marine Corps a réalisé sur la base de MCAS Iwakuni son premier exercice dans le Pacifique occidental de chargement de missiles antinavires à longue portée AGM-158C (LRASM) sur des chasseurs furtifs F-35B. L'entraînement illustre l'extension des capacités de frappe maritime dans la région.",
+      "pays": [
+       "États-Unis",
+       "Japon"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "elections",
+   "titre": "Elections & Politics",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🗳️",
+     "titre": "Democratic majorities take control of US Congress",
+     "resume": "The 120th US Congress convenes with Democrats holding majorities of 260-175 in the House and 56-44 in the Senate following the midterms. The legislative shift sets up intensified oversight of Donald Trump's administration and foreign policies.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "elections",
+     "liens": [
+      {
+       "source": "CNA Monde",
+       "url": "https://www.channelnewsasia.com/world/new-us-congress-donald-trump-collision-course-democrats-6744511",
+       "titre": "New US Congress sets Trump on collision course with Democrats"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Democratic majorities take control of US Congress",
+     "fr": {
+      "titre": "Les majorités démocrates prennent le contrôle du Congrès américain",
+      "resume": "Le 120e Congrès des États-Unis s'est ouvert avec une majorité démocrate de 260 sièges contre 175 à la Chambre des représentants et de 56 contre 44 au Sénat après les élections de mi-mandat. Cette nouvelle donne parlementaire annonce un contrôle renforcé de l'administration et de la politique étrangère de Donald Trump.",
+      "pays": [
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "defense_aerienne",
+   "titre": "Air & Missile Defence",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Israel successfully tests upgraded Iron Dome against missiles and drones",
+     "resume": "Israel's Ministry of Defense announced successful live trials of an upgraded Iron Dome system incorporating operational lessons from recent conflicts. The enhanced configuration demonstrated capability against simultaneous barrages of rockets, cruise missiles, and unmanned aircraft.",
+     "pourquoi": "",
+     "pays": [
+      "Israel"
+     ],
+     "region": "Middle East",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "The Times of Israël",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0x5SVhqWDVULWtzWk9hX0o3ZFRyVjlZc2o1Z0ItN202RU1HdENJVlNFal81NlJQRnVSZVY2NDJpYlpoOGZ6b2NPTm5FRVhMcFh0c085eVNrWi1CbXFmYVdpYk45ajQ0WWxpNG56cm9qWC1ldkRhYjdaUWthSnpMZ1RielZpMy12MU96elB3ZmQxX3VjN0hlQ2pyYjlzcHFBVWtENUUxRWNyT0xicDEzYWF1cnZaQVNIWkRhcThIXzRaazFvREE3akRVRTlURkx2NGtQZkQwV3J3UURzakd0aDRB?oc=5",
+       "titre": "Le Dôme de fer a mené un essai intégrant \"les enseignements tirés de la guerre et de nouvelles capacités\""
+      },
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV09VQWxVOW8wUnA4WVA3Z3dOdDlqVWFHN3huR1pSY2h4RXBjOVlTbTJrNGliMm56RGJnM0tVeVJWeGFJbWFRUGtOY1A3ZWEtMTlSRC1WSXVJbXdXOWtFZzI1ckJHcXVwR3NCVEVsdmVheGxiRG9aMDJUT3l3Vjk5OGNHa21BbC1XeG5xWnBRM181V1B3WmpYYmpUSEVDZm1WTW1YOUZlWGJxTGktZ2xDTDBfQ2NHRGlSR1g1NEo0RElmU25IOG9sX245N2M0TEZS?oc=5",
+       "titre": "Israel says upgraded Iron Dome system proved itself against rockets, cruise missiles and drones in new test"
+      }
+     ],
+     "visuel": {
+      "nom": "Iron Dome",
+      "description": "Israeli air defense system",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/IDF_Iron_Dome_2021.jpg/960px-IDF_Iron_Dome_2021.jpg",
+      "page": "https://en.wikipedia.org/wiki/Iron_Dome",
+      "type": "platform"
+     },
+     "id": "2027-01-01|Israel successfully tests upgraded Iron Dome against missiles and drones",
+     "fr": {
+      "titre": "Israël teste avec succès une version modernisée du Dôme de fer contre missiles et drones",
+      "resume": "Le ministère israélien de la Défense a annoncé la réussite d'essais en conditions réelles d'une version modernisée du système Dôme de fer, intégrant les retours d'expérience opérationnels des récents conflits. La configuration optimisée a démontré son efficacité face à des salves simultanées de roquettes, de missiles de croisière et de drones.",
+      "pays": [
+       "Israël"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚀",
+     "titre": "Lithuania takes delivery of first Polish Piorun air defence systems",
+     "resume": "Lithuania has received its initial batch of Piorun man-portable air defence systems under a $127 million procurement agreement with Poland. The short-range missiles will bolster NATO ground-based air defences on the alliance's eastern flank.",
+     "pourquoi": "",
+     "pays": [
+      "Lithuania",
+      "Poland"
+     ],
+     "region": "Europe",
+     "rubrique": "defense_aerienne",
+     "liens": [
+      {
+       "source": "The Defense Post",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYlhONTUyaWlEc1o1SUd1SUl0UlBVSWk3cV9CaGYxX29Fdm1GV1lralBRclVydnlxaUZnUGN6VUtxOXhTV3pqZkR1cmowS1RfSS1jVnVSYnYwQ241bWVmMGRhVHNMekY0b21VVWJZSHNrLWFPWGkwOWM1Vlc3dHRaSg?oc=5",
+       "titre": "Lithuania Receives First Polish Piorun Air Defense Systems Under $127M Deal"
+      }
+     ],
+     "visuel": {
+      "nom": "Piorun (missile)",
+      "description": "Polish man-portable air-defense system",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Exercise_Shield_2024_%288330157%29.jpg/960px-Exercise_Shield_2024_%288330157%29.jpg",
+      "page": "https://en.wikipedia.org/wiki/Piorun_(missile)",
+      "type": "platform"
+     },
+     "id": "2027-01-01|Lithuania takes delivery of first Polish Piorun air defence systems",
+     "fr": {
+      "titre": "La Lituanie reçoit ses premiers systèmes de défense antiaérienne polonais Piorun",
+      "resume": "La Lituanie a réceptionné son premier lot de systèmes de défense antiaérienne portables Piorun dans le cadre d'un contrat d'acquisition de 127 millions de dollars avec la Pologne. Ces missiles à courte portée renforceront la défense sol-air de l'OTAN sur le flanc oriental de l'Alliance.",
+      "pays": [
+       "Lituanie",
+       "Pologne"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "industrie",
+   "titre": "Defence Industry & Contracts",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🏭",
+     "titre": "United States and Japan agree joint missile production in Japan",
+     "resume": "Washington and Tokyo agreed to co-produce interceptors and munitions within Japan to alleviate US stockpiling shortages. The initiative deepens bilateral industrial cooperation and bolsters deterrence in the Indo-Pacific theatre.",
+     "pourquoi": "",
+     "pays": [
+      "Japan",
+      "United States"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "朝日新聞",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yRTdCOEhyeGxWV01qTVRlWjg3UHY4eWI0TGJPa1pZVW54dzd5UnRaYmRRb0ZBamJnM0R0WmdNampRb3prUDVwOUVKaEFNX0hyMllwNWtIcTFwRnVCOHc?oc=5",
+       "titre": "US and Japan team up to produce missiles in Japan"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|United States and Japan agree joint missile production in Japan",
+     "fr": {
+      "titre": "Les États-Unis et le Japon s'accordent sur la coproduction de missiles au Japon",
+      "resume": "Washington et Tokyo ont convenu de coproduire des intercepteurs et des munitions sur le sol japonais afin de pallier l'épuisement des stocks américains. Cette initiative approfondit la coopération industrielle bilatérale et renforce la dissuasion sur le théâtre Indo-Pacifique.",
+      "pays": [
+       "Japon",
+       "États-Unis"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛡️",
+     "titre": "Moog tests MR SLED mobile air defence vehicle in under four months",
+     "resume": "Moog announced that its MR SLED mobile air defence vehicle completed development from final design to live firing in less than four months. The system integrates counter-unmanned and short-range air defence capabilities onto an expeditionary platform.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV0kxNm1JenhTQkhScVltWUNPaktTcFhUcmxGS3lTeW4yZHpCNTBpV0xRNTh6S0t6NmxRdktkZVZUUV9FX2tWajROTG5sWEpZd0w1cDN1ZTRkTmlyMlhVaWxYNzBPV0c2UGhRVXg2ZE41NVJkSXpnS3FuSEtLUXFsT3ZtbkpGdnAzRHlaNkRWTXBEZFJQOFF6TkxYaGI3NjUzeWZEclN3Tkl6Y0dOQjJSS1ROYmNnMFdRcW12R1FiZHBUdjlWUWlFV1pzek4tVk9JclE?oc=5",
+       "titre": "Moog says its MR SLED mobile air defense system went from final design to firing range in under four months"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Moog tests MR SLED mobile air defence vehicle in under four months",
+     "fr": {
+      "titre": "Moog teste le véhicule de défense antiaérienne mobile MR SLED en moins de quatre mois",
+      "resume": "Moog a annoncé que son véhicule de défense antiaérienne mobile MR SLED est passé de la conception finale aux tirs réels en moins de quatre mois. Le système intègre des capacités de lutte antidrone et de défense sol-air à courte portée sur une plateforme expéditionnaire.",
+      "pays": [
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "titre": "Ukraine / Russia",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-31|Ukraine and Russia begin 48-hour ceasefire",
+     "emoji": "🤝",
+     "titre": "US-brokered New Year ceasefire holds despite mutual strike accusations",
+     "resume": "A 48-hour ceasefire between Russia and Ukraine largely held across the front lines, facilitating the exchange of hundreds more prisoners. Both sides nevertheless reported sporadic violations, including Russian drone strikes in Kharkiv and Ukrainian artillery fire.",
+     "pourquoi": "",
+     "pays": [
+      "Ukraine",
+      "Russia",
+      "United States"
+     ],
+     "region": "Russia-Ukraine",
+     "rubrique": "ukraine",
+     "liens": [
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+       "titre": "Russia and Ukraine mark the New Year after trading accusations of breaking truce"
+      },
+      {
+       "source": "CBC",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXFZeDQ4cWZGWDFac1NGZlZrX08zRzZiWXpic2J2NkJOeU5oWTY3eU5idkgzaU9vY1F1SGhzdk0xaHNKbnlVQjFMWE0yS0tjd05SWWpBME9DczVWRVZNSDlwSDRUN0xMcUwzR2YxOWcxUXQ5RnhWUjNzWHZublRtNlBwWGQ1cE5hd01yZVJ3RW10bnkza0E?oc=5",
+       "titre": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners"
+      },
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+       "titre": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
+      },
+      {
+       "source": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+       "titre": "Russia-Ukraine war: New year ceasefire appears to hold"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|US-brokered New Year ceasefire holds despite mutual strike accusations",
+     "fr": {
+      "titre": "Le cessez-le-feu du Nouvel An négocié par les États-Unis tient malgré des accusations mutuelles de frappes",
+      "resume": "Un cessez-le-feu de 48 heures entre la Russie et l'Ukraine a été globalement respecté sur les lignes de front, facilitant un nouvel échange de centaines de prisonniers. Les deux camps ont néanmoins signalé des violations sporadiques, notamment des frappes de drones russes à Kharkiv et des tirs d'artillerie ukrainiens.",
+      "pays": [
+       "Ukraine",
+       "Russie",
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "moyen_orient",
+   "titre": "Middle East",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚢",
+     "titre": "Houthi naval mines threaten southern Red Sea and Hormuz shipping",
+     "resume": "The Saudi military reported that Yemen's Houthis deployed naval mines near strategic maritime chokepoints in the southern Red Sea. Concurrently, regional navies reported mine hazards affecting commercial oil traffic across crucial Gulf corridors.",
+     "pourquoi": "",
+     "pays": [
+      "Yemen",
+      "Saudi Arabia",
+      "Iran"
+     ],
+     "region": "Middle East",
+     "rubrique": "moyen_orient",
+     "liens": [
+      {
+       "source": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+       "titre": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz",
+       "titre": "Iran says seven tankers caught fire after hitting naval mines in Hormuz"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Houthi naval mines threaten southern Red Sea and Hormuz shipping",
+     "fr": {
+      "titre": "Des mines navales houthistes menacent le trafic maritime dans le sud de la mer Rouge et à Ormuz",
+      "resume": "L'armée saoudienne a rapporté que les Houthis du Yémen ont déployé des mines navales à proximité de goulets d'étranglement stratégiques dans le sud de la mer Rouge. Parallèlement, des forces navales de la région ont signalé des risques similaires pesant sur le transit des pétroliers dans des couloirs névralgiques du Golfe.",
+      "pays": [
+       "Yémen",
+       "Arabie saoudite",
+       "Iran"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "titre": "Europe",
+   "items": [
+    {
+     "suite": true,
+     "remplace": "2026-12-31|Turkey removes Russian S-400 systems",
+     "emoji": "🛡️",
+     "titre": "Turkey demands US lift sanctions following removal of Russian S-400s",
+     "resume": "Turkey's Ministry of Defence urged Washington to rapidly remove CAATSA sanctions and restore F-35 fighter cooperation after sending its S-400 batteries abroad. Ankara stated the removal addresses long-standing NATO interoperability concerns.",
+     "pourquoi": "",
+     "pays": [
+      "Turkey",
+      "United States",
+      "Russia"
+     ],
+     "region": "Europe",
+     "rubrique": "europe",
+     "liens": [
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/31/apres-dix-ans-de-tensions-avec-les-etats-unis-la-turquie-se-separe-de-ses-missiles-russes-s-400_6826984_3210.html",
+       "titre": "Après dix ans de tensions avec les Etats-Unis, la Turquie se sépare de ses batteries antiaériennes russes S-400"
+      },
+      {
+       "source": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVlE5Z0ZaRS1zY1BNMTN3VXVtU2NhSzdyczRtbV85dkhfNW0wUmV3QkNsM1NybVJVNVhOem5uS0pDb0xPTG1VVTVDQ2hha0wyWUo5R1dIellZNE1FWW9TNzZUQjBjdkNjOFA2REdyam1PTl92SFpmU2dMcWpLSzZZcXVaR3p5OW1CTmMyU21jd0E0WXJONERuX3YxMXl3SzB6ZzdyUVdXQzJEdk1aQW1FU0E1NmZScndHMWhxdlNuM0tsX1Z1RlFFZC1zTFQ1MXJNLU44OVlTS3NWcEd5LWJGMWp0Tkw0Y24tbnlGOHdjNThOcVNnOTAyLXctdTQwWXg5NVdnZFlTWQ?oc=5",
+       "titre": "La Turquie demande aux États-Unis de lever les sanctions après l'abandon des systèmes de défense russes"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/turkey-expects-us-start-lifting-sanctions-restrictions-russian-made-s-400s",
+       "titre": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed"
+      },
+      {
+       "source": "RFI",
+       "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPMEhGM2tYYkxJSWhmV1hkSVZVZjVpSzdWbjVBMnlkbWhXSnd1RW5wY3NubUFDdG4wYmNoNXRHSW9WY2xMVXRISEozVGNiaHVLYjJ1NXpQM0taYk9nSUVLaGNTdVJ5TFVQZ3VaWUF1ODczSk9UY2dpQTRmQU91ZHlpLVZmVFFxU0NXemRWcl9JLVJGZml4OGU5WVhhb2tfajZEVnFMbWxnVHB3YWZhNkZzMkl3S0x3dFBLb2tTQ05oZVBYdG01d2k1aVlDNGt1WDFQcnNZUWhIUzRNcVBPekFlVm50MkJwT05VUFhJOHdDUU1mU21wYlR6MkMwUzVxRGZRQk0ydDNnc0d4NUZlMXVfVXZybGhYd3Jha2U1QjdYX000WWsyVGRTNGZzTTZKT0lFaVd6c3JfU01Iak9pcGF0ZFZRdVJyaDQzdEpnYXVlYUVxMmNyVERlZmlIc1g2U19LMDRxNDFsZ1BjMEoyeVNiV0ZJZVU?oc=5",
+       "titre": "土耳其移除俄制S-400防空系統 為恢復對美F-35戰機合作鋪路"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Turkey demands US lift sanctions following removal of Russian S-400s",
+     "fr": {
+      "titre": "La Turquie réclame la levée des sanctions américaines après le retrait de ses S-400 russes",
+      "resume": "Le ministère turc de la Défense a exhorté Washington à lever rapidement les sanctions prises au titre du CAATSA et à réintégrer Ankara au programme de chasseurs F-35 après avoir expédié ses batteries de S-400 à l'étranger. Ankara a souligné que cette mesure répond aux préoccupations d'interopérabilité au sein de l'OTAN.",
+      "pays": [
+       "Turquie",
+       "États-Unis",
+       "Russie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚠️",
+     "titre": "Poland and Baltic allies reject Russian demand to return to 1997 borders",
+     "resume": "Warsaw and its regional partners formally rejected Moscow's suggestion that NATO roll back its military posture to 1997 borders. Polish officials warned that the Kremlin is seeking to divide the alliance following recent airspace incursions.",
+     "pourquoi": "",
+     "pays": [
+      "Poland",
+      "Russia"
+     ],
+     "region": "Europe",
+     "rubrique": "europe",
+     "liens": [
+      {
+       "source": "Euronews.com",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMEtrR0NxYkFvZWEwMUlxdWtQdmhacVp2aURfUmhfUml5Qm5Ib3RvLWttY1UxWnAyOFoxeU9pbm5hOEpqWDAzYlJ3WGlNajJiRjhXdTFDbjNfakdrVnluNU5xR3ZsOTBBbzZwVEV4bFgwYUhha3RVTUVGOGRueS1pOHU4N1JxX3pwNkpqcnVVcTAtQ25uaWJtTm9LQUNLQ2JSN0MyVTNsSWcwakx0cl92WlFn?oc=5",
+       "titre": "Varsovie rejette l'exigence russe d'un retour de l'OTAN à ses frontières de 1997"
+      },
+      {
+       "source": "NHKニュース",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvQVQyQ0dfLUUxNzU2OWFTMjVOYWVzcEJOZ1BtQkswLVdvaE5fS2lJLUlsNlRLVm8wTVRhWFFQWVBqZkhTcW00VVFrUG1MX0Q4N2liOTF3cUZuR21xaEdhdmpObGQ?oc=5",
+       "titre": "Le premier ministre polonais accuse la Russie de tenter de diviser l'OTAN"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|Poland and Baltic allies reject Russian demand to return to 1997 borders",
+     "fr": {
+      "titre": "La Pologne et ses alliés baltes rejettent l'exigence russe d'un retour aux frontières de 1997",
+      "resume": "Varsovie et ses partenaires régionaux ont formellement rejeté la proposition de Moscou demandant à l'OTAN de ramener sa posture militaire à ses frontières de 1997. Les responsables polonais ont averti que le Kremlin cherche à diviser l'Alliance après de récentes incursions dans l'espace aérien.",
+      "pays": [
+       "Pologne",
+       "Russie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "titre": "Emerging Tech",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚁",
+     "titre": "Sikorsky RUC-60 autonomous Black Hawk completes first unmanned flight",
+     "resume": "Sikorsky and US defence researchers completed the first fully autonomous flight of the RUC-60 unmanned Black Hawk helicopter. The milestone validates autonomous flight software designed for dangerous resupply and contested logistics missions.",
+     "pourquoi": "",
+     "pays": [
+      "United States"
+     ],
+     "region": "Americas",
+     "rubrique": "tech",
+     "liens": [
+      {
+       "source": "中華民國國防部- 全球資訊網",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44UFVhUldnVWt1ZXc1OWE3NEFMdVZkVDZaaGV3ejdhNmc2R3BKeHNYNFRmOFhCVTNxdUJaOExNdzNja1hsdkdaeDlISDJNOXJkOWNUZ0pibG1sV1hj?oc=5",
+       "titre": "「科技新知」美RUC-60自主黑鷹 首次完全無人飛行"
+      }
+     ],
+     "visuel": {
+      "nom": "Sikorsky UH-60 Black Hawk",
+      "description": "Series of military utility transport helicopters",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg/960px-National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
+      "page": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk",
+      "type": "platform"
+     },
+     "id": "2027-01-01|Sikorsky RUC-60 autonomous Black Hawk completes first unmanned flight",
+     "fr": {
+      "titre": "Le Black Hawk autonome RUC-60 de Sikorsky réalise son premier vol sans pilote",
+      "resume": "Sikorsky et des chercheurs de la défense américaine ont achevé le premier vol entièrement autonome de l'hélicoptère sans pilote Black Hawk RUC-60. Cette étape valide un logiciel de vol autonome conçu pour les missions de ravitaillement à haut risque et de logistique en environnement contesté.",
+      "pays": [
+       "États-Unis"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "economie",
+   "titre": "Economy & Sanctions",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "💰",
+     "titre": "US imposes copper tariff and enacts 15-year ban on Chinese vehicles",
+     "resume": "Donald Trump enacted a 15 per cent import tariff on refined copper, scheduled to rise to 30 per cent in January 2028. He also signed legislation banning the import of Chinese vehicles for at least 15 years.",
+     "pourquoi": "",
+     "pays": [
+      "United States",
+      "China"
+     ],
+     "region": "Global",
+     "rubrique": "economie",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+       "titre": "Trump announces 15 percent tariff on copper imports to US"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+       "titre": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans"
+      },
+      {
+       "source": "CNA Monde",
+       "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+       "titre": "Trump hits refined copper imports with 15% tariff"
+      },
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+       "titre": "Trump hits refined copper imports with 15% import tariff"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-01|US imposes copper tariff and enacts 15-year ban on Chinese vehicles",
+     "fr": {
+      "titre": "Les États-Unis taxent le cuivre et bannissent les véhicules chinois pour 15 ans",
+      "resume": "Donald Trump a instauré un droit de douane de 15 % sur les importations de cuivre raffiné, avec une hausse programmée à 30 % en janvier 2028. Il a également promulgué une loi interdisant l'importation de véhicules chinois pendant au moins 15 ans.",
+      "pays": [
+       "États-Unis",
+       "Chine"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "January 6 to 8",
+   "quoi": "Planned Orthodox Christmas ceasefire between Russia and Ukraine",
+   "liens": [
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
+     "titre": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv"
+    }
+   ]
+  },
+  {
+   "quand": "February",
+   "quoi": "Scheduled commercial opening of the Johor Bahru-Singapore RTS Link",
+   "liens": [
+    {
+     "source": "CNA Asie",
+     "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
+     "titre": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening"
+    },
+    {
+     "source": "Straits Times Singapour",
+     "url": "https://www.straitstimes.com/singapore/transport/jb-spore-rts-link-trial-runs-and-system-tests-complete-next-stage-is-safety-certification-licences",
+     "titre": "JB-S’pore RTS Link trial runs and system tests complete, next stage is safety certification, licences"
+    }
+   ]
+  },
+  {
+   "quand": "January 2028",
+   "quoi": "US import tariff on refined copper scheduled to double from 15% to 30%",
+   "liens": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+     "titre": "Trump announces 15 percent tariff on copper imports to US"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+     "titre": "Trump hits refined copper imports with 15% tariff"
+    },
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+     "titre": "Trump hits refined copper imports with 15% import tariff"
+    }
+   ]
+  }
+ ],
+ "hebdo": null,
+ "stats": {
+  "articles": 368,
+  "sources": 53
+ },
+ "fr": {
+  "accroche": [
+   "Pyongyang revendique l'interception de missiles balistiques à l'occasion d'une visite de Kim dans une usine d'armement",
+   "Singapour mobilise ses défenses nationales après une vague de cyberattaques en décembre",
+   "Trump suspend ses frappes imminentes contre l'Iran, tandis que le renseignement contredit ses affirmations sur Cuba"
+  ],
+  "a_surveiller": [
+   {
+    "quand": "Du 6 au 8 janvier",
+    "quoi": "Projet de cessez-le-feu pour le Noël orthodoxe entre la Russie et l'Ukraine"
+   },
+   {
+    "quand": "Février",
+    "quoi": "Mise en service commerciale prévue de la navette ferroviaire Johor Bahru-Singapour"
+   },
+   {
+    "quand": "Janvier 2028",
+    "quoi": "Doublement prévu des droits de douane américains sur le cuivre raffiné, de 15 % à 30 %"
+   }
+  ]
+ }
+}
