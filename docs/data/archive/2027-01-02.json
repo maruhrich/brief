@@ -1,0 +1,713 @@
+{
+ "date": "2027-01-02",
+ "date_label": "Saturday, January 2, 2027",
+ "genere_le": "2027-01-02T10:57:47+08:00",
+ "mode": "ia",
+ "modele": "gemini-3.5-flash-lite",
+ "accroche": [
+  "US and Israel launch massive air strikes across Iran",
+  "New Year ceasefire between Russia and Ukraine expires",
+  "North Korea displays new air defence production facilities"
+ ],
+ "essentiel": [
+  {
+   "suite": true,
+   "remplace": "2027-01-01|Trump pauses imminent Iran action amid Strait of Hormuz naval tensions",
+   "emoji": "🚀",
+   "titre": "US and Israel resume heavy airstrikes against Iran",
+   "resume": "The United States and Israel launched major joint airstrikes across Iran, targeting military commanders and missile sites while drawing retaliatory missile fire.",
+   "pourquoi": "",
+   "pays": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "region": "Middle East",
+   "rubrique": "moyen_orient",
+   "liens": [
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2027/01/israel-says-iran-assault-will-take-time",
+     "titre": "Israel says Iran assault will take time"
+    },
+    {
+     "source": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+     "titre": "U.S. and Israel launch new strikes against Iran after monthslong lull"
+    },
+    {
+     "source": "Axios",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+     "titre": "U.S. and Israel launch major strikes against Iran"
+    },
+    {
+     "source": "The Times of Israel",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcVNYOGhVaUhadlo5b0xGdnR1ZVlRaHhEYVpoblRJMlVUWndWMy1qQkZ5YkstcEtpUEozZU11UHpNRGYyMVJReVF1a2hjYTQxZkdWajE0MnB2aGE4VG90X3VsR0FsSG4tTld3SnNkRVZvNU41WUxLcmdXWWNTZjhlN0pIdG13SGNVbml1THRCRmNPV0YydTduZV9KelBSLWkwcmtjLVBtV1pKM1JvT2VTRjROckM4SG5EY2VGRUtGUTg5TmIxUDVWZTBmXzV5NVFGZm82Z1ZPNVZ4bU0xSTRmb3JhNlUwbkNOQmdpUV9PZTZ5YUVY?oc=5",
+     "titre": "IDF confirms joint campaign with US against Iran, says opening strikes targeted military commanders and missile sites"
+    }
+   ],
+   "visuel": null,
+   "id": "2027-01-02|US and Israel resume heavy airstrikes against Iran",
+   "fr": {
+    "titre": "Les États-Unis et Israël reprennent des frappes aériennes massives contre l'Iran",
+    "resume": "Les États-Unis et Israël ont mené d'importantes frappes aériennes conjointes à travers l'Iran, ciblant des chefs militaires et des sites de missiles, provoquant en retour des tirs de riposte de missiles.",
+    "pays": [
+     "États-Unis",
+     "Israël",
+     "Iran"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2027-01-01|US-brokered New Year ceasefire holds despite mutual strike accusations",
+   "emoji": "🛡️",
+   "titre": "Ukraine reports missile and drone strikes as New Year truce ends",
+   "resume": "The 48-hour US-brokered New Year ceasefire between Russia and Ukraine expired, with both sides trading accusations of thousands of truce violations.",
+   "pourquoi": "",
+   "pays": [
+    "Ukraine",
+    "Russia"
+   ],
+   "region": "Russia-Ukraine",
+   "rubrique": "ukraine",
+   "liens": [
+    {
+     "source": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUktZXNJNFQ0NFgwU0tJaFFOeFRJT3NldWc1UXpfT1YyTVI2SXBSMjNWVDB0UUt4THNEU0xkdzg0a2Z1YlBhc3czVGhQWEMyTlYyZllPWHhKZ2VFLUJGTC1FX1JUM1hRYl9qYnJSdWpNNGR2RWM5ajlwS0VxZFU2VlFndkd3WmFfTlNLaFgza3JaZzdyQzRMYlIxbTZZVGFjMmpnMHc4eWQ1cDdheGFpQmVCdDRxZ3hW?oc=5",
+     "titre": "Ukraine Reports Ballistic Missile, Drones as New Year Truce With Russia Expires"
+    },
+    {
+     "source": "Le Monde.fr",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNV8tMWZzYWJkMnkxQnFYN1FlN3phUWkyMVhCNmVpQ1NZcU54VnZJT244cUNtX2wxTnVQQjd2aV9hTURaT0k4ZFpCb1ZxWDFDb2gxam5kVkFucFEwYjBEVE9tcTNBM3FFTlRGbXNEc1AwaWpSU2NlZ1FhZDRRTGFOT3E3Wjl5Tk5lV01TTUtxQUE1cWM0VWh0eEo4MFpkT0lHS0lXeXkwRnJ0d1owa0dQN1hxdm42NVhxNjZBbw?oc=5",
+     "titre": "New Year truce between Russia and Ukraine ends"
+    },
+    {
+     "source": "CNA Monde",
+     "url": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686",
+     "titre": "Russia, Ukraine accuse each other of thousands of New Year truce violations"
+    },
+    {
+     "source": "Le Monde International",
+     "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-deuxieme-treve-doit-prendre-fin-vendredi-soir_6825724_3210.html",
+     "titre": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir"
+    }
+   ],
+   "visuel": null,
+   "id": "2027-01-02|Ukraine reports missile and drone strikes as New Year truce ends",
+   "fr": {
+    "titre": "L'Ukraine fait état de frappes de missiles et de drones après la fin de la trêve du Nouvel An",
+    "resume": "Le cessez-le-feu de 48 heures négocié par les États-Unis pour le Nouvel An entre la Russie et l'Ukraine a expiré, les deux camps s'accusant mutuellement de milliers de violations de la trêve.",
+    "pays": [
+     "Ukraine",
+     "Russie"
+    ]
+   }
+  },
+  {
+   "suite": true,
+   "remplace": "2027-01-01|Pyongyang claims breakthrough in ballistic missile interception",
+   "emoji": "📦",
+   "titre": "North Korea unveils surface-to-air missile production facility",
+   "resume": "Kim Jong Un visited a production facility and touted a successful ballistic missile interception test, showcasing domestic air defence advancements.",
+   "pourquoi": "",
+   "pays": [
+    "North Korea"
+   ],
+   "region": "North-East Asia",
+   "rubrique": "defense_aerienne",
+   "liens": [
+    {
+     "source": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFc2o3VkZ2N3R4YWF1ZjI1VUViZGdhRy14RU92MW9ZaGZxeXFpTTdmeGlkVjRvc2NGVDhYcFAzM3ktbUgxRVZYdERISk5oWHl1R0dDT1dUZ2NDVVcySjZUb3dsQXEtMDJielhr?oc=5",
+     "titre": "창 이어 방패 갖추려는 북한…“탄도 미사일 요격 성공” 주장"
+    },
+    {
+     "source": "Yonhap (Corée du Nord)",
+     "url": "https://en.yna.co.kr/view/AEN20270101001751315",
+     "titre": "(LEAD) N. Korean leader touts 'pivotal breakthrough' in anti-missile defense"
+    },
+    {
+     "source": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3BBU3NzTUZTVjNDcHBWWXM2MlFGMXZldEp4UmtSbTR5Ujlnc3Jsa19Ld1lSZHhBSTVXQ1cyY0tFd3dKeGtHbXdCaS12T0JScFdrZkJuOXhrNW5mV1lyOVNpWmFHLWozU2s3OXI2ZUFtYzlPVjFRRXMwUzRnR0hpZC1IMA?oc=5",
+     "titre": "北 \"탄도미사일 요격 성공\" 주장… 신형 지대공미사일 생산시설 공개"
+    },
+    {
+     "source": "The Defense Post",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkQyQzFJYUhWT0YtZzRUaG9yMktNQTBWTmw3ckdib3Y4YmdlWUpINGZIaEE3MDFCTzRKX0JHaEFXV3Z6TEpvYV9VYWRJQU5SR2dOeVkxRGhudVdCdGE1cVJINHp3d0lBZlBBZldaMXNjUk0zN1dzX29VX2VRRHV5aElYVzRJUjkwcnpHUFZBdkV2ZXl4R3Rmd0hPQUh6RlQ2ZGo2RWVhaUpHLXNHdXpSRm9kWkFvcTQ?oc=5",
+     "titre": "Kim Says North Korea’s New Air Defense Missiles Intercepted Ballistic Missiles"
+    }
+   ],
+   "visuel": {
+    "nom": "Kim Jong Un",
+    "description": "Leader of North Korea since 2011",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/960px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+    "type": "person"
+   },
+   "id": "2027-01-02|North Korea unveils surface-to-air missile production facility",
+   "fr": {
+    "titre": "La Corée du Nord dévoile un site de production de missiles sol-air",
+    "resume": "Kim Jong-un a visité un site de production et salué la réussite d'un essai d'interception de missile balistique, mettant en valeur les avancées de la défense antiaérienne nationale.",
+    "pays": [
+     "Corée du Nord"
+    ]
+   }
+  }
+ ],
+ "rubriques": [
+  {
+   "id": "airbus",
+   "titre": "Airbus News",
+   "items": []
+  },
+  {
+   "id": "monde",
+   "titre": "World",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🌪️",
+     "titre": "Severe storm Eric leaves hundreds of thousands without power in France",
+     "resume": "An unprecedented winter storm brought strong winds, heavy rain, and snow to France, leaving 550,000 households without electricity.",
+     "pourquoi": "",
+     "pays": [
+      "France"
+     ],
+     "region": "Europe",
+     "rubrique": "monde",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+       "titre": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Severe storm Eric leaves hundreds of thousands without power in France",
+     "fr": {
+      "titre": "La tempête Eric prive d'électricité des centaines de milliers de foyers en France",
+      "resume": "Une tempête hivernale d'une ampleur inédite a frappé la France avec des vents violents, de fortes pluies et des chutes de neige, privant d'électricité 550 000 foyers.",
+      "pays": [
+       "France"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "asie",
+   "titre": "APAC",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🇦🇹",
+     "titre": "Taiwanese Vice President makes rare diplomatic visit to Austria",
+     "resume": "Taiwanese Vice President Hsiao Bi-khim traveled to Austria accompanied by Foreign Minister Lin Chia-lung before returning to Taipei on Saturday.",
+     "pourquoi": "",
+     "pays": [
+      "Taiwan",
+      "Austria"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Japan Times",
+       "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/",
+       "titre": "Taiwan vice president made rare visit to Austria"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/taiwan-vice-president-made-rare-visit-to-austria-senior-official",
+       "titre": "Taiwan vice president made rare visit to Austria, official says"
+      }
+     ],
+     "visuel": {
+      "nom": "Hsiao Bi-khim",
+      "description": "Vice President of the Republic of China since 2024 (born 1971)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%E8%95%AD%E7%BE%8E%E7%90%B4%E5%89%AF%E7%B8%BD%E7%B5%B1_1.jpg/960px-%E8%95%AD%E7%BE%8E%E7%90%B4%E5%89%AF%E7%B8%BD%E7%B5%B1_1.jpg",
+      "page": "https://en.wikipedia.org/wiki/Hsiao_Bi-khim",
+      "type": "person"
+     },
+     "id": "2027-01-02|Taiwanese Vice President makes rare diplomatic visit to Austria",
+     "fr": {
+      "titre": "Rare déplacement diplomatique en Autriche de la vice-présidente taïwanaise",
+      "resume": "La vice-présidente taïwanaise Hsiao Bi-khim s'est rendue en Autriche en compagnie du ministre des Affaires étrangères Lin Chia-lung, avant de rentrer à Taipei samedi.",
+      "pays": [
+       "Taïwan",
+       "Autriche"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🇸🇬",
+     "titre": "Nineteen Singaporeans released after pyramid scheme detention in China",
+     "resume": "The Ministry of Foreign Affairs confirmed that 19 of the 52 Singaporeans detained in Guangxi for suspected pyramid selling activities have been released.",
+     "pourquoi": "",
+     "pays": [
+      "Singapore",
+      "China"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "CNA Singapour",
+       "url": "https://www.channelnewsasia.com/singapore/singaporeans-detained-pyramid-scheme-china-guangxi-mfa-6744621",
+       "titre": "19 of 52 Singaporeans detained in China over suspected pyramid scheme have been released: MFA"
+      },
+      {
+       "source": "Straits Times Singapour",
+       "url": "https://www.straitstimes.com/singapore/19-of-52-singaporeans-detained-in-guangxi-over-pyramid-selling-activities-released",
+       "titre": "19 of 52 Singaporeans detained in Guangxi over pyramid-selling activities released"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Nineteen Singaporeans released after pyramid scheme detention in China",
+     "fr": {
+      "titre": "Dix-neuf Singapouriens libérés après leur détention en Chine pour vente pyramidale",
+      "resume": "Le ministère des Affaires étrangères a confirmé la libération de 19 des 52 Singapouriens détenus dans le Guangxi, soupçonnés de participer à un réseau de vente pyramidale.",
+      "pays": [
+       "Singapour",
+       "Chine"
+      ]
+     }
+    },
+    {
+     "suite": true,
+     "remplace": "2027-01-01|Avalanche in Indian Kashmir leaves at least 65 dead in Gurez valley",
+     "emoji": "❄️",
+     "titre": "Kashmir avalanche death toll rises to 72 following historic snowstorms",
+     "resume": "The death toll from severe avalanches in Indian-administered Kashmir rose to 72 as rescue operations continued under freezing conditions.",
+     "pourquoi": "",
+     "pays": [
+      "India"
+     ],
+     "region": "South Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-6746121",
+       "titre": "India Kashmir avalanche death toll rises to 72, and 10 missing"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-death-toll-rises-to-72-with-10-missing",
+       "titre": "Indian Kashmir avalanche death toll rises to 72, with 10 missing"
+      },
+      {
+       "source": "BBC Asia",
+       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+       "titre": "Kashmir avalanches kill at least 72 people"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+       "titre": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Kashmir avalanche death toll rises to 72 following historic snowstorms",
+     "fr": {
+      "titre": "Le bilan des avalanches au Cachemire grimpe à 72 morts après des tempêtes de neige historiques",
+      "resume": "Le bilan des violentes avalanches survenues dans la partie du Cachemire administrée par l'Inde a atteint 72 morts, alors que les opérations de secours se poursuivent dans un froid glacial.",
+      "pays": [
+       "Inde"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🌊",
+     "titre": "Flash floods on Indonesia's Sulawesi island kill four",
+     "resume": "Heavy rainfall caused a river to overflow in Central Sulawesi, inundating homes, killing at least four people and leaving 13 missing.",
+     "pourquoi": "",
+     "pays": [
+      "Indonesia"
+     ],
+     "region": "South-East Asia",
+     "rubrique": "asie",
+     "liens": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeE5FVmhtVlNicS1vT3RNVUh5N1o2dzVrd3Z5R2lSb0s1QTdyUDFMdzNDNUMwQy1KMFNtVWNlUUt0S05zOVNscjJjdnNzYk0wMkEyLXQ0TnlreXpSWDNjNlZWUVJ4UUN1V2NSSkFUelRkWU1uUzJQRHA3WVNydGZ1M0NPTUdyVGpMWFlNQWcyS0xpWTZjSzdlNUlHU0lLTjjSAaQBQVVfeXFMUG1XM3NPVGUwbDRTSVZIc2NFRFdRSE1JTHVMOVF1WlFhSmdnbzkzbFp3aDFnLXdoM2cta2FjUk5fOGxvTnk5eHlUZmx6M2tob2NfTHRoTnR0T3pNclE1QXg5VllVRmxUTzdvYkNuV19PNy03WHI2ZTNVVDd2Uk9tbTJTZF9GRGxXY1BRN1g0R2QwclRQQU5ud0tydU1EUjhDNi12SFM?oc=5",
+       "titre": "At least 4 killed in flash flooding on Indonesia’s Sulawesi"
+      },
+      {
+       "source": "Straits Times Asie",
+       "url": "https://www.straitstimes.com/asia/se-asia/at-least-four-dead-and-13-missing-after-floods-hit-indonesias-sulawesi-island",
+       "titre": "At least four dead and 13 missing after floods hit Indonesia’s Sulawesi island"
+      },
+      {
+       "source": "CNA Asie",
+       "url": "https://www.channelnewsasia.com/asia/indonesia-sulawesi-island-flash-floods-dead-missing-6745681",
+       "titre": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Flash floods on Indonesia's Sulawesi island kill four",
+     "fr": {
+      "titre": "Quatre morts dans des crues soudaines sur l'île de Sulawesi en Indonésie",
+      "resume": "Des pluies torrentielles ont provoqué le débordement d'un cours d'eau dans le centre de Sulawesi, inondant des habitations et faisant au moins quatre morts et 13 disparus.",
+      "pays": [
+       "Indonésie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "elections",
+   "titre": "Elections & Politics",
+   "items": []
+  },
+  {
+   "id": "defense_aerienne",
+   "titre": "Air & Missile Defence",
+   "items": []
+  },
+  {
+   "id": "industrie",
+   "titre": "Defence Industry & Contracts",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚢",
+     "titre": "Naval Group and Hanwha Ocean compete for Chilean submarine contract",
+     "resume": "France's Naval Group and South Korea's Hanwha Ocean are competing to supply two submarines to the Chilean Navy.",
+     "pourquoi": "",
+     "pays": [
+      "France",
+      "South Korea",
+      "Chile"
+     ],
+     "region": "Global",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Opex360",
+       "url": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/",
+       "titre": "Le français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour vendre deux sous-marins au Chili"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Naval Group and Hanwha Ocean compete for Chilean submarine contract",
+     "fr": {
+      "titre": "Naval Group et Hanwha Ocean en lice pour un contrat de sous-marins au Chili",
+      "resume": "Le français Naval Group et le sud-coréen Hanwha Ocean sont en compétition pour la fourniture de deux sous-marins à la marine chilienne.",
+      "pays": [
+       "France",
+       "Corée du Sud",
+       "Chili"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "💰",
+     "titre": "Aselsan international order backlog surpasses $30 billion",
+     "resume": "Turkish defence firm Aselsan announced its international footprint now spans 100 countries as its order backlog exceeds $30 billion.",
+     "pourquoi": "",
+     "pays": [
+      "Turkey"
+     ],
+     "region": "Europe",
+     "rubrique": "industrie",
+     "liens": [
+      {
+       "source": "Defence Industry Europe",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmcxZWU3SHAtZl9DSDZLbTBNRVJfUHotNWdmRmFRLTBCWVl6WHhDa3l6bS1FVEQwTkVLZlg0aHh6TmRjLXhVNENBdU16LTFWNFY0LTRIUURKcWF6U29oZ3dtVHdGaHJtYUFGU3FRYkRDa1hsUVd2ZVV0c2RINjZqeXRKRG55N1ItRHExVXdXenNBZ05qRXhGVVZNSVZMMDR1dFVXeWp1THBZZHpwNkw5WXdnN2RiLVZsX3RuZnMyaHNVMzdpMkNB?oc=5",
+       "titre": "Aselsan says its international footprint now spans 100 countries as order backlog passes $30 billion"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Aselsan international order backlog surpasses $30 billion",
+     "fr": {
+      "titre": "Le carnet de commandes international d'Aselsan dépasse 30 milliards de dollars",
+      "resume": "Le groupe de défense turc Aselsan a annoncé être désormais implanté dans 100 pays, avec un carnet de commandes excédant 30 milliards de dollars.",
+      "pays": [
+       "Turquie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "titre": "Ukraine / Russia",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "💥",
+     "titre": "Ukraine reports civilian casualties as post-ceasefire fighting resumes",
+     "resume": "Ukrainian authorities reported six civilian deaths resulting from renewed Russian strikes immediately following the expiration of the New Year ceasefire.",
+     "pourquoi": "",
+     "pays": [
+      "Ukraine",
+      "Russia"
+     ],
+     "region": "Russia-Ukraine",
+     "rubrique": "ukraine",
+     "liens": [
+      {
+       "source": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaC16Q2pDTDhhSmpHcWdPbXBFM05KVzRRZVZHZm9sTzZKV0s1eTMxdFZySjEwR1pPblNTdGQ3bGp3NmpxLXBQTHdkdk1qbGdyZ2g5WXFVbEgxWWdDLW95MjBsaEdjVVB2X3VrSlJRRUR4bjZRaUM5VkNDVjZjOVF6RkRYeTVMOVFFNlRWdktR?oc=5",
+       "titre": "Ukraine accuses Russia of killing 6 people during New Year truce as both sides claim violations"
+      },
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+       "titre": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLUtvdzdDaWtVVUJDa2QyTllEU2xjMXJmcVQ3bkpOeUx3aWpLMTZuSE5CMFNzQ1ZkZFQyb2dMZTAyMjZ5NU5Pc2FTRzlxcjI5T3dTTTJhamM1ZTRQTkI2T0p6b0ZCaFpnZVBrcTRkNXJ1WWM5X2VmdnlJU1lqNWtpcWpYRFVISXN1ZWVPbFpubzByUEJhMV9vNVZiMVBMb0h2b1p1TzluSHp5MEszYWVN0gG0AUFVX3lxTE1hYWd0ejZtM0xWR0d6UnR1TzZkZGtWb3Z6bmJtWm1qMFR2aHdlZjVPSjBGemRVbmI0T0VFbzFJZG5mcFZwSjFSbDFnQXVSTW8zV2xaRjFDQ0hva3QyeU5BMkpodGdzZ0pGY2N3UzNIS1dRclpHRm5jTjBJYnE2YzY0MHpXVG4zVWtpdWU3OFlONnFaUURPZzN2LXRHZWRwU21VWHJXYkFXN09idDBJQ0hScVhKUw?oc=5",
+       "titre": "Ukraine reports six civilians killed during new year truce with Russia"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Ukraine reports civilian casualties as post-ceasefire fighting resumes",
+     "fr": {
+      "titre": "L'Ukraine déplore des victimes civiles avec la reprise des combats après le cessez-le-feu",
+      "resume": "Les autorités ukrainiennes ont fait état de six civils tués lors de nouvelles frappes russes, intervenues immédiatement après l'expiration de la trêve du Nouvel An.",
+      "pays": [
+       "Ukraine",
+       "Russie"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "moyen_orient",
+   "titre": "Middle East",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚠️",
+     "titre": "Israeli strikes in Gaza kill 20 amid ongoing military pressure",
+     "resume": "Palestinian officials reported that Israeli strikes killed at least 20 people in Gaza, marking the highest daily death toll under Prime Minister Gadi Eisenkot.",
+     "pourquoi": "",
+     "pays": [
+      "Israel",
+      "Palestine"
+     ],
+     "region": "Middle East",
+     "rubrique": "moyen_orient",
+     "liens": [
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+       "titre": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+      },
+      {
+       "source": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2027/01/eisenkot-keeps-military-pressure-gaza-lebanon-eye-diplomacy",
+       "titre": "Eisenkot keeps military pressure on Gaza, Lebanon with eye on diplomacy"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Israeli strikes in Gaza kill 20 amid ongoing military pressure",
+     "fr": {
+      "titre": "Des frappes israéliennes font 20 morts à Gaza sur fond de pression militaire continue",
+      "resume": "Des responsables palestiniens ont indiqué que des frappes israéliennes ont tué au moins 20 personnes à Gaza, marquant le bilan quotidien le plus lourd sous le mandat du Premier ministre Gadi Eisenkot.",
+      "pays": [
+       "Israël",
+       "Palestine"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "titre": "Europe",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🚭",
+     "titre": "UK becomes first in Europe to enforce generational tobacco sales ban",
+     "resume": "A historic law entered into force in the United Kingdom banning the legal sale of cigarettes to anyone born from 2009 onwards.",
+     "pourquoi": "",
+     "pays": [
+      "United Kingdom"
+     ],
+     "region": "Europe",
+     "rubrique": "europe",
+     "liens": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+       "titre": "Britain becomes first in Europe to enforce generational tobacco sales ban"
+      },
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+       "titre": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|UK becomes first in Europe to enforce generational tobacco sales ban",
+     "fr": {
+      "titre": "Le Royaume-Uni premier pays d'Europe à interdire la vente de tabac par génération",
+      "resume": "Une loi historique est entrée en vigueur au Royaume-Uni, prohibant la vente légale de cigarettes à toute personne née à partir de 2009.",
+      "pays": [
+       "Royaume-Uni"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "titre": "Emerging Tech",
+   "items": []
+  },
+  {
+   "id": "economie",
+   "titre": "Economy & Sanctions",
+   "items": [
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "🛑",
+     "titre": "EU implements total ban on imports of Russian liquefied natural gas",
+     "resume": "The European Union officially ceased imports of Russian liquefied natural gas starting January 1, forcing a redistribution of trade flows towards Asia.",
+     "pourquoi": "",
+     "pays": [
+      "European Union",
+      "Russia"
+     ],
+     "region": "Europe",
+     "rubrique": "economie",
+     "liens": [
+      {
+       "source": "Le Monde International",
+       "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+       "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|EU implements total ban on imports of Russian liquefied natural gas",
+     "fr": {
+      "titre": "L'UE applique une interdiction totale des importations de gaz naturel liquéfié russe",
+      "resume": "L'Union européenne a officiellement mis un terme à ses importations de gaz naturel liquéfié russe au 1er janvier, contraignant à une réorientation des flux commerciaux vers l'Asie.",
+      "pays": [
+       "Union européenne",
+       "Russie"
+      ]
+     }
+    },
+    {
+     "suite": false,
+     "remplace": null,
+     "emoji": "⚡",
+     "titre": "Japan funds deep-sea rare earth mining in response to Chinese export curbs",
+     "resume": "The Japanese government allocated funding to initiate deep-sea rare earth mining from 2027 to counter tighter Chinese export controls on critical minerals.",
+     "pourquoi": "",
+     "pays": [
+      "Japan",
+      "China"
+     ],
+     "region": "North-East Asia",
+     "rubrique": "economie",
+     "liens": [
+      {
+       "source": "DW.com",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTFLNDk0MTJtcy05N1dMOHR1QVhNTWswRzBDRFlGbFBSZl9XbWtkYzJxenQwRE1MbmxDdjlIZGtId3JUaEthQnRFaEhPU0RyVEVBRnNGaGNDQ18tX21hNlN3a1RWcnk3NS1VR3AwNHhNMVFOMjhucEdRejhGdHp6YtIBgAFBVV95cUxQQWlNTkQ4TGU0RXZFY0VRZXN2LVA5cUluRjJyZ1lVSnhVWlgzN0F6U3pud3ZvdnhSa0lSMGFoYUV1SlBlREhhUVJJWDJzSS03eVZtakJ4LUR0N05KbjItM1Y5TThaQmYyZVVZWlZMc2J1M1dzdXFud3hnclFwQU5BYw?oc=5",
+       "titre": "Japan funds deep-sea rare earth mining from 2027 as China tightens export controls on critical minerals"
+      }
+     ],
+     "visuel": null,
+     "id": "2027-01-02|Japan funds deep-sea rare earth mining in response to Chinese export curbs",
+     "fr": {
+      "titre": "Le Japon finance l'exploitation sous-marine de terres rares face aux restrictions chinoises",
+      "resume": "Le gouvernement japonais a alloué des fonds pour lancer dès 2027 l'exploitation sous-marine de terres rares, afin de contrer le durcissement des contrôles à l'exportation chinois sur les minéraux critiques.",
+      "pays": [
+       "Japon",
+       "Chine"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "January 9",
+   "quoi": "UMNO special assembly to decide on accepting Cabinet posts offered by Prime Minister Anwar Ibrahim",
+   "liens": [
+    {
+     "source": "Straits Times Asie",
+     "url": "https://www.straitstimes.com/asia/east-asia/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven",
+     "titre": "North Korean economy supported by Russia and China ties, but gains are uneven"
+    }
+   ]
+  },
+  {
+   "quand": "January 12-13",
+   "quoi": "Spanish parliament investiture debate for conservative leader Alberto Nunez Feijoo",
+   "liens": [
+    {
+     "source": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa",
+     "titre": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa"
+    }
+   ]
+  },
+  {
+   "quand": "January 23",
+   "quoi": "Protests called by Venezuelan opposition leader Machado demanding presidential elections",
+   "liens": [
+    {
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTHRkeFI3LWM0cUxRRFRCLTE3a3hEQTFRMm5ROEdmWVlBWV9qcUt5R2haX3NrbHphMEV2OGJVdEd1U3g4c2xWVjNiU1ZYaUdrLTVqcUlzR29pcGU4LWJsMmFDenFmZk5TR3k3UTAyYk9kRlNtNm9vYmZWYlBUdzlYbGZPaE5XMkZVdUhJLXM1N3d5cHlCdS1uYm12QVRkbHA2eUVXWnpBeHVsalV1UVVVNmY2TEk3a3VxNVAwbmpzMGdFYktlaUxRX1FCWXM0S2JzNW1IWk50cTN1V004UnB1XzRNSzJZQWpUTUltaE1Lb3JLWDV5a2ZYS9IB_gFBVV95cUxQeDZZazI0WFdBb2I0Ulh4eEhSM3hFUUZ1RmcxMVEwcldrcVRDekdPR0JmRVVuQnVCc0NOZzk3U0hQOGVNbk5pY1pVN2kwelhESWFEUVJ5Z29lQTA0V0VDamE3YVF2WjBvdXhfT0k0MFRxZW1YZVRhbW1XdWxZOU8tM2xBaklwenFGRXVCWS1hRTBCZkJBSWQwZmlESk1Qcm45OFAtdTFEcTRPSHNrblVJLXhMenZESWllVk82UjZWVFc3N2cwNGhQZlF3aEIxbzcyd0RxWlg2LWc5T05QZFRVYXVGTUd3WUtxTUppUUt1YXpKVHpUX3A5Vy1kejBaQQ?oc=5",
+     "titre": "Venezuela opposition leader Machado calls for January 23 protests demanding 2027 presidential election | World News"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+     "titre": "Venezuelan opposition leader Machado calls for protests demanding elections"
+    }
+   ]
+  }
+ ],
+ "hebdo": null,
+ "stats": {
+  "articles": 291,
+  "sources": 52
+ },
+ "fr": {
+  "accroche": [
+   "Les États-Unis et Israël mènent des frappes aériennes massives à travers l'Iran",
+   "Expiration du cessez-le-feu du Nouvel An entre la Russie et l'Ukraine",
+   "La Corée du Nord présente de nouveaux sites de production pour sa défense antiaérienne"
+  ],
+  "a_surveiller": [
+   {
+    "quand": "9 janvier",
+    "quoi": "Assemblée extraordinaire de l'UMNO pour décider de l'acceptation des postes ministériels offerts par le Premier ministre Anwar Ibrahim"
+   },
+   {
+    "quand": "12-13 janvier",
+    "quoi": "Débat d'investiture au Parlement espagnol pour le chef de file conservateur Alberto Núñez Feijóo"
+   },
+   {
+    "quand": "23 janvier",
+    "quoi": "Appel à manifester de la dirigeante de l'opposition vénézuélienne Machado pour exiger une élection présidentielle"
+   }
+  ]
+ }
+}
